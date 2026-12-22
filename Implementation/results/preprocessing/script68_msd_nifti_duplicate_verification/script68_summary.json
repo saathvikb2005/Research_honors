@@ -1,0 +1,18 @@
+{
+    "script": 68,
+    "generated_at": "2026-12-16T14:07:04",
+    "pdac91_volumes": 91,
+    "task07_image_files": 429,
+    "common_ids": 49,
+    "pdac91_only_ids": 42,
+    "task07_only_ids": 380,
+    "byte_identical": 49,
+    "different_hashes": 0,
+    "comparison_performed": true,
+    "conclusion": "All common files are byte-identical.",
+    "limitations": [
+        "Byte identity does not establish original DICOM provenance.",
+        "Different hashes do not necessarily mean different image content.",
+        "No images or masks were modified."
+    ]
+}

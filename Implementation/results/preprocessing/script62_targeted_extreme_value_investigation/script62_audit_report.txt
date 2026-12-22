@@ -1,0 +1,28 @@
+SCRIPT 62 - TARGETED EXTREME-VALUE INVESTIGATION
+========================================================================
+
+Manifest: D:\RESEARCH HONORS\Implementation\results\cohort_phase\script53_corrected\preprocessing_manifest.csv
+Output: D:\RESEARCH HONORS\Implementation\results\preprocessing\script62_targeted_extreme_value_investigation
+
+Existing NIfTI cases selected: 91
+Cases containing values below -1024.0: 23
+Processing errors: 0
+
+PRIORITY CASES
+------------------------------------------------------------------------
+pancreas_053: FOUND
+C3N_01382: FOUND
+C3L_03123: FOUND
+
+METHOD
+------------------------------------------------------------------------
+1. Extreme values are finite CT values below -1024.
+2. Body envelope follows the Script 60A/61 slice-based heuristic.
+3. Extreme connected components use 26-connectivity.
+4. Distance calculations are 2D in-plane pixel distances to the estimated envelope boundary.
+5. Pancreas and tumour overlaps are calculated only when mask shape and affine checks pass.
+6. Detailed geometry is exported for the 100 largest components per case. Component counts and aggregate overlaps include all components.
+7. The body envelope is a heuristic and may include internal gas, support structures, or other regions.
+8. Distances and overlap results are not clinical validation of anatomy.
+9. No source images or masks were modified.
+10. No clipping, normalization, replacement, or patient exclusion was performed.

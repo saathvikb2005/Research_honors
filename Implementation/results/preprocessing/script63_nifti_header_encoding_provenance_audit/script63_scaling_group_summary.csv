@@ -1,0 +1,4 @@
+cohort,effective_slope,effective_intercept,dtype,bitpix,cases,cases_with_extremes,scaling_matches
+CPTAC-PDA,1.0,0.0,int16,16,14,2,14
+CPTAC-PDA,1.0,0.0,int32,32,28,18,28
+MSD,1.0,0.0,float32,32,49,3,49

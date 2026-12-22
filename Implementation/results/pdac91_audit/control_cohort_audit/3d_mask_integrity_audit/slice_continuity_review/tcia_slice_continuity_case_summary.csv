@@ -1,0 +1,6 @@
+seg_file,frame_count,frame_order_method,total_foreground_pixels,empty_slice_count,tiny_slice_count,area_change_flag_count,centroid_shift_flag_count,empty_between_positive_count,max_area_change_ratio,max_centroid_shift_pixels,component_count_3d,largest_3d_component_voxels,largest_3d_component_percentage,area_flag_frames,centroid_flag_frames,empty_between_frames,review_reasons,status,error
+PANCREAS_0016.dcm,73,physical_position,147099,1,0,0,0,1,1.4320819112627987,27.366704688209666,3,145163,98.6838795641031,,,4,EMPTY_SLICE_BETWEEN_POSITIVE_SLICES,REVIEW_REQUIRED,
+PANCREAS_0018.dcm,89,physical_position,87441,0,2,0,0,0,4.464285714285714,13.107669667171772,2,87439,99.99771274344987,,,,VERY_SMALL_FOREGROUND_SLICES,REVIEW_REQUIRED,
+PANCREAS_0066.dcm,68,physical_position,103345,0,3,0,0,0,9.45,18.83977500031721,1,103345,100.0,,,,VERY_SMALL_FOREGROUND_SLICES,REVIEW_REQUIRED,
+PANCREAS_0069.dcm,85,physical_position,118311,3,2,1,0,0,4.320754716981132,19.100381401276827,3,118299,99.98985724066232,84,,,LARGE_ADJACENT_SLICE_AREA_CHANGE;VERY_SMALL_FOREGROUND_SLICES,REVIEW_REQUIRED,
+PANCREAS_0074.dcm,80,physical_position,103509,0,1,1,0,0,5.685714285714286,11.761233114303774,4,103505,99.99613560173512,79,,,LARGE_ADJACENT_SLICE_AREA_CHANGE;VERY_SMALL_FOREGROUND_SLICES,REVIEW_REQUIRED,

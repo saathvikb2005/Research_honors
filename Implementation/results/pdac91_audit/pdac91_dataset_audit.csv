@@ -1,0 +1,274 @@
+case_id,ct_file,pancreas_file,tumor_file,status,errors
+C3L-00395_pancreas,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\C3L-00395_pancreas.nii.gz,,MISSING_FILE,Missing CT; Missing tumor mask
+C3L-00395_tumor,,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\C3L-00395_tumor.nii.gz,MISSING_FILE,Missing CT; Missing pancreas mask
+C3L-00401_pancreas,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\C3L-00401_pancreas.nii.gz,,MISSING_FILE,Missing CT; Missing tumor mask
+C3L-00401_tumor,,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\C3L-00401_tumor.nii.gz,MISSING_FILE,Missing CT; Missing pancreas mask
+C3L-00599_pancreas,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\C3L-00599_pancreas.nii.gz,,MISSING_FILE,Missing CT; Missing tumor mask
+C3L-00599_tumor,,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\C3L-00599_tumor.nii.gz,MISSING_FILE,Missing CT; Missing pancreas mask
+C3L-00622_pancreas,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\C3L-00622_pancreas.nii.gz,,MISSING_FILE,Missing CT; Missing tumor mask
+C3L-00622_tumor,,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\C3L-00622_tumor.nii.gz,MISSING_FILE,Missing CT; Missing pancreas mask
+C3L-00625_pancreas,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\C3L-00625_pancreas.nii.gz,,MISSING_FILE,Missing CT; Missing tumor mask
+C3L-00625_tumor,,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\C3L-00625_tumor.nii.gz,MISSING_FILE,Missing CT; Missing pancreas mask
+C3L-01689_pancreas,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\C3L-01689_pancreas.nii.gz,,MISSING_FILE,Missing CT; Missing tumor mask
+C3L-01689_tumor,,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\C3L-01689_tumor.nii.gz,MISSING_FILE,Missing CT; Missing pancreas mask
+C3L-01702_pancreas,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\C3L-01702_pancreas.nii.gz,,MISSING_FILE,Missing CT; Missing tumor mask
+C3L-01702_tumor,,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\C3L-01702_tumor.nii.gz,MISSING_FILE,Missing CT; Missing pancreas mask
+C3L-01703_pancreas,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\C3L-01703_pancreas.nii.gz,,MISSING_FILE,Missing CT; Missing tumor mask
+C3L-01703_tumor,,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\C3L-01703_tumor.nii.gz,MISSING_FILE,Missing CT; Missing pancreas mask
+C3L-02109_pancreas,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\C3L-02109_pancreas.nii.gz,,MISSING_FILE,Missing CT; Missing tumor mask
+C3L-02109_tumor,,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\C3L-02109_tumor.nii.gz,MISSING_FILE,Missing CT; Missing pancreas mask
+C3L-02112_pancreas,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\C3L-02112_pancreas.nii.gz,,MISSING_FILE,Missing CT; Missing tumor mask
+C3L-02112_tumor,,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\C3L-02112_tumor.nii.gz,MISSING_FILE,Missing CT; Missing pancreas mask
+C3L-02115_pancreas,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\C3L-02115_pancreas.nii.gz,,MISSING_FILE,Missing CT; Missing tumor mask
+C3L-02115_tumor,,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\C3L-02115_tumor.nii.gz,MISSING_FILE,Missing CT; Missing pancreas mask
+C3L-02118_pancreas,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\C3L-02118_pancreas.nii.gz,,MISSING_FILE,Missing CT; Missing tumor mask
+C3L-02118_tumor,,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\C3L-02118_tumor.nii.gz,MISSING_FILE,Missing CT; Missing pancreas mask
+C3L-02606_pancreas,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\C3L-02606_pancreas.nii.gz,,MISSING_FILE,Missing CT; Missing tumor mask
+C3L-02606_tumor,,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\C3L-02606_tumor.nii.gz,MISSING_FILE,Missing CT; Missing pancreas mask
+C3L-02613_pancreas,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\C3L-02613_pancreas.nii.gz,,MISSING_FILE,Missing CT; Missing tumor mask
+C3L-02613_tumor,,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\C3L-02613_tumor.nii.gz,MISSING_FILE,Missing CT; Missing pancreas mask
+C3L-02890_pancreas,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\C3L-02890_pancreas.nii.gz,,MISSING_FILE,Missing CT; Missing tumor mask
+C3L-02890_tumor,,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\C3L-02890_tumor.nii.gz,MISSING_FILE,Missing CT; Missing pancreas mask
+C3L-03123_pancreas,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\C3L-03123_pancreas.nii.gz,,MISSING_FILE,Missing CT; Missing tumor mask
+C3L-03123_tumor,,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\C3L-03123_tumor.nii.gz,MISSING_FILE,Missing CT; Missing pancreas mask
+C3L-03126_pancreas,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\C3L-03126_pancreas.nii.gz,,MISSING_FILE,Missing CT; Missing tumor mask
+C3L-03126_tumor,,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\C3L-03126_tumor.nii.gz,MISSING_FILE,Missing CT; Missing pancreas mask
+C3L-03350_pancreas,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\C3L-03350_pancreas.nii.gz,,MISSING_FILE,Missing CT; Missing tumor mask
+C3L-03350_tumor,,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\C3L-03350_tumor.nii.gz,MISSING_FILE,Missing CT; Missing pancreas mask
+C3L-03624_pancreas,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\C3L-03624_pancreas.nii.gz,,MISSING_FILE,Missing CT; Missing tumor mask
+C3L-03624_tumor,,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\C3L-03624_tumor.nii.gz,MISSING_FILE,Missing CT; Missing pancreas mask
+C3L-03628_pancreas,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\C3L-03628_pancreas.nii.gz,,MISSING_FILE,Missing CT; Missing tumor mask
+C3L-03628_tumor,,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\C3L-03628_tumor.nii.gz,MISSING_FILE,Missing CT; Missing pancreas mask
+C3L-03632_pancreas,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\C3L-03632_pancreas.nii.gz,,MISSING_FILE,Missing CT; Missing tumor mask
+C3L-03632_tumor,,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\C3L-03632_tumor.nii.gz,MISSING_FILE,Missing CT; Missing pancreas mask
+C3L-04475_pancreas,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\C3L-04475_pancreas.nii.gz,,MISSING_FILE,Missing CT; Missing tumor mask
+C3L-04475_tumor,,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\C3L-04475_tumor.nii.gz,MISSING_FILE,Missing CT; Missing pancreas mask
+C3L-04479_pancreas,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\C3L-04479_pancreas.nii.gz,,MISSING_FILE,Missing CT; Missing tumor mask
+C3L-04479_tumor,,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\C3L-04479_tumor.nii.gz,MISSING_FILE,Missing CT; Missing pancreas mask
+C3L-04848_pancreas,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\C3L-04848_pancreas.nii.gz,,MISSING_FILE,Missing CT; Missing tumor mask
+C3L-04848_tumor,,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\C3L-04848_tumor.nii.gz,MISSING_FILE,Missing CT; Missing pancreas mask
+C3L_00395,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\C3L_00395.nii.gz,,,MISSING_FILE,Missing pancreas mask; Missing tumor mask
+C3L_00401,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\C3L_00401.nii.gz,,,MISSING_FILE,Missing pancreas mask; Missing tumor mask
+C3L_00599,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\C3L_00599.nii.gz,,,MISSING_FILE,Missing pancreas mask; Missing tumor mask
+C3L_00622,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\C3L_00622.nii.gz,,,MISSING_FILE,Missing pancreas mask; Missing tumor mask
+C3L_00625,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\C3L_00625.nii.gz,,,MISSING_FILE,Missing pancreas mask; Missing tumor mask
+C3L_01689,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\C3L_01689.nii.gz,,,MISSING_FILE,Missing pancreas mask; Missing tumor mask
+C3L_01702,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\C3L_01702.nii.gz,,,MISSING_FILE,Missing pancreas mask; Missing tumor mask
+C3L_01703,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\C3L_01703.nii.gz,,,MISSING_FILE,Missing pancreas mask; Missing tumor mask
+C3L_02109,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\C3L_02109.nii.gz,,,MISSING_FILE,Missing pancreas mask; Missing tumor mask
+C3L_02112,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\C3L_02112.nii.gz,,,MISSING_FILE,Missing pancreas mask; Missing tumor mask
+C3L_02115,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\C3L_02115.nii.gz,,,MISSING_FILE,Missing pancreas mask; Missing tumor mask
+C3L_02118,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\C3L_02118.nii.gz,,,MISSING_FILE,Missing pancreas mask; Missing tumor mask
+C3L_02606,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\C3L_02606.nii.gz,,,MISSING_FILE,Missing pancreas mask; Missing tumor mask
+C3L_02613,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\C3L_02613.nii.gz,,,MISSING_FILE,Missing pancreas mask; Missing tumor mask
+C3L_02890,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\C3L_02890.nii.gz,,,MISSING_FILE,Missing pancreas mask; Missing tumor mask
+C3L_03123,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\C3L_03123.nii.gz,,,MISSING_FILE,Missing pancreas mask; Missing tumor mask
+C3L_03126,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\C3L_03126.nii.gz,,,MISSING_FILE,Missing pancreas mask; Missing tumor mask
+C3L_03350,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\C3L_03350.nii.gz,,,MISSING_FILE,Missing pancreas mask; Missing tumor mask
+C3L_03624,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\C3L_03624.nii.gz,,,MISSING_FILE,Missing pancreas mask; Missing tumor mask
+C3L_03628,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\C3L_03628.nii.gz,,,MISSING_FILE,Missing pancreas mask; Missing tumor mask
+C3L_03632,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\C3L_03632.nii.gz,,,MISSING_FILE,Missing pancreas mask; Missing tumor mask
+C3L_04475,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\C3L_04475.nii.gz,,,MISSING_FILE,Missing pancreas mask; Missing tumor mask
+C3L_04479,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\C3L_04479.nii.gz,,,MISSING_FILE,Missing pancreas mask; Missing tumor mask
+C3L_04848,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\C3L_04848.nii.gz,,,MISSING_FILE,Missing pancreas mask; Missing tumor mask
+C3N-00198_pancreas,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\C3N-00198_pancreas.nii.gz,,MISSING_FILE,Missing CT; Missing tumor mask
+C3N-00198_tumor,,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\C3N-00198_tumor.nii.gz,MISSING_FILE,Missing CT; Missing pancreas mask
+C3N-00249_pancreas,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\C3N-00249_pancreas.nii.gz,,MISSING_FILE,Missing CT; Missing tumor mask
+C3N-00249_tumor,,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\C3N-00249_tumor.nii.gz,MISSING_FILE,Missing CT; Missing pancreas mask
+C3N-00302_pancreas,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\C3N-00302_pancreas.nii.gz,,MISSING_FILE,Missing CT; Missing tumor mask
+C3N-00302_tumor,,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\C3N-00302_tumor.nii.gz,MISSING_FILE,Missing CT; Missing pancreas mask
+C3N-00303_pancreas,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\C3N-00303_pancreas.nii.gz,,MISSING_FILE,Missing CT; Missing tumor mask
+C3N-00303_tumor,,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\C3N-00303_tumor.nii.gz,MISSING_FILE,Missing CT; Missing pancreas mask
+C3N-00511_pancreas,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\C3N-00511_pancreas.nii.gz,,MISSING_FILE,Missing CT; Missing tumor mask
+C3N-00511_tumor,,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\C3N-00511_tumor.nii.gz,MISSING_FILE,Missing CT; Missing pancreas mask
+C3N-00512_pancreas,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\C3N-00512_pancreas.nii.gz,,MISSING_FILE,Missing CT; Missing tumor mask
+C3N-00512_tumor,,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\C3N-00512_tumor.nii.gz,MISSING_FILE,Missing CT; Missing pancreas mask
+C3N-00957_pancreas,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\C3N-00957_pancreas.nii.gz,,MISSING_FILE,Missing CT; Missing tumor mask
+C3N-00957_tumor,,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\C3N-00957_tumor.nii.gz,MISSING_FILE,Missing CT; Missing pancreas mask
+C3N-01165_pancreas,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\C3N-01165_pancreas.nii.gz,,MISSING_FILE,Missing CT; Missing tumor mask
+C3N-01165_tumor,,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\C3N-01165_tumor.nii.gz,MISSING_FILE,Missing CT; Missing pancreas mask
+C3N-01166_pancreas,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\C3N-01166_pancreas.nii.gz,,MISSING_FILE,Missing CT; Missing tumor mask
+C3N-01166_tumor,,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\C3N-01166_tumor.nii.gz,MISSING_FILE,Missing CT; Missing pancreas mask
+C3N-01167_pancreas,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\C3N-01167_pancreas.nii.gz,,MISSING_FILE,Missing CT; Missing tumor mask
+C3N-01167_tumor,,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\C3N-01167_tumor.nii.gz,MISSING_FILE,Missing CT; Missing pancreas mask
+C3N-01381_pancreas,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\C3N-01381_pancreas.nii.gz,,MISSING_FILE,Missing CT; Missing tumor mask
+C3N-01381_tumor,,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\C3N-01381_tumor.nii.gz,MISSING_FILE,Missing CT; Missing pancreas mask
+C3N-01382_pancreas,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\C3N-01382_pancreas.nii.gz,,MISSING_FILE,Missing CT; Missing tumor mask
+C3N-01382_tumor,,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\C3N-01382_tumor.nii.gz,MISSING_FILE,Missing CT; Missing pancreas mask
+C3N-01502_pancreas,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\C3N-01502_pancreas.nii.gz,,MISSING_FILE,Missing CT; Missing tumor mask
+C3N-01502_tumor,,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\C3N-01502_tumor.nii.gz,MISSING_FILE,Missing CT; Missing pancreas mask
+C3N-02971_pancreas,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\C3N-02971_pancreas.nii.gz,,MISSING_FILE,Missing CT; Missing tumor mask
+C3N-02971_tumor,,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\C3N-02971_tumor.nii.gz,MISSING_FILE,Missing CT; Missing pancreas mask
+C3N-02997_pancreas,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\C3N-02997_pancreas.nii.gz,,MISSING_FILE,Missing CT; Missing tumor mask
+C3N-02997_tumor,,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\C3N-02997_tumor.nii.gz,MISSING_FILE,Missing CT; Missing pancreas mask
+C3N-02998_pancreas,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\C3N-02998_pancreas.nii.gz,,MISSING_FILE,Missing CT; Missing tumor mask
+C3N-02998_tumor,,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\C3N-02998_tumor.nii.gz,MISSING_FILE,Missing CT; Missing pancreas mask
+C3N-03000_pancreas,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\C3N-03000_pancreas.nii.gz,,MISSING_FILE,Missing CT; Missing tumor mask
+C3N-03000_tumor,,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\C3N-03000_tumor.nii.gz,MISSING_FILE,Missing CT; Missing pancreas mask
+C3N-03039_pancreas,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\C3N-03039_pancreas.nii.gz,,MISSING_FILE,Missing CT; Missing tumor mask
+C3N-03039_tumor,,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\C3N-03039_tumor.nii.gz,MISSING_FILE,Missing CT; Missing pancreas mask
+C3N_00198,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\C3N_00198.nii.gz,,,MISSING_FILE,Missing pancreas mask; Missing tumor mask
+C3N_00249,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\C3N_00249.nii.gz,,,MISSING_FILE,Missing pancreas mask; Missing tumor mask
+C3N_00302,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\C3N_00302.nii.gz,,,MISSING_FILE,Missing pancreas mask; Missing tumor mask
+C3N_00303,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\C3N_00303.nii.gz,,,MISSING_FILE,Missing pancreas mask; Missing tumor mask
+C3N_00511,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\C3N_00511.nii.gz,,,MISSING_FILE,Missing pancreas mask; Missing tumor mask
+C3N_00512,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\C3N_00512.nii.gz,,,MISSING_FILE,Missing pancreas mask; Missing tumor mask
+C3N_00957,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\C3N_00957.nii.gz,,,MISSING_FILE,Missing pancreas mask; Missing tumor mask
+C3N_01165,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\C3N_01165.nii.gz,,,MISSING_FILE,Missing pancreas mask; Missing tumor mask
+C3N_01166,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\C3N_01166.nii.gz,,,MISSING_FILE,Missing pancreas mask; Missing tumor mask
+C3N_01167,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\C3N_01167.nii.gz,,,MISSING_FILE,Missing pancreas mask; Missing tumor mask
+C3N_01381,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\C3N_01381.nii.gz,,,MISSING_FILE,Missing pancreas mask; Missing tumor mask
+C3N_01382,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\C3N_01382.nii.gz,,,MISSING_FILE,Missing pancreas mask; Missing tumor mask
+C3N_01502,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\C3N_01502.nii.gz,,,MISSING_FILE,Missing pancreas mask; Missing tumor mask
+C3N_02971,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\C3N_02971.nii.gz,,,MISSING_FILE,Missing pancreas mask; Missing tumor mask
+C3N_02997,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\C3N_02997.nii.gz,,,MISSING_FILE,Missing pancreas mask; Missing tumor mask
+C3N_02998,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\C3N_02998.nii.gz,,,MISSING_FILE,Missing pancreas mask; Missing tumor mask
+C3N_03000,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\C3N_03000.nii.gz,,,MISSING_FILE,Missing pancreas mask; Missing tumor mask
+C3N_03039,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\C3N_03039.nii.gz,,,MISSING_FILE,Missing pancreas mask; Missing tumor mask
+pancreas_009,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_009.nii.gz,,,MISSING_FILE,Missing pancreas mask; Missing tumor mask
+pancreas_009_pancreas,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_009_pancreas.nii.gz,,MISSING_FILE,Missing CT; Missing tumor mask
+pancreas_009_tumor,,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_009_tumor.nii.gz,MISSING_FILE,Missing CT; Missing pancreas mask
+pancreas_014,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_014.nii.gz,,,MISSING_FILE,Missing pancreas mask; Missing tumor mask
+pancreas_014_pancreas,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_014_pancreas.nii.gz,,MISSING_FILE,Missing CT; Missing tumor mask
+pancreas_014_tumor,,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_014_tumor.nii.gz,MISSING_FILE,Missing CT; Missing pancreas mask
+pancreas_026,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_026.nii.gz,,,MISSING_FILE,Missing pancreas mask; Missing tumor mask
+pancreas_026_pancreas,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_026_pancreas.nii.gz,,MISSING_FILE,Missing CT; Missing tumor mask
+pancreas_026_tumor,,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_026_tumor.nii.gz,MISSING_FILE,Missing CT; Missing pancreas mask
+pancreas_031,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_031.nii.gz,,,MISSING_FILE,Missing pancreas mask; Missing tumor mask
+pancreas_031_pancreas,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_031_pancreas.nii.gz,,MISSING_FILE,Missing CT; Missing tumor mask
+pancreas_031_tumor,,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_031_tumor.nii.gz,MISSING_FILE,Missing CT; Missing pancreas mask
+pancreas_033,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_033.nii.gz,,,MISSING_FILE,Missing pancreas mask; Missing tumor mask
+pancreas_033_pancreas,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_033_pancreas.nii.gz,,MISSING_FILE,Missing CT; Missing tumor mask
+pancreas_033_tumor,,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_033_tumor.nii.gz,MISSING_FILE,Missing CT; Missing pancreas mask
+pancreas_034,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_034.nii.gz,,,MISSING_FILE,Missing pancreas mask; Missing tumor mask
+pancreas_034_pancreas,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_034_pancreas.nii.gz,,MISSING_FILE,Missing CT; Missing tumor mask
+pancreas_034_tumor,,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_034_tumor.nii.gz,MISSING_FILE,Missing CT; Missing pancreas mask
+pancreas_053,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_053.nii.gz,,,MISSING_FILE,Missing pancreas mask; Missing tumor mask
+pancreas_053_pancreas,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_053_pancreas.nii.gz,,MISSING_FILE,Missing CT; Missing tumor mask
+pancreas_053_tumor,,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_053_tumor.nii.gz,MISSING_FILE,Missing CT; Missing pancreas mask
+pancreas_054,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_054.nii.gz,,,MISSING_FILE,Missing pancreas mask; Missing tumor mask
+pancreas_054_pancreas,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_054_pancreas.nii.gz,,MISSING_FILE,Missing CT; Missing tumor mask
+pancreas_054_tumor,,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_054_tumor.nii.gz,MISSING_FILE,Missing CT; Missing pancreas mask
+pancreas_136,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_136.nii.gz,,,MISSING_FILE,Missing pancreas mask; Missing tumor mask
+pancreas_136_pancreas,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_136_pancreas.nii.gz,,MISSING_FILE,Missing CT; Missing tumor mask
+pancreas_136_tumor,,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_136_tumor.nii.gz,MISSING_FILE,Missing CT; Missing pancreas mask
+pancreas_151,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_151.nii.gz,,,MISSING_FILE,Missing pancreas mask; Missing tumor mask
+pancreas_151_pancreas,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_151_pancreas.nii.gz,,MISSING_FILE,Missing CT; Missing tumor mask
+pancreas_151_tumor,,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_151_tumor.nii.gz,MISSING_FILE,Missing CT; Missing pancreas mask
+pancreas_153,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_153.nii.gz,,,MISSING_FILE,Missing pancreas mask; Missing tumor mask
+pancreas_153_pancreas,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_153_pancreas.nii.gz,,MISSING_FILE,Missing CT; Missing tumor mask
+pancreas_153_tumor,,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_153_tumor.nii.gz,MISSING_FILE,Missing CT; Missing pancreas mask
+pancreas_162,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_162.nii.gz,,,MISSING_FILE,Missing pancreas mask; Missing tumor mask
+pancreas_162_pancreas,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_162_pancreas.nii.gz,,MISSING_FILE,Missing CT; Missing tumor mask
+pancreas_162_tumor,,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_162_tumor.nii.gz,MISSING_FILE,Missing CT; Missing pancreas mask
+pancreas_163,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_163.nii.gz,,,MISSING_FILE,Missing pancreas mask; Missing tumor mask
+pancreas_163_pancreas,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_163_pancreas.nii.gz,,MISSING_FILE,Missing CT; Missing tumor mask
+pancreas_163_tumor,,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_163_tumor.nii.gz,MISSING_FILE,Missing CT; Missing pancreas mask
+pancreas_164,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_164.nii.gz,,,MISSING_FILE,Missing pancreas mask; Missing tumor mask
+pancreas_164_pancreas,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_164_pancreas.nii.gz,,MISSING_FILE,Missing CT; Missing tumor mask
+pancreas_164_tumor,,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_164_tumor.nii.gz,MISSING_FILE,Missing CT; Missing pancreas mask
+pancreas_171,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_171.nii.gz,,,MISSING_FILE,Missing pancreas mask; Missing tumor mask
+pancreas_171_pancreas,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_171_pancreas.nii.gz,,MISSING_FILE,Missing CT; Missing tumor mask
+pancreas_171_tumor,,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_171_tumor.nii.gz,MISSING_FILE,Missing CT; Missing pancreas mask
+pancreas_176,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_176.nii.gz,,,MISSING_FILE,Missing pancreas mask; Missing tumor mask
+pancreas_176_pancreas,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_176_pancreas.nii.gz,,MISSING_FILE,Missing CT; Missing tumor mask
+pancreas_176_tumor,,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_176_tumor.nii.gz,MISSING_FILE,Missing CT; Missing pancreas mask
+pancreas_177,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_177.nii.gz,,,MISSING_FILE,Missing pancreas mask; Missing tumor mask
+pancreas_177_pancreas,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_177_pancreas.nii.gz,,MISSING_FILE,Missing CT; Missing tumor mask
+pancreas_177_tumor,,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_177_tumor.nii.gz,MISSING_FILE,Missing CT; Missing pancreas mask
+pancreas_185,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_185.nii.gz,,,MISSING_FILE,Missing pancreas mask; Missing tumor mask
+pancreas_185_pancreas,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_185_pancreas.nii.gz,,MISSING_FILE,Missing CT; Missing tumor mask
+pancreas_185_tumor,,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_185_tumor.nii.gz,MISSING_FILE,Missing CT; Missing pancreas mask
+pancreas_190,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_190.nii.gz,,,MISSING_FILE,Missing pancreas mask; Missing tumor mask
+pancreas_190_pancreas,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_190_pancreas.nii.gz,,MISSING_FILE,Missing CT; Missing tumor mask
+pancreas_190_tumor,,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_190_tumor.nii.gz,MISSING_FILE,Missing CT; Missing pancreas mask
+pancreas_195,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_195.nii.gz,,,MISSING_FILE,Missing pancreas mask; Missing tumor mask
+pancreas_195_pancreas,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_195_pancreas.nii.gz,,MISSING_FILE,Missing CT; Missing tumor mask
+pancreas_195_tumor,,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_195_tumor.nii.gz,MISSING_FILE,Missing CT; Missing pancreas mask
+pancreas_202,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_202.nii.gz,,,MISSING_FILE,Missing pancreas mask; Missing tumor mask
+pancreas_202_pancreas,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_202_pancreas.nii.gz,,MISSING_FILE,Missing CT; Missing tumor mask
+pancreas_202_tumor,,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_202_tumor.nii.gz,MISSING_FILE,Missing CT; Missing pancreas mask
+pancreas_205,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_205.nii.gz,,,MISSING_FILE,Missing pancreas mask; Missing tumor mask
+pancreas_205_pancreas,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_205_pancreas.nii.gz,,MISSING_FILE,Missing CT; Missing tumor mask
+pancreas_205_tumor,,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_205_tumor.nii.gz,MISSING_FILE,Missing CT; Missing pancreas mask
+pancreas_206,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_206.nii.gz,,,MISSING_FILE,Missing pancreas mask; Missing tumor mask
+pancreas_206_pancreas,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_206_pancreas.nii.gz,,MISSING_FILE,Missing CT; Missing tumor mask
+pancreas_206_tumor,,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_206_tumor.nii.gz,MISSING_FILE,Missing CT; Missing pancreas mask
+pancreas_208,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_208.nii.gz,,,MISSING_FILE,Missing pancreas mask; Missing tumor mask
+pancreas_208_pancreas,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_208_pancreas.nii.gz,,MISSING_FILE,Missing CT; Missing tumor mask
+pancreas_208_tumor,,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_208_tumor.nii.gz,MISSING_FILE,Missing CT; Missing pancreas mask
+pancreas_216,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_216.nii.gz,,,MISSING_FILE,Missing pancreas mask; Missing tumor mask
+pancreas_216_pancreas,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_216_pancreas.nii.gz,,MISSING_FILE,Missing CT; Missing tumor mask
+pancreas_216_tumor,,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_216_tumor.nii.gz,MISSING_FILE,Missing CT; Missing pancreas mask
+pancreas_220,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_220.nii.gz,,,MISSING_FILE,Missing pancreas mask; Missing tumor mask
+pancreas_220_pancreas,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_220_pancreas.nii.gz,,MISSING_FILE,Missing CT; Missing tumor mask
+pancreas_220_tumor,,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_220_tumor.nii.gz,MISSING_FILE,Missing CT; Missing pancreas mask
+pancreas_221,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_221.nii.gz,,,MISSING_FILE,Missing pancreas mask; Missing tumor mask
+pancreas_221_pancreas,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_221_pancreas.nii.gz,,MISSING_FILE,Missing CT; Missing tumor mask
+pancreas_221_tumor,,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_221_tumor.nii.gz,MISSING_FILE,Missing CT; Missing pancreas mask
+pancreas_250,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_250.nii.gz,,,MISSING_FILE,Missing pancreas mask; Missing tumor mask
+pancreas_250_pancreas,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_250_pancreas.nii.gz,,MISSING_FILE,Missing CT; Missing tumor mask
+pancreas_250_tumor,,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_250_tumor.nii.gz,MISSING_FILE,Missing CT; Missing pancreas mask
+pancreas_257,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_257.nii.gz,,,MISSING_FILE,Missing pancreas mask; Missing tumor mask
+pancreas_257_pancreas,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_257_pancreas.nii.gz,,MISSING_FILE,Missing CT; Missing tumor mask
+pancreas_257_tumor,,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_257_tumor.nii.gz,MISSING_FILE,Missing CT; Missing pancreas mask
+pancreas_263,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_263.nii.gz,,,MISSING_FILE,Missing pancreas mask; Missing tumor mask
+pancreas_263_pancreas,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_263_pancreas.nii.gz,,MISSING_FILE,Missing CT; Missing tumor mask
+pancreas_263_tumor,,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_263_tumor.nii.gz,MISSING_FILE,Missing CT; Missing pancreas mask
+pancreas_272,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_272.nii.gz,,,MISSING_FILE,Missing pancreas mask; Missing tumor mask
+pancreas_272_pancreas,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_272_pancreas.nii.gz,,MISSING_FILE,Missing CT; Missing tumor mask
+pancreas_272_tumor,,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_272_tumor.nii.gz,MISSING_FILE,Missing CT; Missing pancreas mask
+pancreas_273,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_273.nii.gz,,,MISSING_FILE,Missing pancreas mask; Missing tumor mask
+pancreas_273_pancreas,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_273_pancreas.nii.gz,,MISSING_FILE,Missing CT; Missing tumor mask
+pancreas_273_tumor,,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_273_tumor.nii.gz,MISSING_FILE,Missing CT; Missing pancreas mask
+pancreas_282,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_282.nii.gz,,,MISSING_FILE,Missing pancreas mask; Missing tumor mask
+pancreas_282_pancreas,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_282_pancreas.nii.gz,,MISSING_FILE,Missing CT; Missing tumor mask
+pancreas_282_tumor,,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_282_tumor.nii.gz,MISSING_FILE,Missing CT; Missing pancreas mask
+pancreas_306,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_306.nii.gz,,,MISSING_FILE,Missing pancreas mask; Missing tumor mask
+pancreas_306_pancreas,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_306_pancreas.nii.gz,,MISSING_FILE,Missing CT; Missing tumor mask
+pancreas_306_tumor,,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_306_tumor.nii.gz,MISSING_FILE,Missing CT; Missing pancreas mask
+pancreas_307,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_307.nii.gz,,,MISSING_FILE,Missing pancreas mask; Missing tumor mask
+pancreas_307_pancreas,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_307_pancreas.nii.gz,,MISSING_FILE,Missing CT; Missing tumor mask
+pancreas_307_tumor,,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_307_tumor.nii.gz,MISSING_FILE,Missing CT; Missing pancreas mask
+pancreas_317,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_317.nii.gz,,,MISSING_FILE,Missing pancreas mask; Missing tumor mask
+pancreas_317_pancreas,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_317_pancreas.nii.gz,,MISSING_FILE,Missing CT; Missing tumor mask
+pancreas_317_tumor,,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_317_tumor.nii.gz,MISSING_FILE,Missing CT; Missing pancreas mask
+pancreas_322,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_322.nii.gz,,,MISSING_FILE,Missing pancreas mask; Missing tumor mask
+pancreas_322_pancreas,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_322_pancreas.nii.gz,,MISSING_FILE,Missing CT; Missing tumor mask
+pancreas_322_tumor,,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_322_tumor.nii.gz,MISSING_FILE,Missing CT; Missing pancreas mask
+pancreas_324,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_324.nii.gz,,,MISSING_FILE,Missing pancreas mask; Missing tumor mask
+pancreas_324_pancreas,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_324_pancreas.nii.gz,,MISSING_FILE,Missing CT; Missing tumor mask
+pancreas_324_tumor,,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_324_tumor.nii.gz,MISSING_FILE,Missing CT; Missing pancreas mask
+pancreas_332,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_332.nii.gz,,,MISSING_FILE,Missing pancreas mask; Missing tumor mask
+pancreas_332_pancreas,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_332_pancreas.nii.gz,,MISSING_FILE,Missing CT; Missing tumor mask
+pancreas_332_tumor,,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_332_tumor.nii.gz,MISSING_FILE,Missing CT; Missing pancreas mask
+pancreas_335,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_335.nii.gz,,,MISSING_FILE,Missing pancreas mask; Missing tumor mask
+pancreas_335_pancreas,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_335_pancreas.nii.gz,,MISSING_FILE,Missing CT; Missing tumor mask
+pancreas_335_tumor,,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_335_tumor.nii.gz,MISSING_FILE,Missing CT; Missing pancreas mask
+pancreas_337,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_337.nii.gz,,,MISSING_FILE,Missing pancreas mask; Missing tumor mask
+pancreas_337_pancreas,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_337_pancreas.nii.gz,,MISSING_FILE,Missing CT; Missing tumor mask
+pancreas_337_tumor,,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_337_tumor.nii.gz,MISSING_FILE,Missing CT; Missing pancreas mask
+pancreas_338,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_338.nii.gz,,,MISSING_FILE,Missing pancreas mask; Missing tumor mask
+pancreas_338_pancreas,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_338_pancreas.nii.gz,,MISSING_FILE,Missing CT; Missing tumor mask
+pancreas_338_tumor,,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_338_tumor.nii.gz,MISSING_FILE,Missing CT; Missing pancreas mask
+pancreas_340,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_340.nii.gz,,,MISSING_FILE,Missing pancreas mask; Missing tumor mask
+pancreas_340_pancreas,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_340_pancreas.nii.gz,,MISSING_FILE,Missing CT; Missing tumor mask
+pancreas_340_tumor,,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_340_tumor.nii.gz,MISSING_FILE,Missing CT; Missing pancreas mask
+pancreas_341,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_341.nii.gz,,,MISSING_FILE,Missing pancreas mask; Missing tumor mask
+pancreas_341_pancreas,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_341_pancreas.nii.gz,,MISSING_FILE,Missing CT; Missing tumor mask
+pancreas_341_tumor,,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_341_tumor.nii.gz,MISSING_FILE,Missing CT; Missing pancreas mask
+pancreas_349,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_349.nii.gz,,,MISSING_FILE,Missing pancreas mask; Missing tumor mask
+pancreas_349_pancreas,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_349_pancreas.nii.gz,,MISSING_FILE,Missing CT; Missing tumor mask
+pancreas_349_tumor,,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_349_tumor.nii.gz,MISSING_FILE,Missing CT; Missing pancreas mask
+pancreas_352,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_352.nii.gz,,,MISSING_FILE,Missing pancreas mask; Missing tumor mask
+pancreas_352_pancreas,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_352_pancreas.nii.gz,,MISSING_FILE,Missing CT; Missing tumor mask
+pancreas_352_tumor,,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_352_tumor.nii.gz,MISSING_FILE,Missing CT; Missing pancreas mask
+pancreas_359,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_359.nii.gz,,,MISSING_FILE,Missing pancreas mask; Missing tumor mask
+pancreas_359_pancreas,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_359_pancreas.nii.gz,,MISSING_FILE,Missing CT; Missing tumor mask
+pancreas_359_tumor,,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_359_tumor.nii.gz,MISSING_FILE,Missing CT; Missing pancreas mask
+pancreas_363,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_363.nii.gz,,,MISSING_FILE,Missing pancreas mask; Missing tumor mask
+pancreas_363_pancreas,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_363_pancreas.nii.gz,,MISSING_FILE,Missing CT; Missing tumor mask
+pancreas_363_tumor,,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_363_tumor.nii.gz,MISSING_FILE,Missing CT; Missing pancreas mask
+pancreas_407,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_407.nii.gz,,,MISSING_FILE,Missing pancreas mask; Missing tumor mask
+pancreas_407_pancreas,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_407_pancreas.nii.gz,,MISSING_FILE,Missing CT; Missing tumor mask
+pancreas_407_tumor,,,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_407_tumor.nii.gz,MISSING_FILE,Missing CT; Missing pancreas mask

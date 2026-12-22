@@ -1,0 +1,17 @@
+{
+    "script": "73",
+    "title": "Preprocessing Stage Closure",
+    "status": "PREPROCESSING_STAGE_CLOSED",
+    "total_patients": 171,
+    "primary_patients": 122,
+    "fold_count": 5,
+    "each_patient_tested_once": true,
+    "validation_checks": 8,
+    "validation_passed": 8,
+    "validation_failed": 0,
+    "configuration_file": "preprocessing_configuration_v1.json",
+    "images_modified": false,
+    "masks_modified": false,
+    "patients_excluded": 0,
+    "folds_regenerated": false
+}

@@ -1,0 +1,3 @@
+cohort,cases,pass,review,fail,pancreas_shape_mismatch,pancreas_affine_mismatch,tumor_shape_mismatch,tumor_affine_mismatch,empty_pancreas_masks,empty_tumor_masks
+CPTAC-PDA,42,42,0,0,0,0,0,0,0,0
+MSD,49,49,0,0,0,0,0,0,0,0

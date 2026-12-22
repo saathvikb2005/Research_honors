@@ -1,0 +1,55 @@
+{
+    "configuration_name": "PDAC_CT_PREPROCESSING_CONFIGURATION_V1",
+    "status": "FROZEN_FOR_IMPLEMENTATION",
+    "input": {
+        "modality": "CT",
+        "primary_cohort_patients": 122,
+        "external_cohort_patients": 49,
+        "input_type": "2D axial CT slices"
+    },
+    "intensity": {
+        "lower_bound": -200,
+        "upper_bound": 300,
+        "operation": "Fixed intensity clipping",
+        "scaling": "Linear scaling to [0, 1] after clipping",
+        "hu_assumption": false,
+        "note": "NIfTI numerical values are not automatically assumed to represent calibrated HU."
+    },
+    "geometry": {
+        "orientation": "RAS",
+        "target_in_plane_size": [
+            224,
+            224
+        ],
+        "ct_interpolation": "Linear",
+        "mask_interpolation": "Nearest neighbour",
+        "preserve_patient_geometry": true
+    },
+    "localization": {
+        "region": "Pancreas",
+        "pancreas_mask_allowed_for_research_roi": true,
+        "tumour_mask_as_model_input": false,
+        "tumour_mask_for_slice_selection": false,
+        "deployment_caveat": "Manual pancreas masks cannot be assumed available during deployment. A deployable localization strategy must be evaluated."
+    },
+    "splitting": {
+        "method": "Preserved patient-level five-fold split",
+        "regenerate_folds": false,
+        "slice_generation": "After patient-level split assignment only"
+    },
+    "external_evaluation": {
+        "cohort": "MSD",
+        "positive_only": true,
+        "external_specificity": "Not estimable",
+        "external_binary_auc": "Not estimable"
+    },
+    "special_cases": {
+        "tcia_extreme_values": "Retain all nine flagged patients. Do not replace or exclude values solely because of the observed -2048 pattern."
+    },
+    "reproducibility": {
+        "random_seed": 42,
+        "source_images_modified": false,
+        "source_masks_modified": false,
+        "patients_excluded": 0
+    }
+}

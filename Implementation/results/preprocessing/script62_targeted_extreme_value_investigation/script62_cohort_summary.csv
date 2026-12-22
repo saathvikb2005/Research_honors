@@ -1,0 +1,3 @@
+cohort,flagged_cases,total_extreme_voxels,total_body_overlap,total_outside_envelope,total_pancreas_overlap,total_tumour_overlap,mean_extreme_fraction
+CPTAC-PDA,20,232604484,1387,232603097,0,0,0.21587660596327715
+MSD,3,5178963,31221,5147742,0,0,0.09999020241742386

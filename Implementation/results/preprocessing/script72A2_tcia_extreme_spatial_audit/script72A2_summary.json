@@ -1,0 +1,33 @@
+{
+    "script": "72A2",
+    "title": "Targeted TCIA Extreme-Value Spatial Audit",
+    "target_patients": [
+        "PANCREAS_0009",
+        "PANCREAS_0020",
+        "PANCREAS_0043",
+        "PANCREAS_0008",
+        "PANCREAS_0034",
+        "PANCREAS_0005",
+        "PANCREAS_0072",
+        "PANCREAS_0038",
+        "PANCREAS_0046"
+    ],
+    "patient_count": 9,
+    "successful_patients": 9,
+    "frame_records": 813,
+    "frame_errors": 0,
+    "validation_checks": {
+        "total": 8,
+        "passed": 8,
+        "failed": 0
+    },
+    "extreme_threshold": -1024.0,
+    "body_threshold": -700.0,
+    "body_closing_radius": 5,
+    "body_envelope_method": "2D CT thresholding, largest connected component, morphological closing and hole filling. This is a heuristic and not validated clinical body segmentation.",
+    "representative_frame_selection": "Top 4 frames per patient ranked by extreme-value percentage.",
+    "source_images_modified": false,
+    "source_masks_modified": false,
+    "patients_excluded": 0,
+    "clinical_interpretation": "Not performed. Spatial patterns require manual review and cannot independently establish padding, corruption or tissue identity."
+}

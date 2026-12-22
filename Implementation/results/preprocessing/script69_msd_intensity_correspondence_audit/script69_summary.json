@@ -1,0 +1,25 @@
+{
+    "script": 69,
+    "generated_at": "2026-12-16T14:11:20",
+    "summary": {
+        "cases_processed": 49,
+        "processing_errors": 0,
+        "hash_identical_cases": 49,
+        "shape_matches": 49,
+        "spacing_matches": 49,
+        "orientation_matches": 49,
+        "intensity_statistics_match": 49,
+        "cases_with_below_minus1024": 3,
+        "cases_with_exact_minus2048": 1,
+        "cases_with_exact_minus3024": 0,
+        "median_fraction_below_minus1024": 0.0,
+        "maximum_fraction_below_minus1024": 0.2962030352968158
+    },
+    "limitations": [
+        "Byte-identical copies are not independent observations.",
+        "Intensity statistics do not establish HU calibration.",
+        "Exact extreme values do not independently prove padding.",
+        "No source images or masks were modified.",
+        "No clipping, normalization, replacement or exclusion was applied."
+    ]
+}

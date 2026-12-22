@@ -1,0 +1,20 @@
+
+SCRIPT 68 - CORRECTED MSD NIFTI DUPLICATE VERIFICATION
+======================================================
+
+PDAC_91 volumes: 91
+Task07 image files: 429
+Common IDs: 49
+
+PDAC_91-only IDs: 42
+Task07-only IDs: 380
+
+Byte-identical files: 49
+Different hashes: 0
+
+Comparison performed: True
+
+Conclusion:
+All common files are byte-identical.
+
+No images or masks modified.

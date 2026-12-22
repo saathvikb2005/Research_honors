@@ -1,0 +1,30 @@
+{
+    "script": 67,
+    "generated_at": "2026-12-16T13:33:16",
+    "positive_manifest_patients": 91,
+    "roots_scanned": [
+        "D:\\RESEARCH HONORS\\DATASETS\\PDAC_91",
+        "D:\\RESEARCH HONORS\\DATASETS\\DATASET-1 website",
+        "D:\\RESEARCH HONORS\\DATASETS\\DATASET-2 drive",
+        "D:\\FINAL_PROJECT\\DATASETS"
+    ],
+    "files_catalogued": 72185,
+    "patient_identifier_file_matches": 238,
+    "file_type_counts": {
+        "DICOM": 70910,
+        "GZIP_OR_NIFTI": 1264,
+        "ZIP_ARCHIVE": 3,
+        "CSV_METADATA": 3,
+        "JSON_METADATA": 2,
+        "EXCEL_METADATA": 1,
+        "TAR_ARCHIVE": 1,
+        "TEXT_RECORD": 1
+    },
+    "errors": [],
+    "limitations": [
+        "Filename matching does not establish patient identity by itself.",
+        "Archive contents are not extracted by this inventory.",
+        "No image pixels or masks are read or modified.",
+        "Absence from searched folders does not prove global unavailability."
+    ]
+}

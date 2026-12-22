@@ -1,0 +1,4 @@
+cohort,format,status,cases
+CPTAC-PDA,NIFTI,PASS,42
+MSD,NIFTI,PASS,49
+TCIA-Pancreas-CT,DICOM,PASS,80

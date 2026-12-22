@@ -1,0 +1,25 @@
+{
+    "run_timestamp": "2026-12-08T12:44:53",
+    "input_manifest": "D:\\RESEARCH HONORS\\Implementation\\results\\cohort_phase\\script43\\integrated_cohort_manifest_v2.csv",
+    "manifest_records": 171,
+    "unique_patients": 171,
+    "cohort_counts": {
+        "TCIA-Pancreas-CT": 80,
+        "MSD": 49,
+        "CPTAC-PDA": 42
+    },
+    "primary_cohort_cases": 122,
+    "external_positive_only_cases": 49,
+    "missing_required_inputs": 0,
+    "tcia_mapping_records": 80,
+    "tcia_mapping_pass": 80,
+    "five_fold_assignment_records": 610,
+    "five_fold_unique_patients": 122,
+    "qc_records": 91,
+    "manual_review_shortlist_records": 18,
+    "validation_checks": 37,
+    "failed_validation_checks": 0,
+    "tumour_masks_not_applicable_tcia": 80,
+    "automatic_exclusions": 0,
+    "status": "PASS"
+}

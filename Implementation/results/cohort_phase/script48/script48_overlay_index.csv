@@ -1,0 +1,12 @@
+patient_id,cohort,containment,overlay_path
+C3L_02890,CPTAC-PDA,0.7968956150562669,D:\RESEARCH HONORS\Implementation\results\cohort_phase\script48\targeted_overlays\C3L_02890_overlay_review.png
+C3L_03350,CPTAC-PDA,0.7792095634190132,D:\RESEARCH HONORS\Implementation\results\cohort_phase\script48\targeted_overlays\C3L_03350_overlay_review.png
+C3N_01166,CPTAC-PDA,0.7575388795335871,D:\RESEARCH HONORS\Implementation\results\cohort_phase\script48\targeted_overlays\C3N_01166_overlay_review.png
+C3N_01381,CPTAC-PDA,0.7662935675828847,D:\RESEARCH HONORS\Implementation\results\cohort_phase\script48\targeted_overlays\C3N_01381_overlay_review.png
+C3N_01502,CPTAC-PDA,0.7262360010925977,D:\RESEARCH HONORS\Implementation\results\cohort_phase\script48\targeted_overlays\C3N_01502_overlay_review.png
+C3N_02998,CPTAC-PDA,0.650527477304265,D:\RESEARCH HONORS\Implementation\results\cohort_phase\script48\targeted_overlays\C3N_02998_overlay_review.png
+pancreas_053,MSD,0.20395387149917626,D:\RESEARCH HONORS\Implementation\results\cohort_phase\script48\targeted_overlays\pancreas_053_overlay_review.png
+pancreas_185,MSD,0.45125348189415043,D:\RESEARCH HONORS\Implementation\results\cohort_phase\script48\targeted_overlays\pancreas_185_overlay_review.png
+Pancreas_272,MSD,0.6205307879055396,D:\RESEARCH HONORS\Implementation\results\cohort_phase\script48\targeted_overlays\Pancreas_272_overlay_review.png
+pancreas_273,MSD,0.7617484708339549,D:\RESEARCH HONORS\Implementation\results\cohort_phase\script48\targeted_overlays\pancreas_273_overlay_review.png
+pancreas_306,MSD,0.1936638819572529,D:\RESEARCH HONORS\Implementation\results\cohort_phase\script48\targeted_overlays\pancreas_306_overlay_review.png

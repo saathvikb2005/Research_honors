@@ -1,0 +1,9 @@
+check,status,detail
+Integrated cohort integrity,PASS,"Unique patients=171; cohort counts={'CPTAC-PDA': 42, 'MSD': 49, 'TCIA-Pancreas-CT': 80}; duplicate IDs=0; missing labels=0"
+Five-fold patient assignment integrity,PASS,"Fold numbers=[1, 2, 3, 4, 5]; primary patients=122; fold patients=122"
+Each primary patient tested exactly once,PASS,Test rows=122; unique test patients=122
+Train/test role labels,PASS,"Observed role values=['test', 'train']"
+Train/test patient separation within folds,PASS,No patient occurs in both train and test in the same fold.
+Script 71A model input readiness,PASS,Corrected 171-case readiness report verified.
+Script 72A1 corrected ROI audit,PASS,Audited=171; failed validations=0
+Script 72A3 TCIA background audit,PASS,Patients=80; errors=0; failed validations=0

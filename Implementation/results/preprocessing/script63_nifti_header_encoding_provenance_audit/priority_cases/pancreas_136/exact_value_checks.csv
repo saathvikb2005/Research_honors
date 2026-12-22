@@ -1,0 +1,6 @@
+case_id,cohort,target_value,raw_exact_count,scaled_exact_count
+pancreas_136,MSD,-3024.0,0,0
+pancreas_136,MSD,-2048.0,0,0
+pancreas_136,MSD,-1024.0,2845193,2845193
+pancreas_136,MSD,-1218.0,1,1
+pancreas_136,MSD,-1114.0,251,251

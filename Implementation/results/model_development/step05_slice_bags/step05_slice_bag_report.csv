@@ -1,0 +1,4 @@
+patient_id,cohort,label,original_shape,slice_count,bag_shape,minimum,maximum,status,output
+C3L_00395,CPTAC-PDA,1,"(251, 512, 512)",48,"(48, 1, 224, 224)",0.0,1.0,PASS,D:\RESEARCH HONORS\Implementation\results\model_development\step05_slice_bags\C3L_00395_slice_bag.npz
+pancreas_009,MSD,1,"(79, 512, 512)",33,"(33, 1, 224, 224)",0.0,1.0,PASS,D:\RESEARCH HONORS\Implementation\results\model_development\step05_slice_bags\pancreas_009_slice_bag.npz
+PANCREAS_0001,TCIA-Pancreas-CT,0,"(240, 512, 512)",71,"(71, 1, 224, 224)",0.0,1.0,PASS,D:\RESEARCH HONORS\Implementation\results\model_development\step05_slice_bags\PANCREAS_0001_slice_bag.npz

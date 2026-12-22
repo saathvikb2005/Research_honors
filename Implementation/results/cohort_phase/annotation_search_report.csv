@@ -1,0 +1,994 @@
+filename,extension,size_MB,path
+metadata.csv,.csv,0.046,D:\RESEARCH HONORS\DATASETS\DATASET-1 website\metadata\metadata.csv
+Task07_Pancreas.tar,.tar,11720.63,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas.tar
+._Task07_Pancreas,,0.0,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\._Task07_Pancreas
+._dataset.json,.json,0.0,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\._dataset.json
+._labelsTr,,0.0,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\._labelsTr
+dataset.json,.json,0.027,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\dataset.json
+._pancreas_001.nii.gz,.nii.gz,0.0,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\._pancreas_001.nii.gz
+._pancreas_004.nii.gz,.nii.gz,0.0,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\._pancreas_004.nii.gz
+pancreas_001.nii.gz,.nii.gz,32.162,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_001.nii.gz
+pancreas_004.nii.gz,.nii.gz,29.193,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_004.nii.gz
+pancreas_005.nii.gz,.nii.gz,26.988,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_005.nii.gz
+pancreas_006.nii.gz,.nii.gz,29.293,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_006.nii.gz
+pancreas_010.nii.gz,.nii.gz,51.048,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_010.nii.gz
+pancreas_012.nii.gz,.nii.gz,28.984,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_012.nii.gz
+pancreas_015.nii.gz,.nii.gz,25.199,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_015.nii.gz
+pancreas_016.nii.gz,.nii.gz,25.383,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_016.nii.gz
+pancreas_018.nii.gz,.nii.gz,24.283,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_018.nii.gz
+pancreas_019.nii.gz,.nii.gz,24.947,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_019.nii.gz
+pancreas_021.nii.gz,.nii.gz,25.499,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_021.nii.gz
+pancreas_024.nii.gz,.nii.gz,32.0,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_024.nii.gz
+pancreas_025.nii.gz,.nii.gz,22.279,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_025.nii.gz
+pancreas_028.nii.gz,.nii.gz,23.384,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_028.nii.gz
+pancreas_029.nii.gz,.nii.gz,29.421,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_029.nii.gz
+pancreas_032.nii.gz,.nii.gz,22.625,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_032.nii.gz
+pancreas_035.nii.gz,.nii.gz,19.734,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_035.nii.gz
+pancreas_037.nii.gz,.nii.gz,20.245,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_037.nii.gz
+pancreas_040.nii.gz,.nii.gz,12.963,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_040.nii.gz
+pancreas_041.nii.gz,.nii.gz,39.95,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_041.nii.gz
+pancreas_042.nii.gz,.nii.gz,13.583,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_042.nii.gz
+pancreas_043.nii.gz,.nii.gz,11.153,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_043.nii.gz
+pancreas_045.nii.gz,.nii.gz,11.008,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_045.nii.gz
+pancreas_046.nii.gz,.nii.gz,30.872,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_046.nii.gz
+pancreas_048.nii.gz,.nii.gz,37.378,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_048.nii.gz
+pancreas_049.nii.gz,.nii.gz,25.886,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_049.nii.gz
+pancreas_050.nii.gz,.nii.gz,24.445,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_050.nii.gz
+pancreas_051.nii.gz,.nii.gz,28.939,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_051.nii.gz
+pancreas_052.nii.gz,.nii.gz,25.62,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_052.nii.gz
+pancreas_055.nii.gz,.nii.gz,28.003,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_055.nii.gz
+pancreas_056.nii.gz,.nii.gz,24.75,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_056.nii.gz
+pancreas_058.nii.gz,.nii.gz,24.698,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_058.nii.gz
+pancreas_061.nii.gz,.nii.gz,29.075,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_061.nii.gz
+pancreas_064.nii.gz,.nii.gz,27.032,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_064.nii.gz
+pancreas_066.nii.gz,.nii.gz,30.863,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_066.nii.gz
+pancreas_067.nii.gz,.nii.gz,31.01,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_067.nii.gz
+pancreas_069.nii.gz,.nii.gz,25.972,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_069.nii.gz
+pancreas_070.nii.gz,.nii.gz,31.345,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_070.nii.gz
+pancreas_071.nii.gz,.nii.gz,25.848,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_071.nii.gz
+pancreas_074.nii.gz,.nii.gz,9.396,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_074.nii.gz
+pancreas_075.nii.gz,.nii.gz,33.645,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_075.nii.gz
+pancreas_077.nii.gz,.nii.gz,22.065,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_077.nii.gz
+pancreas_078.nii.gz,.nii.gz,20.964,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_078.nii.gz
+pancreas_080.nii.gz,.nii.gz,29.199,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_080.nii.gz
+pancreas_081.nii.gz,.nii.gz,13.58,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_081.nii.gz
+pancreas_083.nii.gz,.nii.gz,23.666,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_083.nii.gz
+pancreas_084.nii.gz,.nii.gz,21.899,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_084.nii.gz
+pancreas_086.nii.gz,.nii.gz,15.006,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_086.nii.gz
+pancreas_087.nii.gz,.nii.gz,25.419,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_087.nii.gz
+pancreas_088.nii.gz,.nii.gz,29.872,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_088.nii.gz
+pancreas_089.nii.gz,.nii.gz,26.902,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_089.nii.gz
+pancreas_091.nii.gz,.nii.gz,20.826,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_091.nii.gz
+pancreas_092.nii.gz,.nii.gz,30.216,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_092.nii.gz
+pancreas_093.nii.gz,.nii.gz,28.255,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_093.nii.gz
+pancreas_094.nii.gz,.nii.gz,25.359,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_094.nii.gz
+pancreas_095.nii.gz,.nii.gz,27.23,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_095.nii.gz
+pancreas_096.nii.gz,.nii.gz,31.986,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_096.nii.gz
+pancreas_098.nii.gz,.nii.gz,43.997,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_098.nii.gz
+pancreas_099.nii.gz,.nii.gz,12.787,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_099.nii.gz
+pancreas_100.nii.gz,.nii.gz,30.33,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_100.nii.gz
+pancreas_101.nii.gz,.nii.gz,32.719,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_101.nii.gz
+pancreas_102.nii.gz,.nii.gz,28.275,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_102.nii.gz
+pancreas_103.nii.gz,.nii.gz,26.367,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_103.nii.gz
+pancreas_104.nii.gz,.nii.gz,28.998,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_104.nii.gz
+pancreas_105.nii.gz,.nii.gz,31.052,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_105.nii.gz
+pancreas_106.nii.gz,.nii.gz,16.277,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_106.nii.gz
+pancreas_107.nii.gz,.nii.gz,29.834,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_107.nii.gz
+pancreas_109.nii.gz,.nii.gz,30.985,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_109.nii.gz
+pancreas_110.nii.gz,.nii.gz,26.939,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_110.nii.gz
+pancreas_111.nii.gz,.nii.gz,16.845,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_111.nii.gz
+pancreas_113.nii.gz,.nii.gz,29.766,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_113.nii.gz
+pancreas_114.nii.gz,.nii.gz,27.774,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_114.nii.gz
+pancreas_117.nii.gz,.nii.gz,45.333,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_117.nii.gz
+pancreas_119.nii.gz,.nii.gz,23.276,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_119.nii.gz
+pancreas_120.nii.gz,.nii.gz,33.975,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_120.nii.gz
+pancreas_122.nii.gz,.nii.gz,29.599,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_122.nii.gz
+pancreas_124.nii.gz,.nii.gz,25.108,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_124.nii.gz
+pancreas_125.nii.gz,.nii.gz,29.935,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_125.nii.gz
+pancreas_126.nii.gz,.nii.gz,20.136,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_126.nii.gz
+pancreas_127.nii.gz,.nii.gz,39.681,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_127.nii.gz
+pancreas_129.nii.gz,.nii.gz,14.469,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_129.nii.gz
+pancreas_130.nii.gz,.nii.gz,45.411,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_130.nii.gz
+pancreas_131.nii.gz,.nii.gz,18.635,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_131.nii.gz
+pancreas_135.nii.gz,.nii.gz,17.523,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_135.nii.gz
+pancreas_137.nii.gz,.nii.gz,25.553,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_137.nii.gz
+pancreas_138.nii.gz,.nii.gz,27.841,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_138.nii.gz
+pancreas_140.nii.gz,.nii.gz,16.176,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_140.nii.gz
+pancreas_145.nii.gz,.nii.gz,24.676,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_145.nii.gz
+pancreas_147.nii.gz,.nii.gz,24.856,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_147.nii.gz
+pancreas_148.nii.gz,.nii.gz,12.389,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_148.nii.gz
+pancreas_149.nii.gz,.nii.gz,23.105,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_149.nii.gz
+pancreas_155.nii.gz,.nii.gz,26.292,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_155.nii.gz
+pancreas_157.nii.gz,.nii.gz,23.643,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_157.nii.gz
+pancreas_158.nii.gz,.nii.gz,20.55,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_158.nii.gz
+pancreas_159.nii.gz,.nii.gz,25.737,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_159.nii.gz
+pancreas_160.nii.gz,.nii.gz,21.557,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_160.nii.gz
+pancreas_165.nii.gz,.nii.gz,24.343,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_165.nii.gz
+pancreas_166.nii.gz,.nii.gz,27.692,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_166.nii.gz
+pancreas_167.nii.gz,.nii.gz,30.365,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_167.nii.gz
+pancreas_169.nii.gz,.nii.gz,24.874,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_169.nii.gz
+pancreas_170.nii.gz,.nii.gz,30.776,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_170.nii.gz
+pancreas_172.nii.gz,.nii.gz,28.94,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_172.nii.gz
+pancreas_173.nii.gz,.nii.gz,24.174,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_173.nii.gz
+pancreas_175.nii.gz,.nii.gz,26.955,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_175.nii.gz
+pancreas_178.nii.gz,.nii.gz,32.249,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_178.nii.gz
+pancreas_179.nii.gz,.nii.gz,25.442,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_179.nii.gz
+pancreas_180.nii.gz,.nii.gz,27.454,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_180.nii.gz
+pancreas_181.nii.gz,.nii.gz,23.048,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_181.nii.gz
+pancreas_182.nii.gz,.nii.gz,23.015,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_182.nii.gz
+pancreas_183.nii.gz,.nii.gz,20.178,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_183.nii.gz
+pancreas_186.nii.gz,.nii.gz,13.528,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_186.nii.gz
+pancreas_187.nii.gz,.nii.gz,28.114,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_187.nii.gz
+pancreas_191.nii.gz,.nii.gz,16.998,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_191.nii.gz
+pancreas_193.nii.gz,.nii.gz,34.778,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_193.nii.gz
+pancreas_194.nii.gz,.nii.gz,28.979,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_194.nii.gz
+pancreas_196.nii.gz,.nii.gz,27.574,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_196.nii.gz
+pancreas_197.nii.gz,.nii.gz,20.604,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_197.nii.gz
+pancreas_198.nii.gz,.nii.gz,32.131,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_198.nii.gz
+pancreas_199.nii.gz,.nii.gz,27.254,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_199.nii.gz
+pancreas_200.nii.gz,.nii.gz,26.289,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_200.nii.gz
+pancreas_201.nii.gz,.nii.gz,21.332,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_201.nii.gz
+pancreas_203.nii.gz,.nii.gz,31.166,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_203.nii.gz
+pancreas_204.nii.gz,.nii.gz,20.261,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_204.nii.gz
+pancreas_207.nii.gz,.nii.gz,25.475,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_207.nii.gz
+pancreas_209.nii.gz,.nii.gz,29.512,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_209.nii.gz
+pancreas_210.nii.gz,.nii.gz,27.856,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_210.nii.gz
+pancreas_211.nii.gz,.nii.gz,36.483,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_211.nii.gz
+pancreas_212.nii.gz,.nii.gz,29.885,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_212.nii.gz
+pancreas_213.nii.gz,.nii.gz,28.07,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_213.nii.gz
+pancreas_214.nii.gz,.nii.gz,32.102,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_214.nii.gz
+pancreas_215.nii.gz,.nii.gz,29.849,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_215.nii.gz
+pancreas_217.nii.gz,.nii.gz,33.054,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_217.nii.gz
+pancreas_218.nii.gz,.nii.gz,30.528,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_218.nii.gz
+pancreas_219.nii.gz,.nii.gz,58.836,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_219.nii.gz
+pancreas_222.nii.gz,.nii.gz,22.763,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_222.nii.gz
+pancreas_224.nii.gz,.nii.gz,27.97,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_224.nii.gz
+pancreas_225.nii.gz,.nii.gz,23.91,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_225.nii.gz
+pancreas_226.nii.gz,.nii.gz,30.405,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_226.nii.gz
+pancreas_227.nii.gz,.nii.gz,26.448,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_227.nii.gz
+pancreas_228.nii.gz,.nii.gz,30.685,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_228.nii.gz
+pancreas_229.nii.gz,.nii.gz,26.503,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_229.nii.gz
+pancreas_230.nii.gz,.nii.gz,28.999,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_230.nii.gz
+pancreas_231.nii.gz,.nii.gz,27.591,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_231.nii.gz
+pancreas_234.nii.gz,.nii.gz,22.488,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_234.nii.gz
+pancreas_235.nii.gz,.nii.gz,23.198,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_235.nii.gz
+pancreas_236.nii.gz,.nii.gz,23.567,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_236.nii.gz
+pancreas_239.nii.gz,.nii.gz,27.228,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_239.nii.gz
+pancreas_241.nii.gz,.nii.gz,28.776,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_241.nii.gz
+pancreas_242.nii.gz,.nii.gz,29.287,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_242.nii.gz
+pancreas_243.nii.gz,.nii.gz,14.847,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_243.nii.gz
+pancreas_244.nii.gz,.nii.gz,29.239,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_244.nii.gz
+pancreas_246.nii.gz,.nii.gz,29.536,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_246.nii.gz
+pancreas_247.nii.gz,.nii.gz,25.488,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_247.nii.gz
+pancreas_249.nii.gz,.nii.gz,35.394,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_249.nii.gz
+pancreas_253.nii.gz,.nii.gz,27.487,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_253.nii.gz
+pancreas_254.nii.gz,.nii.gz,27.064,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_254.nii.gz
+pancreas_255.nii.gz,.nii.gz,29.362,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_255.nii.gz
+pancreas_256.nii.gz,.nii.gz,24.357,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_256.nii.gz
+pancreas_258.nii.gz,.nii.gz,23.065,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_258.nii.gz
+pancreas_259.nii.gz,.nii.gz,25.345,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_259.nii.gz
+pancreas_261.nii.gz,.nii.gz,46.67,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_261.nii.gz
+pancreas_262.nii.gz,.nii.gz,20.524,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_262.nii.gz
+pancreas_264.nii.gz,.nii.gz,33.389,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_264.nii.gz
+pancreas_265.nii.gz,.nii.gz,22.361,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_265.nii.gz
+pancreas_266.nii.gz,.nii.gz,26.918,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_266.nii.gz
+pancreas_267.nii.gz,.nii.gz,26.378,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_267.nii.gz
+pancreas_268.nii.gz,.nii.gz,18.217,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_268.nii.gz
+pancreas_269.nii.gz,.nii.gz,33.364,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_269.nii.gz
+pancreas_270.nii.gz,.nii.gz,25.849,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_270.nii.gz
+pancreas_274.nii.gz,.nii.gz,34.512,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_274.nii.gz
+pancreas_275.nii.gz,.nii.gz,32.069,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_275.nii.gz
+pancreas_276.nii.gz,.nii.gz,25.525,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_276.nii.gz
+pancreas_277.nii.gz,.nii.gz,29.257,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_277.nii.gz
+pancreas_278.nii.gz,.nii.gz,31.452,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_278.nii.gz
+pancreas_279.nii.gz,.nii.gz,23.83,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_279.nii.gz
+pancreas_280.nii.gz,.nii.gz,24.953,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_280.nii.gz
+pancreas_283.nii.gz,.nii.gz,31.194,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_283.nii.gz
+pancreas_284.nii.gz,.nii.gz,25.36,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_284.nii.gz
+pancreas_285.nii.gz,.nii.gz,35.037,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_285.nii.gz
+pancreas_286.nii.gz,.nii.gz,27.743,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_286.nii.gz
+pancreas_287.nii.gz,.nii.gz,27.429,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_287.nii.gz
+pancreas_289.nii.gz,.nii.gz,28.553,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_289.nii.gz
+pancreas_290.nii.gz,.nii.gz,26.792,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_290.nii.gz
+pancreas_291.nii.gz,.nii.gz,26.792,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_291.nii.gz
+pancreas_292.nii.gz,.nii.gz,28.6,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_292.nii.gz
+pancreas_293.nii.gz,.nii.gz,33.313,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_293.nii.gz
+pancreas_294.nii.gz,.nii.gz,27.184,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_294.nii.gz
+pancreas_295.nii.gz,.nii.gz,31.41,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_295.nii.gz
+pancreas_296.nii.gz,.nii.gz,11.721,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_296.nii.gz
+pancreas_297.nii.gz,.nii.gz,29.394,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_297.nii.gz
+pancreas_298.nii.gz,.nii.gz,26.379,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_298.nii.gz
+pancreas_299.nii.gz,.nii.gz,23.694,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_299.nii.gz
+pancreas_300.nii.gz,.nii.gz,22.262,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_300.nii.gz
+pancreas_301.nii.gz,.nii.gz,24.485,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_301.nii.gz
+pancreas_302.nii.gz,.nii.gz,22.539,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_302.nii.gz
+pancreas_303.nii.gz,.nii.gz,31.362,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_303.nii.gz
+pancreas_304.nii.gz,.nii.gz,26.53,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_304.nii.gz
+pancreas_305.nii.gz,.nii.gz,21.387,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_305.nii.gz
+pancreas_308.nii.gz,.nii.gz,31.114,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_308.nii.gz
+pancreas_309.nii.gz,.nii.gz,28.698,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_309.nii.gz
+pancreas_310.nii.gz,.nii.gz,23.217,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_310.nii.gz
+pancreas_311.nii.gz,.nii.gz,25.621,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_311.nii.gz
+pancreas_312.nii.gz,.nii.gz,18.917,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_312.nii.gz
+pancreas_313.nii.gz,.nii.gz,27.415,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_313.nii.gz
+pancreas_315.nii.gz,.nii.gz,25.394,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_315.nii.gz
+pancreas_316.nii.gz,.nii.gz,25.494,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_316.nii.gz
+pancreas_318.nii.gz,.nii.gz,31.13,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_318.nii.gz
+pancreas_320.nii.gz,.nii.gz,26.685,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_320.nii.gz
+pancreas_321.nii.gz,.nii.gz,33.973,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_321.nii.gz
+pancreas_323.nii.gz,.nii.gz,25.046,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_323.nii.gz
+pancreas_325.nii.gz,.nii.gz,27.618,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_325.nii.gz
+pancreas_326.nii.gz,.nii.gz,25.858,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_326.nii.gz
+pancreas_327.nii.gz,.nii.gz,26.483,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_327.nii.gz
+pancreas_328.nii.gz,.nii.gz,26.715,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_328.nii.gz
+pancreas_329.nii.gz,.nii.gz,22.668,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_329.nii.gz
+pancreas_330.nii.gz,.nii.gz,25.241,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_330.nii.gz
+pancreas_331.nii.gz,.nii.gz,28.766,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_331.nii.gz
+pancreas_333.nii.gz,.nii.gz,29.097,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_333.nii.gz
+pancreas_334.nii.gz,.nii.gz,23.99,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_334.nii.gz
+pancreas_336.nii.gz,.nii.gz,27.127,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_336.nii.gz
+pancreas_339.nii.gz,.nii.gz,31.028,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_339.nii.gz
+pancreas_342.nii.gz,.nii.gz,32.719,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_342.nii.gz
+pancreas_343.nii.gz,.nii.gz,24.727,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_343.nii.gz
+pancreas_344.nii.gz,.nii.gz,32.549,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_344.nii.gz
+pancreas_345.nii.gz,.nii.gz,23.122,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_345.nii.gz
+pancreas_346.nii.gz,.nii.gz,29.747,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_346.nii.gz
+pancreas_347.nii.gz,.nii.gz,23.89,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_347.nii.gz
+pancreas_348.nii.gz,.nii.gz,26.265,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_348.nii.gz
+pancreas_350.nii.gz,.nii.gz,26.911,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_350.nii.gz
+pancreas_351.nii.gz,.nii.gz,25.149,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_351.nii.gz
+pancreas_354.nii.gz,.nii.gz,21.805,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_354.nii.gz
+pancreas_355.nii.gz,.nii.gz,23.641,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_355.nii.gz
+pancreas_356.nii.gz,.nii.gz,23.245,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_356.nii.gz
+pancreas_357.nii.gz,.nii.gz,14.82,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_357.nii.gz
+pancreas_358.nii.gz,.nii.gz,25.984,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_358.nii.gz
+pancreas_360.nii.gz,.nii.gz,10.431,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_360.nii.gz
+pancreas_361.nii.gz,.nii.gz,20.2,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_361.nii.gz
+pancreas_362.nii.gz,.nii.gz,13.378,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_362.nii.gz
+pancreas_364.nii.gz,.nii.gz,26.817,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_364.nii.gz
+pancreas_365.nii.gz,.nii.gz,29.471,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_365.nii.gz
+pancreas_366.nii.gz,.nii.gz,35.687,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_366.nii.gz
+pancreas_367.nii.gz,.nii.gz,30.586,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_367.nii.gz
+pancreas_369.nii.gz,.nii.gz,27.21,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_369.nii.gz
+pancreas_370.nii.gz,.nii.gz,29.927,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_370.nii.gz
+pancreas_372.nii.gz,.nii.gz,24.285,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_372.nii.gz
+pancreas_374.nii.gz,.nii.gz,39.45,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_374.nii.gz
+pancreas_375.nii.gz,.nii.gz,33.518,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_375.nii.gz
+pancreas_376.nii.gz,.nii.gz,31.997,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_376.nii.gz
+pancreas_377.nii.gz,.nii.gz,15.075,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_377.nii.gz
+pancreas_378.nii.gz,.nii.gz,26.46,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_378.nii.gz
+pancreas_379.nii.gz,.nii.gz,114.363,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_379.nii.gz
+pancreas_380.nii.gz,.nii.gz,16.402,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_380.nii.gz
+pancreas_382.nii.gz,.nii.gz,30.833,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_382.nii.gz
+pancreas_385.nii.gz,.nii.gz,12.737,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_385.nii.gz
+pancreas_386.nii.gz,.nii.gz,23.068,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_386.nii.gz
+pancreas_387.nii.gz,.nii.gz,14.474,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_387.nii.gz
+pancreas_388.nii.gz,.nii.gz,15.909,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_388.nii.gz
+pancreas_389.nii.gz,.nii.gz,33.901,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_389.nii.gz
+pancreas_391.nii.gz,.nii.gz,22.586,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_391.nii.gz
+pancreas_392.nii.gz,.nii.gz,17.307,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_392.nii.gz
+pancreas_393.nii.gz,.nii.gz,33.724,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_393.nii.gz
+pancreas_395.nii.gz,.nii.gz,43.701,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_395.nii.gz
+pancreas_398.nii.gz,.nii.gz,28.593,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_398.nii.gz
+pancreas_399.nii.gz,.nii.gz,15.68,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_399.nii.gz
+pancreas_400.nii.gz,.nii.gz,30.514,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_400.nii.gz
+pancreas_401.nii.gz,.nii.gz,34.316,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_401.nii.gz
+pancreas_402.nii.gz,.nii.gz,38.073,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_402.nii.gz
+pancreas_404.nii.gz,.nii.gz,30.696,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_404.nii.gz
+pancreas_405.nii.gz,.nii.gz,23.578,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_405.nii.gz
+pancreas_406.nii.gz,.nii.gz,22.342,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_406.nii.gz
+pancreas_409.nii.gz,.nii.gz,220.246,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_409.nii.gz
+pancreas_410.nii.gz,.nii.gz,28.602,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_410.nii.gz
+pancreas_411.nii.gz,.nii.gz,29.877,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_411.nii.gz
+pancreas_412.nii.gz,.nii.gz,52.327,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_412.nii.gz
+pancreas_413.nii.gz,.nii.gz,25.196,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_413.nii.gz
+pancreas_414.nii.gz,.nii.gz,46.142,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_414.nii.gz
+pancreas_415.nii.gz,.nii.gz,17.571,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_415.nii.gz
+pancreas_416.nii.gz,.nii.gz,33.162,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_416.nii.gz
+pancreas_418.nii.gz,.nii.gz,12.895,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_418.nii.gz
+pancreas_419.nii.gz,.nii.gz,10.757,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_419.nii.gz
+pancreas_421.nii.gz,.nii.gz,37.902,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTr\pancreas_421.nii.gz
+._pancreas_002.nii.gz,.nii.gz,0.0,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\._pancreas_002.nii.gz
+._pancreas_003.nii.gz,.nii.gz,0.0,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\._pancreas_003.nii.gz
+._pancreas_023.nii.gz,.nii.gz,0.0,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\._pancreas_023.nii.gz
+._pancreas_065.nii.gz,.nii.gz,0.0,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\._pancreas_065.nii.gz
+._pancreas_161.nii.gz,.nii.gz,0.0,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\._pancreas_161.nii.gz
+._pancreas_223.nii.gz,.nii.gz,0.0,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\._pancreas_223.nii.gz
+._pancreas_403.nii.gz,.nii.gz,0.0,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\._pancreas_403.nii.gz
+pancreas_002.nii.gz,.nii.gz,22.464,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_002.nii.gz
+pancreas_003.nii.gz,.nii.gz,29.201,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_003.nii.gz
+pancreas_007.nii.gz,.nii.gz,30.685,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_007.nii.gz
+pancreas_008.nii.gz,.nii.gz,21.966,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_008.nii.gz
+pancreas_009.nii.gz,.nii.gz,23.439,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_009.nii.gz
+pancreas_013.nii.gz,.nii.gz,29.79,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_013.nii.gz
+pancreas_014.nii.gz,.nii.gz,22.968,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_014.nii.gz
+pancreas_017.nii.gz,.nii.gz,22.885,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_017.nii.gz
+pancreas_020.nii.gz,.nii.gz,21.306,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_020.nii.gz
+pancreas_022.nii.gz,.nii.gz,23.153,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_022.nii.gz
+pancreas_023.nii.gz,.nii.gz,31.496,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_023.nii.gz
+pancreas_026.nii.gz,.nii.gz,22.796,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_026.nii.gz
+pancreas_027.nii.gz,.nii.gz,22.625,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_027.nii.gz
+pancreas_030.nii.gz,.nii.gz,25.321,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_030.nii.gz
+pancreas_031.nii.gz,.nii.gz,32.685,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_031.nii.gz
+pancreas_033.nii.gz,.nii.gz,52.168,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_033.nii.gz
+pancreas_034.nii.gz,.nii.gz,26.772,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_034.nii.gz
+pancreas_036.nii.gz,.nii.gz,22.639,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_036.nii.gz
+pancreas_038.nii.gz,.nii.gz,13.006,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_038.nii.gz
+pancreas_039.nii.gz,.nii.gz,23.312,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_039.nii.gz
+pancreas_044.nii.gz,.nii.gz,26.931,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_044.nii.gz
+pancreas_047.nii.gz,.nii.gz,27.825,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_047.nii.gz
+pancreas_053.nii.gz,.nii.gz,18.753,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_053.nii.gz
+pancreas_054.nii.gz,.nii.gz,22.874,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_054.nii.gz
+pancreas_057.nii.gz,.nii.gz,22.936,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_057.nii.gz
+pancreas_059.nii.gz,.nii.gz,31.118,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_059.nii.gz
+pancreas_060.nii.gz,.nii.gz,27.806,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_060.nii.gz
+pancreas_062.nii.gz,.nii.gz,28.877,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_062.nii.gz
+pancreas_063.nii.gz,.nii.gz,33.237,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_063.nii.gz
+pancreas_065.nii.gz,.nii.gz,14.011,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_065.nii.gz
+pancreas_068.nii.gz,.nii.gz,28.062,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_068.nii.gz
+pancreas_072.nii.gz,.nii.gz,27.351,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_072.nii.gz
+pancreas_073.nii.gz,.nii.gz,11.705,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_073.nii.gz
+pancreas_076.nii.gz,.nii.gz,26.014,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_076.nii.gz
+pancreas_079.nii.gz,.nii.gz,25.129,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_079.nii.gz
+pancreas_082.nii.gz,.nii.gz,30.125,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_082.nii.gz
+pancreas_085.nii.gz,.nii.gz,216.539,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_085.nii.gz
+pancreas_090.nii.gz,.nii.gz,25.318,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_090.nii.gz
+pancreas_097.nii.gz,.nii.gz,22.895,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_097.nii.gz
+pancreas_108.nii.gz,.nii.gz,25.813,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_108.nii.gz
+pancreas_112.nii.gz,.nii.gz,44.356,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_112.nii.gz
+pancreas_115.nii.gz,.nii.gz,25.369,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_115.nii.gz
+pancreas_116.nii.gz,.nii.gz,44.605,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_116.nii.gz
+pancreas_118.nii.gz,.nii.gz,26.345,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_118.nii.gz
+pancreas_121.nii.gz,.nii.gz,11.708,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_121.nii.gz
+pancreas_123.nii.gz,.nii.gz,36.756,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_123.nii.gz
+pancreas_128.nii.gz,.nii.gz,20.508,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_128.nii.gz
+pancreas_132.nii.gz,.nii.gz,41.345,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_132.nii.gz
+pancreas_133.nii.gz,.nii.gz,26.741,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_133.nii.gz
+pancreas_134.nii.gz,.nii.gz,33.648,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_134.nii.gz
+pancreas_136.nii.gz,.nii.gz,14.148,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_136.nii.gz
+pancreas_139.nii.gz,.nii.gz,35.08,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_139.nii.gz
+pancreas_141.nii.gz,.nii.gz,39.099,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_141.nii.gz
+pancreas_142.nii.gz,.nii.gz,28.904,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_142.nii.gz
+pancreas_143.nii.gz,.nii.gz,16.616,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_143.nii.gz
+pancreas_144.nii.gz,.nii.gz,13.236,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_144.nii.gz
+pancreas_146.nii.gz,.nii.gz,12.491,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_146.nii.gz
+pancreas_150.nii.gz,.nii.gz,18.67,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_150.nii.gz
+pancreas_151.nii.gz,.nii.gz,51.688,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_151.nii.gz
+pancreas_152.nii.gz,.nii.gz,36.499,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_152.nii.gz
+pancreas_153.nii.gz,.nii.gz,25.899,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_153.nii.gz
+pancreas_154.nii.gz,.nii.gz,28.688,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_154.nii.gz
+pancreas_156.nii.gz,.nii.gz,28.189,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_156.nii.gz
+pancreas_161.nii.gz,.nii.gz,19.027,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_161.nii.gz
+pancreas_162.nii.gz,.nii.gz,20.655,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_162.nii.gz
+pancreas_163.nii.gz,.nii.gz,25.386,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_163.nii.gz
+pancreas_164.nii.gz,.nii.gz,24.102,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_164.nii.gz
+pancreas_168.nii.gz,.nii.gz,30.289,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_168.nii.gz
+pancreas_171.nii.gz,.nii.gz,30.793,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_171.nii.gz
+pancreas_174.nii.gz,.nii.gz,26.825,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_174.nii.gz
+pancreas_176.nii.gz,.nii.gz,27.478,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_176.nii.gz
+pancreas_177.nii.gz,.nii.gz,30.633,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_177.nii.gz
+pancreas_184.nii.gz,.nii.gz,24.305,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_184.nii.gz
+pancreas_185.nii.gz,.nii.gz,26.604,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_185.nii.gz
+pancreas_188.nii.gz,.nii.gz,25.716,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_188.nii.gz
+pancreas_189.nii.gz,.nii.gz,25.877,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_189.nii.gz
+pancreas_190.nii.gz,.nii.gz,27.059,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_190.nii.gz
+pancreas_192.nii.gz,.nii.gz,24.96,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_192.nii.gz
+pancreas_195.nii.gz,.nii.gz,28.188,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_195.nii.gz
+pancreas_202.nii.gz,.nii.gz,23.791,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_202.nii.gz
+pancreas_205.nii.gz,.nii.gz,23.837,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_205.nii.gz
+pancreas_206.nii.gz,.nii.gz,27.532,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_206.nii.gz
+pancreas_208.nii.gz,.nii.gz,13.925,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_208.nii.gz
+pancreas_216.nii.gz,.nii.gz,29.479,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_216.nii.gz
+pancreas_220.nii.gz,.nii.gz,26.354,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_220.nii.gz
+pancreas_221.nii.gz,.nii.gz,28.532,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_221.nii.gz
+pancreas_223.nii.gz,.nii.gz,32.107,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_223.nii.gz
+pancreas_232.nii.gz,.nii.gz,31.97,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_232.nii.gz
+pancreas_233.nii.gz,.nii.gz,32.048,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_233.nii.gz
+pancreas_237.nii.gz,.nii.gz,31.29,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_237.nii.gz
+pancreas_238.nii.gz,.nii.gz,27.416,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_238.nii.gz
+pancreas_240.nii.gz,.nii.gz,36.09,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_240.nii.gz
+pancreas_245.nii.gz,.nii.gz,29.352,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_245.nii.gz
+pancreas_248.nii.gz,.nii.gz,27.767,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_248.nii.gz
+pancreas_250.nii.gz,.nii.gz,22.27,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_250.nii.gz
+pancreas_251.nii.gz,.nii.gz,17.742,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_251.nii.gz
+pancreas_252.nii.gz,.nii.gz,26.171,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_252.nii.gz
+pancreas_257.nii.gz,.nii.gz,26.924,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_257.nii.gz
+pancreas_260.nii.gz,.nii.gz,32.395,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_260.nii.gz
+pancreas_263.nii.gz,.nii.gz,32.095,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_263.nii.gz
+pancreas_271.nii.gz,.nii.gz,22.898,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_271.nii.gz
+pancreas_272.nii.gz,.nii.gz,28.818,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_272.nii.gz
+pancreas_273.nii.gz,.nii.gz,28.974,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_273.nii.gz
+pancreas_281.nii.gz,.nii.gz,30.795,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_281.nii.gz
+pancreas_282.nii.gz,.nii.gz,23.371,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_282.nii.gz
+pancreas_288.nii.gz,.nii.gz,25.424,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_288.nii.gz
+pancreas_306.nii.gz,.nii.gz,24.775,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_306.nii.gz
+pancreas_307.nii.gz,.nii.gz,25.586,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_307.nii.gz
+pancreas_314.nii.gz,.nii.gz,23.447,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_314.nii.gz
+pancreas_317.nii.gz,.nii.gz,30.018,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_317.nii.gz
+pancreas_319.nii.gz,.nii.gz,33.532,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_319.nii.gz
+pancreas_322.nii.gz,.nii.gz,26.526,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_322.nii.gz
+pancreas_324.nii.gz,.nii.gz,24.837,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_324.nii.gz
+pancreas_332.nii.gz,.nii.gz,24.341,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_332.nii.gz
+pancreas_335.nii.gz,.nii.gz,26.548,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_335.nii.gz
+pancreas_337.nii.gz,.nii.gz,29.158,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_337.nii.gz
+pancreas_338.nii.gz,.nii.gz,30.214,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_338.nii.gz
+pancreas_340.nii.gz,.nii.gz,21.142,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_340.nii.gz
+pancreas_341.nii.gz,.nii.gz,28.677,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_341.nii.gz
+pancreas_349.nii.gz,.nii.gz,28.114,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_349.nii.gz
+pancreas_352.nii.gz,.nii.gz,26.385,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_352.nii.gz
+pancreas_353.nii.gz,.nii.gz,23.614,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_353.nii.gz
+pancreas_359.nii.gz,.nii.gz,17.957,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_359.nii.gz
+pancreas_363.nii.gz,.nii.gz,18.207,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_363.nii.gz
+pancreas_368.nii.gz,.nii.gz,26.213,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_368.nii.gz
+pancreas_371.nii.gz,.nii.gz,35.78,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_371.nii.gz
+pancreas_373.nii.gz,.nii.gz,16.3,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_373.nii.gz
+pancreas_381.nii.gz,.nii.gz,18.04,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_381.nii.gz
+pancreas_383.nii.gz,.nii.gz,29.456,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_383.nii.gz
+pancreas_384.nii.gz,.nii.gz,27.497,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_384.nii.gz
+pancreas_390.nii.gz,.nii.gz,42.713,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_390.nii.gz
+pancreas_394.nii.gz,.nii.gz,53.59,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_394.nii.gz
+pancreas_396.nii.gz,.nii.gz,27.707,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_396.nii.gz
+pancreas_397.nii.gz,.nii.gz,14.091,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_397.nii.gz
+pancreas_403.nii.gz,.nii.gz,24.813,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_403.nii.gz
+pancreas_407.nii.gz,.nii.gz,29.191,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_407.nii.gz
+pancreas_408.nii.gz,.nii.gz,39.902,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_408.nii.gz
+pancreas_417.nii.gz,.nii.gz,28.383,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_417.nii.gz
+pancreas_420.nii.gz,.nii.gz,27.143,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\imagesTs\pancreas_420.nii.gz
+._pancreas_004.nii.gz,.nii.gz,0.0,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\._pancreas_004.nii.gz
+pancreas_001.nii.gz,.nii.gz,0.033,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_001.nii.gz
+pancreas_004.nii.gz,.nii.gz,0.034,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_004.nii.gz
+pancreas_005.nii.gz,.nii.gz,0.031,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_005.nii.gz
+pancreas_006.nii.gz,.nii.gz,0.03,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_006.nii.gz
+pancreas_010.nii.gz,.nii.gz,0.057,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_010.nii.gz
+pancreas_012.nii.gz,.nii.gz,0.031,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_012.nii.gz
+pancreas_015.nii.gz,.nii.gz,0.027,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_015.nii.gz
+pancreas_016.nii.gz,.nii.gz,0.026,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_016.nii.gz
+pancreas_018.nii.gz,.nii.gz,0.026,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_018.nii.gz
+pancreas_019.nii.gz,.nii.gz,0.025,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_019.nii.gz
+pancreas_021.nii.gz,.nii.gz,0.028,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_021.nii.gz
+pancreas_024.nii.gz,.nii.gz,0.033,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_024.nii.gz
+pancreas_025.nii.gz,.nii.gz,0.026,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_025.nii.gz
+pancreas_028.nii.gz,.nii.gz,0.028,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_028.nii.gz
+pancreas_029.nii.gz,.nii.gz,0.032,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_029.nii.gz
+pancreas_032.nii.gz,.nii.gz,0.026,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_032.nii.gz
+pancreas_035.nii.gz,.nii.gz,0.023,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_035.nii.gz
+pancreas_037.nii.gz,.nii.gz,0.024,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_037.nii.gz
+pancreas_040.nii.gz,.nii.gz,0.015,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_040.nii.gz
+pancreas_041.nii.gz,.nii.gz,0.044,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_041.nii.gz
+pancreas_042.nii.gz,.nii.gz,0.016,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_042.nii.gz
+pancreas_043.nii.gz,.nii.gz,0.013,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_043.nii.gz
+pancreas_045.nii.gz,.nii.gz,0.012,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_045.nii.gz
+pancreas_046.nii.gz,.nii.gz,0.03,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_046.nii.gz
+pancreas_048.nii.gz,.nii.gz,0.034,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_048.nii.gz
+pancreas_049.nii.gz,.nii.gz,0.029,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_049.nii.gz
+pancreas_050.nii.gz,.nii.gz,0.024,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_050.nii.gz
+pancreas_051.nii.gz,.nii.gz,0.029,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_051.nii.gz
+pancreas_052.nii.gz,.nii.gz,0.028,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_052.nii.gz
+pancreas_055.nii.gz,.nii.gz,0.029,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_055.nii.gz
+pancreas_056.nii.gz,.nii.gz,0.025,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_056.nii.gz
+pancreas_058.nii.gz,.nii.gz,0.025,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_058.nii.gz
+pancreas_061.nii.gz,.nii.gz,0.029,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_061.nii.gz
+pancreas_064.nii.gz,.nii.gz,0.029,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_064.nii.gz
+pancreas_066.nii.gz,.nii.gz,0.027,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_066.nii.gz
+pancreas_067.nii.gz,.nii.gz,0.031,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_067.nii.gz
+pancreas_069.nii.gz,.nii.gz,0.028,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_069.nii.gz
+pancreas_070.nii.gz,.nii.gz,0.033,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_070.nii.gz
+pancreas_071.nii.gz,.nii.gz,0.027,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_071.nii.gz
+pancreas_074.nii.gz,.nii.gz,0.012,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_074.nii.gz
+pancreas_075.nii.gz,.nii.gz,0.04,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_075.nii.gz
+pancreas_077.nii.gz,.nii.gz,0.025,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_077.nii.gz
+pancreas_078.nii.gz,.nii.gz,0.024,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_078.nii.gz
+pancreas_080.nii.gz,.nii.gz,0.029,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_080.nii.gz
+pancreas_081.nii.gz,.nii.gz,0.014,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_081.nii.gz
+pancreas_083.nii.gz,.nii.gz,0.027,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_083.nii.gz
+pancreas_084.nii.gz,.nii.gz,0.026,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_084.nii.gz
+pancreas_086.nii.gz,.nii.gz,0.019,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_086.nii.gz
+pancreas_087.nii.gz,.nii.gz,0.023,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_087.nii.gz
+pancreas_088.nii.gz,.nii.gz,0.035,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_088.nii.gz
+pancreas_089.nii.gz,.nii.gz,0.028,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_089.nii.gz
+pancreas_091.nii.gz,.nii.gz,0.024,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_091.nii.gz
+pancreas_092.nii.gz,.nii.gz,0.025,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_092.nii.gz
+pancreas_093.nii.gz,.nii.gz,0.029,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_093.nii.gz
+pancreas_094.nii.gz,.nii.gz,0.031,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_094.nii.gz
+pancreas_095.nii.gz,.nii.gz,0.03,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_095.nii.gz
+pancreas_096.nii.gz,.nii.gz,0.033,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_096.nii.gz
+pancreas_098.nii.gz,.nii.gz,0.041,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_098.nii.gz
+pancreas_099.nii.gz,.nii.gz,0.016,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_099.nii.gz
+pancreas_100.nii.gz,.nii.gz,0.03,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_100.nii.gz
+pancreas_101.nii.gz,.nii.gz,0.028,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_101.nii.gz
+pancreas_102.nii.gz,.nii.gz,0.028,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_102.nii.gz
+pancreas_103.nii.gz,.nii.gz,0.027,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_103.nii.gz
+pancreas_104.nii.gz,.nii.gz,0.028,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_104.nii.gz
+pancreas_105.nii.gz,.nii.gz,0.027,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_105.nii.gz
+pancreas_106.nii.gz,.nii.gz,0.017,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_106.nii.gz
+pancreas_107.nii.gz,.nii.gz,0.03,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_107.nii.gz
+pancreas_109.nii.gz,.nii.gz,0.03,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_109.nii.gz
+pancreas_110.nii.gz,.nii.gz,0.029,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_110.nii.gz
+pancreas_111.nii.gz,.nii.gz,0.017,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_111.nii.gz
+pancreas_113.nii.gz,.nii.gz,0.033,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_113.nii.gz
+pancreas_114.nii.gz,.nii.gz,0.031,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_114.nii.gz
+pancreas_117.nii.gz,.nii.gz,0.038,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_117.nii.gz
+pancreas_119.nii.gz,.nii.gz,0.027,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_119.nii.gz
+pancreas_120.nii.gz,.nii.gz,0.028,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_120.nii.gz
+pancreas_122.nii.gz,.nii.gz,0.028,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_122.nii.gz
+pancreas_124.nii.gz,.nii.gz,0.026,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_124.nii.gz
+pancreas_125.nii.gz,.nii.gz,0.031,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_125.nii.gz
+pancreas_126.nii.gz,.nii.gz,0.026,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_126.nii.gz
+pancreas_127.nii.gz,.nii.gz,0.038,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_127.nii.gz
+pancreas_129.nii.gz,.nii.gz,0.014,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_129.nii.gz
+pancreas_130.nii.gz,.nii.gz,0.037,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_130.nii.gz
+pancreas_131.nii.gz,.nii.gz,0.023,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_131.nii.gz
+pancreas_135.nii.gz,.nii.gz,0.019,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_135.nii.gz
+pancreas_137.nii.gz,.nii.gz,0.026,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_137.nii.gz
+pancreas_138.nii.gz,.nii.gz,0.03,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_138.nii.gz
+pancreas_140.nii.gz,.nii.gz,0.016,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_140.nii.gz
+pancreas_145.nii.gz,.nii.gz,0.027,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_145.nii.gz
+pancreas_147.nii.gz,.nii.gz,0.027,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_147.nii.gz
+pancreas_148.nii.gz,.nii.gz,0.013,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_148.nii.gz
+pancreas_149.nii.gz,.nii.gz,0.024,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_149.nii.gz
+pancreas_155.nii.gz,.nii.gz,0.027,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_155.nii.gz
+pancreas_157.nii.gz,.nii.gz,0.025,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_157.nii.gz
+pancreas_158.nii.gz,.nii.gz,0.02,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_158.nii.gz
+pancreas_159.nii.gz,.nii.gz,0.028,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_159.nii.gz
+pancreas_160.nii.gz,.nii.gz,0.023,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_160.nii.gz
+pancreas_165.nii.gz,.nii.gz,0.024,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_165.nii.gz
+pancreas_166.nii.gz,.nii.gz,0.028,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_166.nii.gz
+pancreas_167.nii.gz,.nii.gz,0.031,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_167.nii.gz
+pancreas_169.nii.gz,.nii.gz,0.024,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_169.nii.gz
+pancreas_170.nii.gz,.nii.gz,0.03,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_170.nii.gz
+pancreas_172.nii.gz,.nii.gz,0.031,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_172.nii.gz
+pancreas_173.nii.gz,.nii.gz,0.025,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_173.nii.gz
+pancreas_175.nii.gz,.nii.gz,0.027,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_175.nii.gz
+pancreas_178.nii.gz,.nii.gz,0.031,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_178.nii.gz
+pancreas_179.nii.gz,.nii.gz,0.025,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_179.nii.gz
+pancreas_180.nii.gz,.nii.gz,0.028,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_180.nii.gz
+pancreas_181.nii.gz,.nii.gz,0.025,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_181.nii.gz
+pancreas_182.nii.gz,.nii.gz,0.026,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_182.nii.gz
+pancreas_183.nii.gz,.nii.gz,0.021,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_183.nii.gz
+pancreas_186.nii.gz,.nii.gz,0.016,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_186.nii.gz
+pancreas_187.nii.gz,.nii.gz,0.028,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_187.nii.gz
+pancreas_191.nii.gz,.nii.gz,0.019,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_191.nii.gz
+pancreas_193.nii.gz,.nii.gz,0.032,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_193.nii.gz
+pancreas_194.nii.gz,.nii.gz,0.031,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_194.nii.gz
+pancreas_196.nii.gz,.nii.gz,0.028,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_196.nii.gz
+pancreas_197.nii.gz,.nii.gz,0.021,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_197.nii.gz
+pancreas_198.nii.gz,.nii.gz,0.031,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_198.nii.gz
+pancreas_199.nii.gz,.nii.gz,0.029,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_199.nii.gz
+pancreas_200.nii.gz,.nii.gz,0.028,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_200.nii.gz
+pancreas_201.nii.gz,.nii.gz,0.023,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_201.nii.gz
+pancreas_203.nii.gz,.nii.gz,0.031,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_203.nii.gz
+pancreas_204.nii.gz,.nii.gz,0.022,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_204.nii.gz
+pancreas_207.nii.gz,.nii.gz,0.025,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_207.nii.gz
+pancreas_209.nii.gz,.nii.gz,0.031,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_209.nii.gz
+pancreas_210.nii.gz,.nii.gz,0.027,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_210.nii.gz
+pancreas_211.nii.gz,.nii.gz,0.033,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_211.nii.gz
+pancreas_212.nii.gz,.nii.gz,0.028,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_212.nii.gz
+pancreas_213.nii.gz,.nii.gz,0.028,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_213.nii.gz
+pancreas_214.nii.gz,.nii.gz,0.031,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_214.nii.gz
+pancreas_215.nii.gz,.nii.gz,0.028,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_215.nii.gz
+pancreas_217.nii.gz,.nii.gz,0.033,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_217.nii.gz
+pancreas_218.nii.gz,.nii.gz,0.029,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_218.nii.gz
+pancreas_219.nii.gz,.nii.gz,0.051,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_219.nii.gz
+pancreas_222.nii.gz,.nii.gz,0.024,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_222.nii.gz
+pancreas_224.nii.gz,.nii.gz,0.027,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_224.nii.gz
+pancreas_225.nii.gz,.nii.gz,0.024,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_225.nii.gz
+pancreas_226.nii.gz,.nii.gz,0.029,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_226.nii.gz
+pancreas_227.nii.gz,.nii.gz,0.025,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_227.nii.gz
+pancreas_228.nii.gz,.nii.gz,0.031,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_228.nii.gz
+pancreas_229.nii.gz,.nii.gz,0.025,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_229.nii.gz
+pancreas_230.nii.gz,.nii.gz,0.026,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_230.nii.gz
+pancreas_231.nii.gz,.nii.gz,0.026,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_231.nii.gz
+pancreas_234.nii.gz,.nii.gz,0.025,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_234.nii.gz
+pancreas_235.nii.gz,.nii.gz,0.026,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_235.nii.gz
+pancreas_236.nii.gz,.nii.gz,0.023,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_236.nii.gz
+pancreas_239.nii.gz,.nii.gz,0.027,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_239.nii.gz
+pancreas_241.nii.gz,.nii.gz,0.029,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_241.nii.gz
+pancreas_242.nii.gz,.nii.gz,0.028,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_242.nii.gz
+pancreas_243.nii.gz,.nii.gz,0.015,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_243.nii.gz
+pancreas_244.nii.gz,.nii.gz,0.028,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_244.nii.gz
+pancreas_246.nii.gz,.nii.gz,0.031,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_246.nii.gz
+pancreas_247.nii.gz,.nii.gz,0.027,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_247.nii.gz
+pancreas_249.nii.gz,.nii.gz,0.035,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_249.nii.gz
+pancreas_253.nii.gz,.nii.gz,0.026,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_253.nii.gz
+pancreas_254.nii.gz,.nii.gz,0.028,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_254.nii.gz
+pancreas_255.nii.gz,.nii.gz,0.03,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_255.nii.gz
+pancreas_256.nii.gz,.nii.gz,0.026,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_256.nii.gz
+pancreas_258.nii.gz,.nii.gz,0.026,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_258.nii.gz
+pancreas_259.nii.gz,.nii.gz,0.025,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_259.nii.gz
+pancreas_261.nii.gz,.nii.gz,0.043,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_261.nii.gz
+pancreas_262.nii.gz,.nii.gz,0.023,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_262.nii.gz
+pancreas_264.nii.gz,.nii.gz,0.03,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_264.nii.gz
+pancreas_265.nii.gz,.nii.gz,0.024,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_265.nii.gz
+pancreas_266.nii.gz,.nii.gz,0.028,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_266.nii.gz
+pancreas_267.nii.gz,.nii.gz,0.029,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_267.nii.gz
+pancreas_268.nii.gz,.nii.gz,0.02,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_268.nii.gz
+pancreas_269.nii.gz,.nii.gz,0.034,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_269.nii.gz
+pancreas_270.nii.gz,.nii.gz,0.025,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_270.nii.gz
+pancreas_274.nii.gz,.nii.gz,0.033,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_274.nii.gz
+pancreas_275.nii.gz,.nii.gz,0.031,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_275.nii.gz
+pancreas_276.nii.gz,.nii.gz,0.029,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_276.nii.gz
+pancreas_277.nii.gz,.nii.gz,0.031,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_277.nii.gz
+pancreas_278.nii.gz,.nii.gz,0.029,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_278.nii.gz
+pancreas_279.nii.gz,.nii.gz,0.024,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_279.nii.gz
+pancreas_280.nii.gz,.nii.gz,0.029,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_280.nii.gz
+pancreas_283.nii.gz,.nii.gz,0.032,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_283.nii.gz
+pancreas_284.nii.gz,.nii.gz,0.027,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_284.nii.gz
+pancreas_285.nii.gz,.nii.gz,0.031,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_285.nii.gz
+pancreas_286.nii.gz,.nii.gz,0.028,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_286.nii.gz
+pancreas_287.nii.gz,.nii.gz,0.029,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_287.nii.gz
+pancreas_289.nii.gz,.nii.gz,0.029,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_289.nii.gz
+pancreas_290.nii.gz,.nii.gz,0.028,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_290.nii.gz
+pancreas_291.nii.gz,.nii.gz,0.028,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_291.nii.gz
+pancreas_292.nii.gz,.nii.gz,0.028,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_292.nii.gz
+pancreas_293.nii.gz,.nii.gz,0.031,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_293.nii.gz
+pancreas_294.nii.gz,.nii.gz,0.029,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_294.nii.gz
+pancreas_295.nii.gz,.nii.gz,0.03,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_295.nii.gz
+pancreas_296.nii.gz,.nii.gz,0.014,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_296.nii.gz
+pancreas_297.nii.gz,.nii.gz,0.029,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_297.nii.gz
+pancreas_298.nii.gz,.nii.gz,0.026,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_298.nii.gz
+pancreas_299.nii.gz,.nii.gz,0.026,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_299.nii.gz
+pancreas_300.nii.gz,.nii.gz,0.025,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_300.nii.gz
+pancreas_301.nii.gz,.nii.gz,0.023,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_301.nii.gz
+pancreas_302.nii.gz,.nii.gz,0.026,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_302.nii.gz
+pancreas_303.nii.gz,.nii.gz,0.031,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_303.nii.gz
+pancreas_304.nii.gz,.nii.gz,0.026,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_304.nii.gz
+pancreas_305.nii.gz,.nii.gz,0.021,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_305.nii.gz
+pancreas_308.nii.gz,.nii.gz,0.033,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_308.nii.gz
+pancreas_309.nii.gz,.nii.gz,0.028,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_309.nii.gz
+pancreas_310.nii.gz,.nii.gz,0.023,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_310.nii.gz
+pancreas_311.nii.gz,.nii.gz,0.026,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_311.nii.gz
+pancreas_312.nii.gz,.nii.gz,0.021,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_312.nii.gz
+pancreas_313.nii.gz,.nii.gz,0.027,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_313.nii.gz
+pancreas_315.nii.gz,.nii.gz,0.027,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_315.nii.gz
+pancreas_316.nii.gz,.nii.gz,0.025,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_316.nii.gz
+pancreas_318.nii.gz,.nii.gz,0.032,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_318.nii.gz
+pancreas_320.nii.gz,.nii.gz,0.027,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_320.nii.gz
+pancreas_321.nii.gz,.nii.gz,0.032,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_321.nii.gz
+pancreas_323.nii.gz,.nii.gz,0.028,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_323.nii.gz
+pancreas_325.nii.gz,.nii.gz,0.027,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_325.nii.gz
+pancreas_326.nii.gz,.nii.gz,0.025,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_326.nii.gz
+pancreas_327.nii.gz,.nii.gz,0.029,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_327.nii.gz
+pancreas_328.nii.gz,.nii.gz,0.026,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_328.nii.gz
+pancreas_329.nii.gz,.nii.gz,0.025,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_329.nii.gz
+pancreas_330.nii.gz,.nii.gz,0.025,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_330.nii.gz
+pancreas_331.nii.gz,.nii.gz,0.029,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_331.nii.gz
+pancreas_333.nii.gz,.nii.gz,0.029,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_333.nii.gz
+pancreas_334.nii.gz,.nii.gz,0.026,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_334.nii.gz
+pancreas_336.nii.gz,.nii.gz,0.027,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_336.nii.gz
+pancreas_339.nii.gz,.nii.gz,0.029,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_339.nii.gz
+pancreas_342.nii.gz,.nii.gz,0.036,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_342.nii.gz
+pancreas_343.nii.gz,.nii.gz,0.023,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_343.nii.gz
+pancreas_344.nii.gz,.nii.gz,0.031,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_344.nii.gz
+pancreas_345.nii.gz,.nii.gz,0.025,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_345.nii.gz
+pancreas_346.nii.gz,.nii.gz,0.027,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_346.nii.gz
+pancreas_347.nii.gz,.nii.gz,0.026,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_347.nii.gz
+pancreas_348.nii.gz,.nii.gz,0.026,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_348.nii.gz
+pancreas_350.nii.gz,.nii.gz,0.027,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_350.nii.gz
+pancreas_351.nii.gz,.nii.gz,0.025,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_351.nii.gz
+pancreas_354.nii.gz,.nii.gz,0.022,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_354.nii.gz
+pancreas_355.nii.gz,.nii.gz,0.025,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_355.nii.gz
+pancreas_356.nii.gz,.nii.gz,0.024,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_356.nii.gz
+pancreas_357.nii.gz,.nii.gz,0.014,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_357.nii.gz
+pancreas_358.nii.gz,.nii.gz,0.025,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_358.nii.gz
+pancreas_360.nii.gz,.nii.gz,0.011,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_360.nii.gz
+pancreas_361.nii.gz,.nii.gz,0.02,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_361.nii.gz
+pancreas_362.nii.gz,.nii.gz,0.015,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_362.nii.gz
+pancreas_364.nii.gz,.nii.gz,0.029,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_364.nii.gz
+pancreas_365.nii.gz,.nii.gz,0.027,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_365.nii.gz
+pancreas_366.nii.gz,.nii.gz,0.035,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_366.nii.gz
+pancreas_367.nii.gz,.nii.gz,0.031,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_367.nii.gz
+pancreas_369.nii.gz,.nii.gz,0.03,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_369.nii.gz
+pancreas_370.nii.gz,.nii.gz,0.028,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_370.nii.gz
+pancreas_372.nii.gz,.nii.gz,0.03,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_372.nii.gz
+pancreas_374.nii.gz,.nii.gz,0.041,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_374.nii.gz
+pancreas_375.nii.gz,.nii.gz,0.035,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_375.nii.gz
+pancreas_376.nii.gz,.nii.gz,0.032,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_376.nii.gz
+pancreas_377.nii.gz,.nii.gz,0.016,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_377.nii.gz
+pancreas_378.nii.gz,.nii.gz,0.027,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_378.nii.gz
+pancreas_379.nii.gz,.nii.gz,0.102,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_379.nii.gz
+pancreas_380.nii.gz,.nii.gz,0.018,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_380.nii.gz
+pancreas_382.nii.gz,.nii.gz,0.031,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_382.nii.gz
+pancreas_385.nii.gz,.nii.gz,0.015,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_385.nii.gz
+pancreas_386.nii.gz,.nii.gz,0.025,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_386.nii.gz
+pancreas_387.nii.gz,.nii.gz,0.016,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_387.nii.gz
+pancreas_388.nii.gz,.nii.gz,0.016,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_388.nii.gz
+pancreas_389.nii.gz,.nii.gz,0.033,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_389.nii.gz
+pancreas_391.nii.gz,.nii.gz,0.031,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_391.nii.gz
+pancreas_392.nii.gz,.nii.gz,0.017,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_392.nii.gz
+pancreas_393.nii.gz,.nii.gz,0.035,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_393.nii.gz
+pancreas_395.nii.gz,.nii.gz,0.039,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_395.nii.gz
+pancreas_398.nii.gz,.nii.gz,0.028,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_398.nii.gz
+pancreas_399.nii.gz,.nii.gz,0.016,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_399.nii.gz
+pancreas_400.nii.gz,.nii.gz,0.031,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_400.nii.gz
+pancreas_401.nii.gz,.nii.gz,0.032,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_401.nii.gz
+pancreas_402.nii.gz,.nii.gz,0.037,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_402.nii.gz
+pancreas_404.nii.gz,.nii.gz,0.029,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_404.nii.gz
+pancreas_405.nii.gz,.nii.gz,0.027,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_405.nii.gz
+pancreas_406.nii.gz,.nii.gz,0.022,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_406.nii.gz
+pancreas_409.nii.gz,.nii.gz,0.224,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_409.nii.gz
+pancreas_410.nii.gz,.nii.gz,0.03,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_410.nii.gz
+pancreas_411.nii.gz,.nii.gz,0.03,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_411.nii.gz
+pancreas_412.nii.gz,.nii.gz,0.044,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_412.nii.gz
+pancreas_413.nii.gz,.nii.gz,0.025,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_413.nii.gz
+pancreas_414.nii.gz,.nii.gz,0.055,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_414.nii.gz
+pancreas_415.nii.gz,.nii.gz,0.028,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_415.nii.gz
+pancreas_416.nii.gz,.nii.gz,0.031,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_416.nii.gz
+pancreas_418.nii.gz,.nii.gz,0.014,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_418.nii.gz
+pancreas_419.nii.gz,.nii.gz,0.013,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_419.nii.gz
+pancreas_421.nii.gz,.nii.gz,0.038,D:\RESEARCH HONORS\DATASETS\DATASET-2 drive\Task07_Pancreas\Task07_Pancreas\labelsTr\pancreas_421.nii.gz
+Pancreas_segmentations.zip,.zip,0.534,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_segmentations.zip
+Tumor_segmentations.zip,.zip,0.182,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_segmentations.zip
+Volume files.zip,.zip,4083.906,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volume files.zip
+C3L-00395_pancreas.nii.gz,.nii.gz,0.072,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\C3L-00395_pancreas.nii.gz
+C3L-00401_pancreas.nii.gz,.nii.gz,0.059,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\C3L-00401_pancreas.nii.gz
+C3L-00599_pancreas.nii.gz,.nii.gz,0.05,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\C3L-00599_pancreas.nii.gz
+C3L-00622_pancreas.nii.gz,.nii.gz,0.056,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\C3L-00622_pancreas.nii.gz
+C3L-00625_pancreas.nii.gz,.nii.gz,0.05,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\C3L-00625_pancreas.nii.gz
+C3L-01689_pancreas.nii.gz,.nii.gz,0.069,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\C3L-01689_pancreas.nii.gz
+C3L-01702_pancreas.nii.gz,.nii.gz,0.038,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\C3L-01702_pancreas.nii.gz
+C3L-01703_pancreas.nii.gz,.nii.gz,0.061,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\C3L-01703_pancreas.nii.gz
+C3L-02109_pancreas.nii.gz,.nii.gz,0.025,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\C3L-02109_pancreas.nii.gz
+C3L-02112_pancreas.nii.gz,.nii.gz,0.048,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\C3L-02112_pancreas.nii.gz
+C3L-02115_pancreas.nii.gz,.nii.gz,0.053,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\C3L-02115_pancreas.nii.gz
+C3L-02118_pancreas.nii.gz,.nii.gz,0.024,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\C3L-02118_pancreas.nii.gz
+C3L-02606_pancreas.nii.gz,.nii.gz,0.038,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\C3L-02606_pancreas.nii.gz
+C3L-02613_pancreas.nii.gz,.nii.gz,0.058,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\C3L-02613_pancreas.nii.gz
+C3L-02890_pancreas.nii.gz,.nii.gz,0.059,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\C3L-02890_pancreas.nii.gz
+C3L-03123_pancreas.nii.gz,.nii.gz,0.02,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\C3L-03123_pancreas.nii.gz
+C3L-03126_pancreas.nii.gz,.nii.gz,0.032,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\C3L-03126_pancreas.nii.gz
+C3L-03350_pancreas.nii.gz,.nii.gz,0.072,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\C3L-03350_pancreas.nii.gz
+C3L-03624_pancreas.nii.gz,.nii.gz,0.041,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\C3L-03624_pancreas.nii.gz
+C3L-03628_pancreas.nii.gz,.nii.gz,0.058,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\C3L-03628_pancreas.nii.gz
+C3L-03632_pancreas.nii.gz,.nii.gz,0.049,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\C3L-03632_pancreas.nii.gz
+C3L-04475_pancreas.nii.gz,.nii.gz,0.049,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\C3L-04475_pancreas.nii.gz
+C3L-04479_pancreas.nii.gz,.nii.gz,0.061,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\C3L-04479_pancreas.nii.gz
+C3L-04848_pancreas.nii.gz,.nii.gz,0.052,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\C3L-04848_pancreas.nii.gz
+C3N-00198_pancreas.nii.gz,.nii.gz,0.059,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\C3N-00198_pancreas.nii.gz
+C3N-00249_pancreas.nii.gz,.nii.gz,0.028,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\C3N-00249_pancreas.nii.gz
+C3N-00302_pancreas.nii.gz,.nii.gz,0.248,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\C3N-00302_pancreas.nii.gz
+C3N-00303_pancreas.nii.gz,.nii.gz,0.13,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\C3N-00303_pancreas.nii.gz
+C3N-00511_pancreas.nii.gz,.nii.gz,0.046,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\C3N-00511_pancreas.nii.gz
+C3N-00512_pancreas.nii.gz,.nii.gz,0.085,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\C3N-00512_pancreas.nii.gz
+C3N-00957_pancreas.nii.gz,.nii.gz,0.041,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\C3N-00957_pancreas.nii.gz
+C3N-01165_pancreas.nii.gz,.nii.gz,0.089,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\C3N-01165_pancreas.nii.gz
+C3N-01166_pancreas.nii.gz,.nii.gz,0.115,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\C3N-01166_pancreas.nii.gz
+C3N-01167_pancreas.nii.gz,.nii.gz,0.105,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\C3N-01167_pancreas.nii.gz
+C3N-01381_pancreas.nii.gz,.nii.gz,0.049,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\C3N-01381_pancreas.nii.gz
+C3N-01382_pancreas.nii.gz,.nii.gz,0.111,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\C3N-01382_pancreas.nii.gz
+C3N-01502_pancreas.nii.gz,.nii.gz,0.041,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\C3N-01502_pancreas.nii.gz
+C3N-02971_pancreas.nii.gz,.nii.gz,0.04,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\C3N-02971_pancreas.nii.gz
+C3N-02997_pancreas.nii.gz,.nii.gz,0.121,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\C3N-02997_pancreas.nii.gz
+C3N-02998_pancreas.nii.gz,.nii.gz,0.069,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\C3N-02998_pancreas.nii.gz
+C3N-03000_pancreas.nii.gz,.nii.gz,0.147,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\C3N-03000_pancreas.nii.gz
+C3N-03039_pancreas.nii.gz,.nii.gz,0.14,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\C3N-03039_pancreas.nii.gz
+pancreas_009_pancreas.nii.gz,.nii.gz,0.024,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_009_pancreas.nii.gz
+pancreas_014_pancreas.nii.gz,.nii.gz,0.024,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_014_pancreas.nii.gz
+pancreas_026_pancreas.nii.gz,.nii.gz,0.024,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_026_pancreas.nii.gz
+pancreas_031_pancreas.nii.gz,.nii.gz,0.029,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_031_pancreas.nii.gz
+pancreas_033_pancreas.nii.gz,.nii.gz,0.043,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_033_pancreas.nii.gz
+pancreas_034_pancreas.nii.gz,.nii.gz,0.022,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_034_pancreas.nii.gz
+pancreas_053_pancreas.nii.gz,.nii.gz,0.035,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_053_pancreas.nii.gz
+pancreas_054_pancreas.nii.gz,.nii.gz,0.024,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_054_pancreas.nii.gz
+pancreas_136_pancreas.nii.gz,.nii.gz,0.014,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_136_pancreas.nii.gz
+pancreas_151_pancreas.nii.gz,.nii.gz,0.044,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_151_pancreas.nii.gz
+pancreas_153_pancreas.nii.gz,.nii.gz,0.026,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_153_pancreas.nii.gz
+pancreas_162_pancreas.nii.gz,.nii.gz,0.022,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_162_pancreas.nii.gz
+pancreas_163_pancreas.nii.gz,.nii.gz,0.029,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_163_pancreas.nii.gz
+pancreas_164_pancreas.nii.gz,.nii.gz,0.025,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_164_pancreas.nii.gz
+pancreas_171_pancreas.nii.gz,.nii.gz,0.029,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_171_pancreas.nii.gz
+pancreas_176_pancreas.nii.gz,.nii.gz,0.029,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_176_pancreas.nii.gz
+pancreas_177_pancreas.nii.gz,.nii.gz,0.029,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_177_pancreas.nii.gz
+pancreas_185_pancreas.nii.gz,.nii.gz,0.027,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_185_pancreas.nii.gz
+pancreas_190_pancreas.nii.gz,.nii.gz,0.025,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_190_pancreas.nii.gz
+pancreas_195_pancreas.nii.gz,.nii.gz,0.03,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_195_pancreas.nii.gz
+pancreas_202_pancreas.nii.gz,.nii.gz,0.023,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_202_pancreas.nii.gz
+pancreas_205_pancreas.nii.gz,.nii.gz,0.025,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_205_pancreas.nii.gz
+pancreas_206_pancreas.nii.gz,.nii.gz,0.029,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_206_pancreas.nii.gz
+pancreas_208_pancreas.nii.gz,.nii.gz,0.015,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_208_pancreas.nii.gz
+pancreas_216_pancreas.nii.gz,.nii.gz,0.028,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_216_pancreas.nii.gz
+pancreas_220_pancreas.nii.gz,.nii.gz,0.028,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_220_pancreas.nii.gz
+pancreas_221_pancreas.nii.gz,.nii.gz,0.029,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_221_pancreas.nii.gz
+pancreas_250_pancreas.nii.gz,.nii.gz,0.022,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_250_pancreas.nii.gz
+pancreas_257_pancreas.nii.gz,.nii.gz,0.027,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_257_pancreas.nii.gz
+pancreas_263_pancreas.nii.gz,.nii.gz,0.029,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_263_pancreas.nii.gz
+pancreas_272_pancreas.nii.gz,.nii.gz,0.052,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_272_pancreas.nii.gz
+pancreas_273_pancreas.nii.gz,.nii.gz,0.027,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_273_pancreas.nii.gz
+pancreas_282_pancreas.nii.gz,.nii.gz,0.023,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_282_pancreas.nii.gz
+pancreas_306_pancreas.nii.gz,.nii.gz,0.024,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_306_pancreas.nii.gz
+pancreas_307_pancreas.nii.gz,.nii.gz,0.025,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_307_pancreas.nii.gz
+pancreas_317_pancreas.nii.gz,.nii.gz,0.029,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_317_pancreas.nii.gz
+pancreas_322_pancreas.nii.gz,.nii.gz,0.026,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_322_pancreas.nii.gz
+pancreas_324_pancreas.nii.gz,.nii.gz,0.027,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_324_pancreas.nii.gz
+pancreas_332_pancreas.nii.gz,.nii.gz,0.025,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_332_pancreas.nii.gz
+pancreas_335_pancreas.nii.gz,.nii.gz,0.026,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_335_pancreas.nii.gz
+pancreas_337_pancreas.nii.gz,.nii.gz,0.029,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_337_pancreas.nii.gz
+pancreas_338_pancreas.nii.gz,.nii.gz,0.03,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_338_pancreas.nii.gz
+pancreas_340_pancreas.nii.gz,.nii.gz,0.025,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_340_pancreas.nii.gz
+pancreas_341_pancreas.nii.gz,.nii.gz,0.029,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_341_pancreas.nii.gz
+pancreas_349_pancreas.nii.gz,.nii.gz,0.028,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_349_pancreas.nii.gz
+pancreas_352_pancreas.nii.gz,.nii.gz,0.026,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_352_pancreas.nii.gz
+pancreas_359_pancreas.nii.gz,.nii.gz,0.017,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_359_pancreas.nii.gz
+pancreas_363_pancreas.nii.gz,.nii.gz,0.019,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_363_pancreas.nii.gz
+pancreas_407_pancreas.nii.gz,.nii.gz,0.028,D:\RESEARCH HONORS\DATASETS\PDAC_91\Pancreas_Masks\pancreas_407_pancreas.nii.gz
+C3L-00395_tumor.nii.gz,.nii.gz,0.066,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\C3L-00395_tumor.nii.gz
+C3L-00401_tumor.nii.gz,.nii.gz,0.054,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\C3L-00401_tumor.nii.gz
+C3L-00599_tumor.nii.gz,.nii.gz,0.049,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\C3L-00599_tumor.nii.gz
+C3L-00622_tumor.nii.gz,.nii.gz,0.053,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\C3L-00622_tumor.nii.gz
+C3L-00625_tumor.nii.gz,.nii.gz,0.048,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\C3L-00625_tumor.nii.gz
+C3L-01689_tumor.nii.gz,.nii.gz,0.064,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\C3L-01689_tumor.nii.gz
+C3L-01702_tumor.nii.gz,.nii.gz,0.035,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\C3L-01702_tumor.nii.gz
+C3L-01703_tumor.nii.gz,.nii.gz,0.057,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\C3L-01703_tumor.nii.gz
+C3L-02109_tumor.nii.gz,.nii.gz,0.024,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\C3L-02109_tumor.nii.gz
+C3L-02112_tumor.nii.gz,.nii.gz,0.045,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\C3L-02112_tumor.nii.gz
+C3L-02115_tumor.nii.gz,.nii.gz,0.048,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\C3L-02115_tumor.nii.gz
+C3L-02118_tumor.nii.gz,.nii.gz,0.023,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\C3L-02118_tumor.nii.gz
+C3L-02606_tumor.nii.gz,.nii.gz,0.034,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\C3L-02606_tumor.nii.gz
+C3L-02613_tumor.nii.gz,.nii.gz,0.055,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\C3L-02613_tumor.nii.gz
+C3L-02890_tumor.nii.gz,.nii.gz,0.054,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\C3L-02890_tumor.nii.gz
+C3L-03123_tumor.nii.gz,.nii.gz,0.018,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\C3L-03123_tumor.nii.gz
+C3L-03126_tumor.nii.gz,.nii.gz,0.027,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\C3L-03126_tumor.nii.gz
+C3L-03350_tumor.nii.gz,.nii.gz,0.066,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\C3L-03350_tumor.nii.gz
+C3L-03624_tumor.nii.gz,.nii.gz,0.038,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\C3L-03624_tumor.nii.gz
+C3L-03628_tumor.nii.gz,.nii.gz,0.053,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\C3L-03628_tumor.nii.gz
+C3L-03632_tumor.nii.gz,.nii.gz,0.044,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\C3L-03632_tumor.nii.gz
+C3L-04475_tumor.nii.gz,.nii.gz,0.045,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\C3L-04475_tumor.nii.gz
+C3L-04479_tumor.nii.gz,.nii.gz,0.054,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\C3L-04479_tumor.nii.gz
+C3L-04848_tumor.nii.gz,.nii.gz,0.047,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\C3L-04848_tumor.nii.gz
+C3N-00198_tumor.nii.gz,.nii.gz,0.051,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\C3N-00198_tumor.nii.gz
+C3N-00249_tumor.nii.gz,.nii.gz,0.023,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\C3N-00249_tumor.nii.gz
+C3N-00302_tumor.nii.gz,.nii.gz,0.238,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\C3N-00302_tumor.nii.gz
+C3N-00303_tumor.nii.gz,.nii.gz,0.128,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\C3N-00303_tumor.nii.gz
+C3N-00511_tumor.nii.gz,.nii.gz,0.042,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\C3N-00511_tumor.nii.gz
+C3N-00512_tumor.nii.gz,.nii.gz,0.076,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\C3N-00512_tumor.nii.gz
+C3N-00957_tumor.nii.gz,.nii.gz,0.037,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\C3N-00957_tumor.nii.gz
+C3N-01165_tumor.nii.gz,.nii.gz,0.08,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\C3N-01165_tumor.nii.gz
+C3N-01166_tumor.nii.gz,.nii.gz,0.104,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\C3N-01166_tumor.nii.gz
+C3N-01167_tumor.nii.gz,.nii.gz,0.096,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\C3N-01167_tumor.nii.gz
+C3N-01381_tumor.nii.gz,.nii.gz,0.043,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\C3N-01381_tumor.nii.gz
+C3N-01382_tumor.nii.gz,.nii.gz,0.101,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\C3N-01382_tumor.nii.gz
+C3N-01502_tumor.nii.gz,.nii.gz,0.039,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\C3N-01502_tumor.nii.gz
+C3N-02971_tumor.nii.gz,.nii.gz,0.037,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\C3N-02971_tumor.nii.gz
+C3N-02997_tumor.nii.gz,.nii.gz,0.111,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\C3N-02997_tumor.nii.gz
+C3N-02998_tumor.nii.gz,.nii.gz,0.069,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\C3N-02998_tumor.nii.gz
+C3N-03000_tumor.nii.gz,.nii.gz,0.13,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\C3N-03000_tumor.nii.gz
+C3N-03039_tumor.nii.gz,.nii.gz,0.128,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\C3N-03039_tumor.nii.gz
+pancreas_009_tumor.nii.gz,.nii.gz,0.021,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_009_tumor.nii.gz
+pancreas_014_tumor.nii.gz,.nii.gz,0.02,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_014_tumor.nii.gz
+pancreas_026_tumor.nii.gz,.nii.gz,0.02,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_026_tumor.nii.gz
+pancreas_031_tumor.nii.gz,.nii.gz,0.026,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_031_tumor.nii.gz
+pancreas_033_tumor.nii.gz,.nii.gz,0.037,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_033_tumor.nii.gz
+pancreas_034_tumor.nii.gz,.nii.gz,0.02,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_034_tumor.nii.gz
+pancreas_053_tumor.nii.gz,.nii.gz,0.033,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_053_tumor.nii.gz
+pancreas_054_tumor.nii.gz,.nii.gz,0.02,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_054_tumor.nii.gz
+pancreas_136_tumor.nii.gz,.nii.gz,0.013,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_136_tumor.nii.gz
+pancreas_151_tumor.nii.gz,.nii.gz,0.042,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_151_tumor.nii.gz
+pancreas_153_tumor.nii.gz,.nii.gz,0.024,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_153_tumor.nii.gz
+pancreas_162_tumor.nii.gz,.nii.gz,0.019,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_162_tumor.nii.gz
+pancreas_163_tumor.nii.gz,.nii.gz,0.025,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_163_tumor.nii.gz
+pancreas_164_tumor.nii.gz,.nii.gz,0.023,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_164_tumor.nii.gz
+pancreas_171_tumor.nii.gz,.nii.gz,0.027,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_171_tumor.nii.gz
+pancreas_176_tumor.nii.gz,.nii.gz,0.025,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_176_tumor.nii.gz
+pancreas_177_tumor.nii.gz,.nii.gz,0.026,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_177_tumor.nii.gz
+pancreas_185_tumor.nii.gz,.nii.gz,0.026,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_185_tumor.nii.gz
+pancreas_190_tumor.nii.gz,.nii.gz,0.023,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_190_tumor.nii.gz
+pancreas_195_tumor.nii.gz,.nii.gz,0.025,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_195_tumor.nii.gz
+pancreas_202_tumor.nii.gz,.nii.gz,0.021,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_202_tumor.nii.gz
+pancreas_205_tumor.nii.gz,.nii.gz,0.021,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_205_tumor.nii.gz
+pancreas_206_tumor.nii.gz,.nii.gz,0.024,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_206_tumor.nii.gz
+pancreas_208_tumor.nii.gz,.nii.gz,0.013,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_208_tumor.nii.gz
+pancreas_216_tumor.nii.gz,.nii.gz,0.025,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_216_tumor.nii.gz
+pancreas_220_tumor.nii.gz,.nii.gz,0.022,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_220_tumor.nii.gz
+pancreas_221_tumor.nii.gz,.nii.gz,0.025,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_221_tumor.nii.gz
+pancreas_250_tumor.nii.gz,.nii.gz,0.019,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_250_tumor.nii.gz
+pancreas_257_tumor.nii.gz,.nii.gz,0.025,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_257_tumor.nii.gz
+pancreas_263_tumor.nii.gz,.nii.gz,0.026,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_263_tumor.nii.gz
+pancreas_272_tumor.nii.gz,.nii.gz,0.05,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_272_tumor.nii.gz
+pancreas_273_tumor.nii.gz,.nii.gz,0.025,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_273_tumor.nii.gz
+pancreas_282_tumor.nii.gz,.nii.gz,0.021,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_282_tumor.nii.gz
+pancreas_306_tumor.nii.gz,.nii.gz,0.023,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_306_tumor.nii.gz
+pancreas_307_tumor.nii.gz,.nii.gz,0.023,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_307_tumor.nii.gz
+pancreas_317_tumor.nii.gz,.nii.gz,0.026,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_317_tumor.nii.gz
+pancreas_322_tumor.nii.gz,.nii.gz,0.023,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_322_tumor.nii.gz
+pancreas_324_tumor.nii.gz,.nii.gz,0.025,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_324_tumor.nii.gz
+pancreas_332_tumor.nii.gz,.nii.gz,0.023,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_332_tumor.nii.gz
+pancreas_335_tumor.nii.gz,.nii.gz,0.024,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_335_tumor.nii.gz
+pancreas_337_tumor.nii.gz,.nii.gz,0.025,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_337_tumor.nii.gz
+pancreas_338_tumor.nii.gz,.nii.gz,0.028,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_338_tumor.nii.gz
+pancreas_340_tumor.nii.gz,.nii.gz,0.019,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_340_tumor.nii.gz
+pancreas_341_tumor.nii.gz,.nii.gz,0.026,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_341_tumor.nii.gz
+pancreas_349_tumor.nii.gz,.nii.gz,0.024,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_349_tumor.nii.gz
+pancreas_352_tumor.nii.gz,.nii.gz,0.021,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_352_tumor.nii.gz
+pancreas_359_tumor.nii.gz,.nii.gz,0.016,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_359_tumor.nii.gz
+pancreas_363_tumor.nii.gz,.nii.gz,0.018,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_363_tumor.nii.gz
+pancreas_407_tumor.nii.gz,.nii.gz,0.026,D:\RESEARCH HONORS\DATASETS\PDAC_91\Tumor_Masks\pancreas_407_tumor.nii.gz
+C3L_00395.nii.gz,.nii.gz,71.803,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\C3L_00395.nii.gz
+C3L_00401.nii.gz,.nii.gz,60.356,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\C3L_00401.nii.gz
+C3L_00599.nii.gz,.nii.gz,53.375,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\C3L_00599.nii.gz
+C3L_00622.nii.gz,.nii.gz,29.748,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\C3L_00622.nii.gz
+C3L_00625.nii.gz,.nii.gz,49.777,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\C3L_00625.nii.gz
+C3L_01689.nii.gz,.nii.gz,72.835,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\C3L_01689.nii.gz
+C3L_01702.nii.gz,.nii.gz,39.797,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\C3L_01702.nii.gz
+C3L_01703.nii.gz,.nii.gz,64.448,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\C3L_01703.nii.gz
+C3L_02109.nii.gz,.nii.gz,26.831,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\C3L_02109.nii.gz
+C3L_02112.nii.gz,.nii.gz,47.865,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\C3L_02112.nii.gz
+C3L_02115.nii.gz,.nii.gz,53.198,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\C3L_02115.nii.gz
+C3L_02118.nii.gz,.nii.gz,24.62,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\C3L_02118.nii.gz
+C3L_02606.nii.gz,.nii.gz,36.608,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\C3L_02606.nii.gz
+C3L_02613.nii.gz,.nii.gz,61.629,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\C3L_02613.nii.gz
+C3L_02890.nii.gz,.nii.gz,63.81,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\C3L_02890.nii.gz
+C3L_03123.nii.gz,.nii.gz,15.988,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\C3L_03123.nii.gz
+C3L_03126.nii.gz,.nii.gz,31.804,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\C3L_03126.nii.gz
+C3L_03350.nii.gz,.nii.gz,71.839,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\C3L_03350.nii.gz
+C3L_03624.nii.gz,.nii.gz,40.385,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\C3L_03624.nii.gz
+C3L_03628.nii.gz,.nii.gz,61.384,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\C3L_03628.nii.gz
+C3L_03632.nii.gz,.nii.gz,50.418,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\C3L_03632.nii.gz
+C3L_04475.nii.gz,.nii.gz,50.702,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\C3L_04475.nii.gz
+C3L_04479.nii.gz,.nii.gz,59.456,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\C3L_04479.nii.gz
+C3L_04848.nii.gz,.nii.gz,46.906,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\C3L_04848.nii.gz
+C3N_00198.nii.gz,.nii.gz,57.939,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\C3N_00198.nii.gz
+C3N_00249.nii.gz,.nii.gz,23.546,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\C3N_00249.nii.gz
+C3N_00302.nii.gz,.nii.gz,249.357,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\C3N_00302.nii.gz
+C3N_00303.nii.gz,.nii.gz,70.577,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\C3N_00303.nii.gz
+C3N_00511.nii.gz,.nii.gz,43.882,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\C3N_00511.nii.gz
+C3N_00512.nii.gz,.nii.gz,84.556,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\C3N_00512.nii.gz
+C3N_00957.nii.gz,.nii.gz,40.536,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\C3N_00957.nii.gz
+C3N_01165.nii.gz,.nii.gz,91.172,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\C3N_01165.nii.gz
+C3N_01166.nii.gz,.nii.gz,108.955,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\C3N_01166.nii.gz
+C3N_01167.nii.gz,.nii.gz,109.153,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\C3N_01167.nii.gz
+C3N_01381.nii.gz,.nii.gz,46.299,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\C3N_01381.nii.gz
+C3N_01382.nii.gz,.nii.gz,99.457,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\C3N_01382.nii.gz
+C3N_01502.nii.gz,.nii.gz,42.906,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\C3N_01502.nii.gz
+C3N_02971.nii.gz,.nii.gz,41.601,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\C3N_02971.nii.gz
+C3N_02997.nii.gz,.nii.gz,124.699,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\C3N_02997.nii.gz
+C3N_02998.nii.gz,.nii.gz,74.706,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\C3N_02998.nii.gz
+C3N_03000.nii.gz,.nii.gz,152.882,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\C3N_03000.nii.gz
+C3N_03039.nii.gz,.nii.gz,150.275,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\C3N_03039.nii.gz
+pancreas_009.nii.gz,.nii.gz,23.439,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_009.nii.gz
+pancreas_014.nii.gz,.nii.gz,22.968,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_014.nii.gz
+pancreas_026.nii.gz,.nii.gz,22.796,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_026.nii.gz
+pancreas_031.nii.gz,.nii.gz,32.685,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_031.nii.gz
+pancreas_033.nii.gz,.nii.gz,52.168,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_033.nii.gz
+pancreas_034.nii.gz,.nii.gz,26.772,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_034.nii.gz
+pancreas_053.nii.gz,.nii.gz,18.753,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_053.nii.gz
+pancreas_054.nii.gz,.nii.gz,22.874,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_054.nii.gz
+pancreas_136.nii.gz,.nii.gz,14.148,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_136.nii.gz
+pancreas_151.nii.gz,.nii.gz,51.688,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_151.nii.gz
+pancreas_153.nii.gz,.nii.gz,25.899,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_153.nii.gz
+pancreas_162.nii.gz,.nii.gz,20.655,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_162.nii.gz
+pancreas_163.nii.gz,.nii.gz,25.386,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_163.nii.gz
+pancreas_164.nii.gz,.nii.gz,24.102,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_164.nii.gz
+pancreas_171.nii.gz,.nii.gz,30.793,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_171.nii.gz
+pancreas_176.nii.gz,.nii.gz,27.478,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_176.nii.gz
+pancreas_177.nii.gz,.nii.gz,30.633,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_177.nii.gz
+pancreas_185.nii.gz,.nii.gz,26.604,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_185.nii.gz
+pancreas_190.nii.gz,.nii.gz,27.059,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_190.nii.gz
+pancreas_195.nii.gz,.nii.gz,28.188,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_195.nii.gz
+pancreas_202.nii.gz,.nii.gz,23.791,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_202.nii.gz
+pancreas_205.nii.gz,.nii.gz,23.837,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_205.nii.gz
+pancreas_206.nii.gz,.nii.gz,27.532,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_206.nii.gz
+pancreas_208.nii.gz,.nii.gz,13.925,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_208.nii.gz
+pancreas_216.nii.gz,.nii.gz,29.479,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_216.nii.gz
+pancreas_220.nii.gz,.nii.gz,26.354,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_220.nii.gz
+pancreas_221.nii.gz,.nii.gz,28.532,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_221.nii.gz
+pancreas_250.nii.gz,.nii.gz,22.27,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_250.nii.gz
+pancreas_257.nii.gz,.nii.gz,26.924,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_257.nii.gz
+pancreas_263.nii.gz,.nii.gz,32.095,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_263.nii.gz
+pancreas_272.nii.gz,.nii.gz,28.818,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_272.nii.gz
+pancreas_273.nii.gz,.nii.gz,28.974,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_273.nii.gz
+pancreas_282.nii.gz,.nii.gz,23.371,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_282.nii.gz
+pancreas_306.nii.gz,.nii.gz,24.775,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_306.nii.gz
+pancreas_307.nii.gz,.nii.gz,25.586,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_307.nii.gz
+pancreas_317.nii.gz,.nii.gz,30.018,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_317.nii.gz
+pancreas_322.nii.gz,.nii.gz,26.526,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_322.nii.gz
+pancreas_324.nii.gz,.nii.gz,24.837,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_324.nii.gz
+pancreas_332.nii.gz,.nii.gz,24.341,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_332.nii.gz
+pancreas_335.nii.gz,.nii.gz,26.548,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_335.nii.gz
+pancreas_337.nii.gz,.nii.gz,29.158,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_337.nii.gz
+pancreas_338.nii.gz,.nii.gz,30.214,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_338.nii.gz
+pancreas_340.nii.gz,.nii.gz,21.142,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_340.nii.gz
+pancreas_341.nii.gz,.nii.gz,28.677,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_341.nii.gz
+pancreas_349.nii.gz,.nii.gz,28.114,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_349.nii.gz
+pancreas_352.nii.gz,.nii.gz,26.385,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_352.nii.gz
+pancreas_359.nii.gz,.nii.gz,17.957,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_359.nii.gz
+pancreas_363.nii.gz,.nii.gz,18.207,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_363.nii.gz
+pancreas_407.nii.gz,.nii.gz,29.191,D:\RESEARCH HONORS\DATASETS\PDAC_91\Volumes\pancreas_407.nii.gz

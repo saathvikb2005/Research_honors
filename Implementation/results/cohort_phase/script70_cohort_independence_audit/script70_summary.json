@@ -1,0 +1,176 @@
+{
+    "script": 70,
+    "generated_at": "2026-12-16T14:13:33",
+    "manifest": "D:\\RESEARCH HONORS\\Implementation\\results\\cohort_phase\\script43\\integrated_cohort_manifest_v2.csv",
+    "manifest_rows": 171,
+    "unique_patient_ids": 171,
+    "duplicate_patient_ids": 0,
+    "missing_patient_ids": 0,
+    "missing_labels": 0,
+    "cohort_counts": {
+        "TCIA-Pancreas-CT": 80,
+        "MSD": 49,
+        "CPTAC-PDA": 42
+    },
+    "label_counts": {
+        "0": 80,
+        "1": 91
+    },
+    "cohort_summary": {
+        "CPTAC": {
+            "cases": 42,
+            "unique_patients": 42,
+            "label_distribution": {
+                "1": 42
+            }
+        },
+        "MSD": {
+            "cases": 49,
+            "unique_patients": 49,
+            "label_distribution": {
+                "1": 49
+            }
+        },
+        "TCIA_PANCREAS_CT": {
+            "cases": 80,
+            "unique_patients": 80,
+            "label_distribution": {
+                "0": 80
+            }
+        }
+    },
+    "primary_cases": 122,
+    "external_cases": 49,
+    "primary_label_distribution": {
+        "0": 80,
+        "1": 42
+    },
+    "external_label_distribution": {
+        "1": 49
+    },
+    "source_label_confounding": {
+        "source_column": "cohort",
+        "label_column": "label",
+        "source_label_table": {
+            "CPTAC-PDA": {
+                "0": 0,
+                "1": 42
+            },
+            "MSD": {
+                "0": 0,
+                "1": 49
+            },
+            "TCIA-Pancreas-CT": {
+                "0": 80,
+                "1": 0
+            }
+        },
+        "interpretation": "Source-label confounding is present if disease labels are separated by source cohort. The model may learn source-specific acquisition or preprocessing signals."
+    },
+    "cross_cohort_overlap": [
+        {
+            "cohort_a": "CPTAC",
+            "cohort_b": "MSD",
+            "overlap_count": 0,
+            "overlapping_ids": ""
+        },
+        {
+            "cohort_a": "CPTAC",
+            "cohort_b": "TCIA_PANCREAS_CT",
+            "overlap_count": 0,
+            "overlapping_ids": ""
+        },
+        {
+            "cohort_a": "MSD",
+            "cohort_b": "TCIA_PANCREAS_CT",
+            "overlap_count": 0,
+            "overlapping_ids": ""
+        }
+    ],
+    "fold_audit": {
+        "candidate_files": [
+            "primary_5fold_assignments_preserved.csv"
+        ],
+        "audited_file": "primary_5fold_assignments_preserved.csv",
+        "rows": 610,
+        "unique_patients": 122,
+        "fold_counts": {
+            "1": 122,
+            "2": 122,
+            "3": 122,
+            "4": 122,
+            "5": 122
+        },
+        "patient_fold_assignment_issues": 122,
+        "patients_tested_once": 122,
+        "status": "AUDITED",
+        "duplicate_patient_fold_rows": 0,
+        "test_rows": 122,
+        "patients_tested_more_than_once": 0
+    },
+    "metric_guidance": {
+        "primary_cohort": {
+            "sensitivity": "Computable if positive cases are evaluated.",
+            "specificity": "Computable if negative cases are evaluated.",
+            "f1_score": "Computable if both classes are represented.",
+            "roc_auc": "Computable if both classes are represented.",
+            "pr_auc": "Computable if both classes are represented.",
+            "brier_score": "Computable with binary outcomes and probabilities.",
+            "ece": "Computable with binary outcomes and probabilities.",
+            "selective_risk": "Computable with patient-level predictions and outcomes.",
+            "coverage": "Computable from the acceptance/abstention rule."
+        },
+        "external_msd_positive_only": {
+            "sensitivity": "Potentially estimable for the defined positive cohort.",
+            "specificity": "NOT estimable: no external negative cases.",
+            "roc_auc": "NOT estimable as a binary discrimination metric without negatives.",
+            "pr_auc": "Not a valid balanced external discrimination assessment.",
+            "brier_score": "Possible only if labels and predicted probabilities are valid and comparable.",
+            "ece": "Possible to calculate, but positive-only calibration is incomplete and prevalence-dependent.",
+            "selective_risk": "Positive-case error or miss rate can be examined with careful definition.",
+            "coverage": "Can be reported for positive cases, clearly labelled as positive-only coverage."
+        }
+    },
+    "checks": [
+        {
+            "check": "Expected total cohort size",
+            "status": "PASS",
+            "detail": "Observed 171; expected 171."
+        },
+        {
+            "check": "Unique patient IDs",
+            "status": "PASS",
+            "detail": "Rows=171; unique IDs=171."
+        },
+        {
+            "check": "No missing patient IDs",
+            "status": "PASS",
+            "detail": "Missing/blank IDs: 0."
+        },
+        {
+            "check": "No missing labels",
+            "status": "PASS",
+            "detail": "Missing/non-numeric labels: 0."
+        },
+        {
+            "check": "Primary cohort size",
+            "status": "PASS",
+            "detail": "Observed 122; expected 122."
+        },
+        {
+            "check": "External cohort size",
+            "status": "PASS",
+            "detail": "Observed 49; expected 49."
+        },
+        {
+            "check": "No cross-cohort patient overlap",
+            "status": "PASS",
+            "detail": "Pairwise ID overlap checked across named cohorts."
+        },
+        {
+            "check": "Fold assignment candidate identified",
+            "status": "PASS",
+            "detail": "Candidate files: ['primary_5fold_assignments_preserved.csv']"
+        }
+    ]
+}

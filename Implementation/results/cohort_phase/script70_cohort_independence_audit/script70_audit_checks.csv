@@ -1,0 +1,9 @@
+check,status,detail
+Expected total cohort size,PASS,Observed 171; expected 171.
+Unique patient IDs,PASS,Rows=171; unique IDs=171.
+No missing patient IDs,PASS,Missing/blank IDs: 0.
+No missing labels,PASS,Missing/non-numeric labels: 0.
+Primary cohort size,PASS,Observed 122; expected 122.
+External cohort size,PASS,Observed 49; expected 49.
+No cross-cohort patient overlap,PASS,Pairwise ID overlap checked across named cohorts.
+Fold assignment candidate identified,PASS,Candidate files: ['primary_5fold_assignments_preserved.csv']

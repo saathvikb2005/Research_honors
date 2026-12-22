@@ -1,0 +1,3 @@
+group,patient_count,total_pixels,finite_pixels,extreme_pixels,mean_patient_extreme_pct,median_patient_extreme_pct,minimum_patient_extreme_pct,maximum_patient_extreme_pct,pooled_extreme_pixel_pct
+FLAGGED_9,9,483393536,483393536,104207714,21.55758819415131,21.529752985010006,21.50286857527916,21.72125991509885,21.55753154299523
+REMAINING_71,71,4482138112,4482138112,0,0.0,0.0,0.0,0.0,0.0

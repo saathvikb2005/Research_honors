@@ -1,0 +1,13 @@
+PDAC 91 CASE PROVENANCE AUDIT
+=============================================
+Total metadata records: 91
+Duplicate identifiers: 0
+MSD records: 49
+TCIA/CPTAC records: 42
+MSD matching Task07 test: 49
+MSD matching Task07 train: 0
+
+Match status:
+task07_match_status
+TASK07_TEST           49
+NO_DIRECT_ID_MATCH    42

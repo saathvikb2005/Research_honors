@@ -1,0 +1,9 @@
+check,status,detail
+All 80 patients represented,PASS,Unique patients=80
+Nine flagged patients represented,PASS,Expected nine flagged patients
+Remaining 71 patients represented,PASS,Expected 71 remaining patients
+No duplicate patient summaries,PASS,One summary row per patient
+No invalid extreme percentages,PASS,Percentages lie between 0 and 100
+All patient processing complete,PASS,PASS=80
+No processing errors,PASS,Errors=0
+Radial data available,PASS,Radial rows=1600

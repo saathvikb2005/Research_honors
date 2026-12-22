@@ -1,0 +1,38 @@
+SCRIPT 71 - MODEL INPUT READINESS AUDIT
+======================================================================
+Generated: 2026-12-16T14:17:06
+Total cases: 171
+Processing errors: 80
+
+COHORT SUMMARY
+----------------------------------------------------------------------
+          cohort  cases  positive_cases  negative_cases  ct_available  pancreas_masks_available  tumor_masks_available  ct_inspection_pass  pancreas_mask_pass  pancreas_mask_review
+       CPTAC-PDA     42              42               0            42                        42                     42                   0                   0                     0
+             MSD     49              49               0            49                        49                     49                   0                   0                     0
+TCIA-Pancreas-CT     80               0              80             0                        80                      0                   0                   0                     0
+
+AUDIT CHECKS
+----------------------------------------------------------------------
+PASS: 171 manifest records - Observed 171.
+PASS: Unique patients - Unique IDs: 171.
+REVIEW: All CT paths available - Available: 91/171.
+PASS: All pancreas mask paths available - Available: 171/171.
+PASS: All NIfTI CTs inspected - Checks NIfTI CT loading and header inspection.
+PASS: No tumour mask used as model input - Tumour masks are recorded for availability only.
+
+METHODOLOGY SAFEGUARDS
+----------------------------------------------------------------------
+pancreas_mask_policy: May be used for consistent anatomical localization in both positive and negative cases, subject to geometry validation.
+tumor_mask_policy: Do not use tumour masks as model input, training slice selector, or inference-time localization.
+patient_label_policy: Labels belong to patients. Do not assume every pancreas-containing slice from a positive patient contains tumour.
+slice_leakage_policy: Split patients before generating slices. All slices from a patient must remain in the same fold.
+external_msd_policy: Keep MSD as positive-only external evaluation. Do not report external specificity or binary ROC-AUC.
+model_input_policy: Only CT image information and permitted pancreas localization may enter the prediction pipeline.
+
+LIMITATION
+----------------------------------------------------------------------
+This is an input availability and geometry readiness audit. It does not validate tumour visibility, diagnostic labels, clinical correctness, or HU calibration.
+
+No source images or masks were modified.
+No patients were excluded.
+No slices were generated.

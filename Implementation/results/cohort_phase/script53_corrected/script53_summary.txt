@@ -1,0 +1,62 @@
+SCRIPT 53 - CORRECTED PREPROCESSING READINESS AUDIT
+=================================================================
+
+run_timestamp: 2026-12-08T12:44:53
+input_manifest: D:\RESEARCH HONORS\Implementation\results\cohort_phase\script43\integrated_cohort_manifest_v2.csv
+manifest_records: 171
+unique_patients: 171
+cohort_counts: {'TCIA-Pancreas-CT': 80, 'MSD': 49, 'CPTAC-PDA': 42}
+primary_cohort_cases: 122
+external_positive_only_cases: 49
+missing_required_inputs: 0
+tcia_mapping_records: 80
+tcia_mapping_pass: 80
+five_fold_assignment_records: 610
+five_fold_unique_patients: 122
+qc_records: 91
+manual_review_shortlist_records: 18
+validation_checks: 37
+failed_validation_checks: 0
+tumour_masks_not_applicable_tcia: 80
+automatic_exclusions: 0
+status: PASS
+
+VALIDATION CHECKS
+-----------------------------------------------------------------
+PASS | Manifest record count | observed=171 | expected=171
+PASS | Unique manifest patients | observed=171 | expected=171
+PASS | Cohort count: CPTAC-PDA | observed=42 | expected=42
+PASS | Cohort count: MSD | observed=49 | expected=49
+PASS | Cohort count: TCIA-Pancreas-CT | observed=80 | expected=80
+PASS | No unexpected cohorts | observed=0 | expected=0
+PASS | CT inputs available: CPTAC-PDA | observed=42 | expected=42
+PASS | Pancreas annotations available: CPTAC-PDA | observed=42 | expected=42
+PASS | Tumour annotations available: CPTAC-PDA | observed=42 | expected=42
+PASS | CT inputs available: MSD | observed=49 | expected=49
+PASS | Pancreas annotations available: MSD | observed=49 | expected=49
+PASS | Tumour annotations available: MSD | observed=49 | expected=49
+PASS | CT inputs available: TCIA-Pancreas-CT | observed=80 | expected=80
+PASS | Pancreas annotations available: TCIA-Pancreas-CT | observed=80 | expected=80
+PASS | TCIA tumour masks correctly marked unavailable | observed=80 | expected=80
+PASS | No missing required input files | observed=0 | expected=0
+PASS | TCIA mapping record count | observed=80 | expected=80
+PASS | TCIA mapping unique patients | observed=80 | expected=80
+PASS | All TCIA mapping statuses PASS | observed=80 | expected=80
+PASS | All TCIA SEG files exist | observed=80 | expected=80
+PASS | All TCIA CT directories exist | observed=80 | expected=80
+PASS | TCIA manifest-to-mapping patient matches | observed=80 | expected=80
+PASS | TCIA SEG path consistency | observed=80 | expected=80
+PASS | TCIA CT directory consistency | observed=80 | expected=80
+PASS | TCIA CT Series UID consistency | observed=80 | expected=80
+PASS | Five-fold assignment record count | observed=610 | expected=610
+PASS | Five-fold unique patients | observed=122 | expected=122
+PASS | Every primary patient has five assignments | observed=122 | expected=122
+PASS | Every primary patient tested exactly once | observed=122 | expected=122
+PASS | Five fold identifiers | observed=[1, 2, 3, 4, 5] | expected=[1, 2, 3, 4, 5]
+PASS | Only train and test split roles | observed=['test', 'train'] | expected=['test', 'train']
+PASS | Fold patients match primary cohort | observed=0 | expected=0
+PASS | Script 50 QC record count | observed=91 | expected=91
+PASS | Script 50 unique QC patients | observed=91 | expected=91
+PASS | Script 50 covers all NIfTI positive cases | observed=0 | expected=0
+PASS | Script 51 shortlist record count | observed=18 | expected=18
+PASS | Script 51 unique review patients | observed=18 | expected=18

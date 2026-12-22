@@ -1,0 +1,104 @@
+SCRIPT 73 - PREPROCESSING STAGE CLOSURE
+========================================================================
+
+Generated: 2026-12-21T15:11:25.696995
+Closure status: PREPROCESSING_STAGE_CLOSED
+
+COHORT SUMMARY
+------------------------------------------------------------------------
+Total unique patients: 171
+CPTAC-PDA: 42
+MSD: 49
+TCIA-Pancreas-CT: 80
+
+FOLD SUMMARY
+------------------------------------------------------------------------
+Primary patients: 122
+Fold numbers: [1, 2, 3, 4, 5]
+Test rows: 122
+Each patient tested once: True
+Train/test separation: True
+
+VALIDATION
+------------------------------------------------------------------------
+                                     check status                                                                                                                     detail
+               Integrated cohort integrity   PASS Unique patients=171; cohort counts={'CPTAC-PDA': 42, 'MSD': 49, 'TCIA-Pancreas-CT': 80}; duplicate IDs=0; missing labels=0
+    Five-fold patient assignment integrity   PASS                                                      Fold numbers=[1, 2, 3, 4, 5]; primary patients=122; fold patients=122
+  Each primary patient tested exactly once   PASS                                                                                    Test rows=122; unique test patients=122
+                    Train/test role labels   PASS                                                                                     Observed role values=['test', 'train']
+Train/test patient separation within folds   PASS                                                                 No patient occurs in both train and test in the same fold.
+          Script 71A model input readiness   PASS                                                                              Corrected 171-case readiness report verified.
+           Script 72A1 corrected ROI audit   PASS                                                                                          Audited=171; failed validations=0
+         Script 72A3 TCIA background audit   PASS                                                                                Patients=80; errors=0; failed validations=0
+
+FROZEN CONFIGURATION
+------------------------------------------------------------------------
+{
+    "configuration_name": "PDAC_CT_PREPROCESSING_CONFIGURATION_V1",
+    "status": "FROZEN_FOR_IMPLEMENTATION",
+    "input": {
+        "modality": "CT",
+        "primary_cohort_patients": 122,
+        "external_cohort_patients": 49,
+        "input_type": "2D axial CT slices"
+    },
+    "intensity": {
+        "lower_bound": -200,
+        "upper_bound": 300,
+        "operation": "Fixed intensity clipping",
+        "scaling": "Linear scaling to [0, 1] after clipping",
+        "hu_assumption": false,
+        "note": "NIfTI numerical values are not automatically assumed to represent calibrated HU."
+    },
+    "geometry": {
+        "orientation": "RAS",
+        "target_in_plane_size": [
+            224,
+            224
+        ],
+        "ct_interpolation": "Linear",
+        "mask_interpolation": "Nearest neighbour",
+        "preserve_patient_geometry": true
+    },
+    "localization": {
+        "region": "Pancreas",
+        "pancreas_mask_allowed_for_research_roi": true,
+        "tumour_mask_as_model_input": false,
+        "tumour_mask_for_slice_selection": false,
+        "deployment_caveat": "Manual pancreas masks cannot be assumed available during deployment. A deployable localization strategy must be evaluated."
+    },
+    "splitting": {
+        "method": "Preserved patient-level five-fold split",
+        "regenerate_folds": false,
+        "slice_generation": "After patient-level split assignment only"
+    },
+    "external_evaluation": {
+        "cohort": "MSD",
+        "positive_only": true,
+        "external_specificity": "Not estimable",
+        "external_binary_auc": "Not estimable"
+    },
+    "special_cases": {
+        "tcia_extreme_values": "Retain all nine flagged patients. Do not replace or exclude values solely because of the observed -2048 pattern."
+    },
+    "reproducibility": {
+        "random_seed": 42,
+        "source_images_modified": false,
+        "source_masks_modified": false,
+        "patients_excluded": 0
+    }
+}
+
+RESEARCH LIMITATIONS
+------------------------------------------------------------------------
+1. NIfTI HU calibration is not assumed.
+2. Primary cohort source-label confounding remains.
+3. MSD is positive-only external evaluation.
+4. External specificity and binary ROC-AUC cannot be estimated from MSD alone.
+5. Pancreas-mask-assisted localization requires a separate inference-time strategy.
+6. The frozen settings must be implemented and validated on actual model inputs.
+7. This script records configuration and does not apply image preprocessing.
+
+No source images or masks were modified.
+No patients were excluded.
+No fold assignments were regenerated.

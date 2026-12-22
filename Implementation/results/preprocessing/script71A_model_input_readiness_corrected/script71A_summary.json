@@ -1,0 +1,19 @@
+{
+    "script": "71A",
+    "audit": "Corrected model input readiness",
+    "manifest_path": "D:\\RESEARCH HONORS\\Implementation\\results\\cohort_phase\\script43\\integrated_cohort_manifest_v2.csv",
+    "output_directory": "D:\\RESEARCH HONORS\\Implementation\\results\\preprocessing\\script71A_model_input_readiness_corrected",
+    "total_records": 171,
+    "unique_patient_ids": 171,
+    "duplicate_patient_id_rows": 0,
+    "missing_patient_ids": 0,
+    "case_status_counts": {
+        "PASS": 91,
+        "PASS_WITH_PRIOR_SEG_AUDIT": 80
+    },
+    "tumor_masks_are_model_inputs": false,
+    "source_data_modified": false,
+    "patients_excluded": 0,
+    "slices_generated": 0,
+    "important_note": "TCIA SEG geometry and frame-reference validation relies on the previously completed Scripts 35-42. This script checks current CT directory and SEG availability; it does not repeat the complete SEG geometry audit."
+}

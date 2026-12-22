@@ -1,0 +1,39 @@
+{
+    "script": "72",
+    "title": "CT Intensity and Windowing Sensitivity Audit",
+    "manifest_records": 171,
+    "audited_records": 171,
+    "status_counts": {
+        "PASS": 171
+    },
+    "candidate_windows": {
+        "W1_-1000_400": {
+            "lower": -1000.0,
+            "upper": 400.0
+        },
+        "W2_-200_300": {
+            "lower": -200.0,
+            "upper": 300.0
+        },
+        "W3_-150_250": {
+            "lower": -150.0,
+            "upper": 250.0
+        },
+        "W4_-125_225": {
+            "lower": -125.0,
+            "upper": 225.0
+        },
+        "W5_-100_200": {
+            "lower": -100.0,
+            "upper": 200.0
+        }
+    },
+    "nifti_sampling": "All axial slices scanned for exact extrema and threshold counts; every eighth in-plane pixel sampled for distribution and window sensitivity estimates.",
+    "dicom_sampling": "Five evenly distributed non-localizer CT slices per case, or fewer when the series has fewer slices.",
+    "interpretation_warning": "NIfTI numerical values are not automatically assumed to be HU. Window clipping percentages are estimated from samples. DICOM values are transformed using RescaleSlope and RescaleIntercept. No images were modified.",
+    "source_images_modified": false,
+    "masks_modified": false,
+    "patients_excluded": 0,
+    "preprocessing_applied": false,
+    "final_window_selected": false
+}

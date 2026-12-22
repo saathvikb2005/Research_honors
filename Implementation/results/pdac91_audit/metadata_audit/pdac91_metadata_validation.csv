@@ -1,0 +1,7 @@
+check,passed,total,failed
+positive_tumor_diameter,91,91,0
+valid_t_stage,91,91,0
+valid_tumor_location,91,91,0
+valid_mpd,91,91,0
+valid_cbd,91,91,0
+valid_atrophy,91,91,0

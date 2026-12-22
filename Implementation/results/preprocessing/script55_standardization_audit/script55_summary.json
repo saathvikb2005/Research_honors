@@ -1,0 +1,18 @@
+{
+    "tcia_cases": 80,
+    "cases_inspected": 80,
+    "cases_with_review_status": 0,
+    "total_ct_slices_read": 18942,
+    "total_read_errors": 0,
+    "cases_multiple_series": 0,
+    "cases_duplicate_slice_positions": 0,
+    "cases_irregular_slice_gaps": 0,
+    "cases_flagged_for_review": 0,
+    "nifti_cases": 91,
+    "nifti_orientation_counts": {
+        "RAS": 49,
+        "LPS": 40,
+        "LIP": 1,
+        "PRS": 1
+    }
+}

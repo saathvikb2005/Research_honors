@@ -1,0 +1,24 @@
+SCRIPT 67 - ORIGINAL SOURCE FILE INVENTORY
+============================================================
+Positive manifest patients: 91
+Files catalogued: 72185
+Patient-identifier file matches: 238
+
+FILE TYPE COUNTS
+DICOM: 70910
+GZIP_OR_NIFTI: 1264
+ZIP_ARCHIVE: 3
+CSV_METADATA: 3
+JSON_METADATA: 2
+EXCEL_METADATA: 1
+TAR_ARCHIVE: 1
+TEXT_RECORD: 1
+
+ROOT SCAN ERRORS
+0
+
+IMPORTANT LIMITATIONS
+- Filename matches are candidate links, not verified identity.
+- Archives were inventoried, not extracted.
+- No images or masks were modified.
+- Search was limited to the specified roots.

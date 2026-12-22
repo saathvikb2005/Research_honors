@@ -1,0 +1,10 @@
+check,status,detail
+Manifest record count preserved,PASS,"Manifest=171, results=171"
+Unique patient records,PASS,Unique IDs=171
+All cases processed successfully,PASS,"PASS=171, expected=171"
+No negative extreme-value counts,PASS,Whole-image extreme counts are non-negative
+Whole percentages within valid range,PASS,Whole-image percentages are between 0 and 100
+Background percentages within valid range,PASS,Background percentages are between 0 and 100
+Pancreas percentages within valid range,PASS,Pancreas percentages are between 0 and 100
+NIfTI whole denominator consistency,PASS,NIfTI full-resolution finite-pixel denominators exist
+TCIA whole denominator consistency,PASS,TCIA full-resolution finite-pixel denominators exist

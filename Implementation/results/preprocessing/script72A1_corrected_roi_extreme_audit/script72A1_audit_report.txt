@@ -1,0 +1,40 @@
+SCRIPT 72A1 - CORRECTED ROI EXTREME-VALUE AUDIT
+========================================================================
+
+Manifest records: 171
+Audited records: 171
+Status counts: {'PASS': 171}
+
+VALIDATION CHECKS
+------------------------------------------------------------------------
+                                    check status                                                detail
+          Manifest record count preserved   PASS                             Manifest=171, results=171
+                   Unique patient records   PASS                                        Unique IDs=171
+         All cases processed successfully   PASS                                PASS=171, expected=171
+         No negative extreme-value counts   PASS           Whole-image extreme counts are non-negative
+     Whole percentages within valid range   PASS         Whole-image percentages are between 0 and 100
+Background percentages within valid range   PASS          Background percentages are between 0 and 100
+  Pancreas percentages within valid range   PASS            Pancreas percentages are between 0 and 100
+      NIfTI whole denominator consistency   PASS NIfTI full-resolution finite-pixel denominators exist
+       TCIA whole denominator consistency   PASS  TCIA full-resolution finite-pixel denominators exist
+
+COHORT SUMMARY
+------------------------------------------------------------------------
+          cohort  records  pass  errors  median_whole_sample_p01  median_whole_sample_p05  median_whole_sample_p50  median_whole_sample_p95  median_whole_sample_p99  median_pancreas_min  median_pancreas_p01  median_pancreas_p05  median_pancreas_p50  median_pancreas_p95  median_pancreas_p99  median_pancreas_max  median_background_sample_p01  median_background_sample_p50  median_background_sample_p95  median_whole_finite_pixel_count  median_background_finite_pixel_count  median_whole_below_minus_1024_exact_count  median_whole_below_minus_1024_exact_pct  median_pancreas_below_minus_1024_exact_count  median_pancreas_below_minus_1024_exact_pct  median_background_below_minus_1024_exact_count  median_background_below_minus_1024_exact_pct  median_whole_sample_W1_-1000_400_clipped_pct  median_whole_sample_W2_-200_300_clipped_pct  median_whole_sample_W3_-150_250_clipped_pct  median_whole_sample_W4_-125_225_clipped_pct  median_whole_sample_W5_-100_200_clipped_pct  median_pancreas_W1_-1000_400_clipped_pct  median_pancreas_W2_-200_300_clipped_pct  median_pancreas_W3_-150_250_clipped_pct  median_pancreas_W4_-125_225_clipped_pct  median_pancreas_W5_-100_200_clipped_pct  median_background_sample_W1_-1000_400_clipped_pct  median_background_sample_W2_-200_300_clipped_pct  median_background_sample_W3_-150_250_clipped_pct  median_background_sample_W4_-125_225_clipped_pct  median_background_sample_W5_-100_200_clipped_pct
+       CPTAC-PDA       42    42       0                  -1024.0                  -1024.0                   -869.0                    121.0                    365.0               -138.0                -53.0                -11.5                 69.0                116.0                136.5                203.5                       -1024.0                        -869.5                         121.0                       52166656.0                            52101453.5                                        0.0                                      0.0                                           0.0                                         0.0                                             0.0                                           0.0                                     28.725771                                    56.190466                                    57.143223                                    58.612924                                    63.733270                                       0.0                                      0.0                                 0.000513                                 0.010954                                 0.123530                                          28.763662                                         56.252346                                         57.214425                                         58.698441                                         63.841475
+             MSD       49    49       0                  -1024.0                  -1024.0                   -907.0                    138.0                    284.0               -122.0                -30.0                 11.0                 86.0                143.0                166.0                251.0                       -1024.0                        -907.0                         138.0                       24379392.0                            24332334.0                                        0.0                                      0.0                                           0.0                                         0.0                                             0.0                                           0.0                                     27.776791                                    62.594604                                    63.264974                                    64.171855                                    69.458611                                       0.0                                      0.0                                 0.005953                                 0.047613                                 0.223584                                          27.850968                                         62.735003                                         63.406876                                         64.315791                                         69.536402
+TCIA-Pancreas-CT       80    80       0                  -1024.0                  -1024.0                   -949.5                    126.5                    279.0               -136.5                -11.0                 41.5                 94.5                130.5                150.0                232.5                       -1024.0                        -950.5                         126.0                       21626880.0                            21524903.0                                        0.0                                      0.0                                           0.0                                         0.0                                             0.0                                           0.0                                     32.038976                                    62.857782                                    63.723260                                    65.479611                                    70.147136                                       0.0                                      0.0                                 0.001226                                 0.013312                                 0.084237                                          32.177590                                         63.213868                                         64.088372                                         65.727756                                         70.515052
+
+METHODOLOGY
+1. NIfTI CT and pancreas masks were checked for matching shape and affine.
+2. All finite positive pancreas-mask voxels were used for pancreas ROI statistics.
+3. Whole-image and background distributions were sampled on the same axial slices.
+4. TCIA SEG frames were associated with CT images using frame-level source SOP UIDs.
+5. Each TCIA frame reference was cross-checked against the previous frame-reference CSV.
+6. DICOM CT RescaleSlope and RescaleIntercept were applied.
+7. Extreme-value counts were calculated at full resolution.
+8. Whole-image extreme percentages use all finite whole-image pixels as denominator.
+9. Background extreme percentages use all finite non-pancreas pixels as denominator.
+10. Pancreas extreme percentages use all finite pancreas ROI pixels as denominator.
+11. NIfTI values are not automatically assumed to be HU.
+12. No images, masks, or patient records were modified, and no final window was selected.

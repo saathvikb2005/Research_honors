@@ -1,0 +1,28 @@
+SCRIPT 69 - MSD INTENSITY CORRESPONDENCE AUDIT
+=================================================================
+Expected common cases: 49
+Successfully processed: 49
+Processing errors: 0
+
+CORRESPONDENCE RESULTS
+-----------------------------------------------------------------
+cases_processed: 49
+processing_errors: 0
+hash_identical_cases: 49
+shape_matches: 49
+spacing_matches: 49
+orientation_matches: 49
+intensity_statistics_match: 49
+cases_with_below_minus1024: 3
+cases_with_exact_minus2048: 1
+cases_with_exact_minus3024: 0
+median_fraction_below_minus1024: 0.0
+maximum_fraction_below_minus1024: 0.2962030352968158
+
+INTERPRETATION LIMITATIONS
+-----------------------------------------------------------------
+1. Byte-identical copies are not independent observations.
+2. Intensity statistics do not establish HU calibration.
+3. Exact extreme values do not independently prove padding.
+4. No images or masks were modified.
+5. No clipping, normalization, replacement or exclusion was applied.

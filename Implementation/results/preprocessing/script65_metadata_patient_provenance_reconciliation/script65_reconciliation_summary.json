@@ -1,0 +1,27 @@
+{
+  "manifest_records": 171,
+  "metadata_records": 91,
+  "manifest_unique_ids": 171,
+  "metadata_unique_ids": 91,
+  "matched_ids": 91,
+  "manifest_only_ids": 80,
+  "metadata_only_ids": 0,
+  "manifest_duplicate_ids": [],
+  "metadata_duplicate_ids": [],
+  "manifest_id_column": "patient_id",
+  "metadata_id_column": "Case",
+  "provenance_columns": [
+    "Source"
+  ],
+  "metadata_columns": [
+    "Serial number",
+    "Case",
+    "Source",
+    "Axial tumor diameter_cm",
+    "T-stage",
+    "Tumor location (Head/Uncinate process-1, \nBody-2, Tail -3, extra-pancreatic-4)\n",
+    "Main Pancreatic Duct Dilation (1=Yes, 0 = No)",
+    "CBD Dilatation with Cutoff/Narrowing (1=Yes, 0=No)",
+    "Pancreatic Parenchymal Atrophy (1=Yes, 0=No)"
+  ]
+}

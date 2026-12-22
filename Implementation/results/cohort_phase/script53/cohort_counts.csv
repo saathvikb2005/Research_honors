@@ -1,0 +1,4 @@
+cohort,cases,unique_patients,positive_labels,negative_labels
+CPTAC-PDA,42,42,42,0
+MSD,49,49,49,0
+TCIA-Pancreas-CT,80,80,0,80

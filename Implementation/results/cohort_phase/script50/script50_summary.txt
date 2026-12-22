@@ -1,0 +1,29 @@
+SCRIPT 50 - FINAL 91-CASE QC INTEGRATION
+=================================================================
+
+Total cases: 91
+Geometry integrity PASS: 91
+Label integrity PASS: 91
+Cases requiring review: 18
+Cases retained pending review: 18
+
+COHORT SUMMARY
+-----------------------------------------------------------------
+   cohort  cases  geometry_pass  label_integrity_pass  anatomy_processing_pass  mean_tumor_containment  median_tumor_containment  cases_below_80_percent  cases_requiring_review  targeted_visual_reviews  priority_visual_reviews
+CPTAC-PDA     42             42                    42                       42                0.899990                  0.934458                       6                      10                        1                        1
+      MSD     49             49                    49                       49                0.880607                  0.929478                       5                       8                        4                        4
+
+IMPORTANT INTERPRETATION
+-----------------------------------------------------------------
+1. No cases were automatically excluded.
+2. Geometry PASS does not establish clinical annotation validity.
+3. Tumour-pancreas containment is a screening metric, not a
+   definitive clinical criterion.
+4. Low containment and zero-containment slices require review.
+5. Final inclusion decisions require documented manual review.
+
+OUTPUT FILES
+-----------------------------------------------------------------
+D:\RESEARCH HONORS\Implementation\results\cohort_phase\script50\script50_final_91_case_qc.csv
+D:\RESEARCH HONORS\Implementation\results\cohort_phase\script50\script50_qc_summary.csv
+D:\RESEARCH HONORS\Implementation\results\cohort_phase\script50\script50_review_flags.csv

@@ -1,0 +1,7 @@
+check,status,detail
+171 manifest records,PASS,Observed 171.
+Unique patients,PASS,Unique IDs: 171.
+All CT paths available,REVIEW,Available: 91/171.
+All pancreas mask paths available,PASS,Available: 171/171.
+All NIfTI CTs inspected,PASS,Checks NIfTI CT loading and header inspection.
+No tumour mask used as model input,PASS,Tumour masks are recorded for availability only.

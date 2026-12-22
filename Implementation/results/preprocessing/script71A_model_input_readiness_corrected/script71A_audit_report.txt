@@ -1,0 +1,24 @@
+SCRIPT 71A - CORRECTED MODEL INPUT READINESS AUDIT
+=================================================================
+
+Total records: 171
+Unique patients: 171
+Duplicate patient ID rows: 0
+Missing patient IDs: 0
+
+CASE STATUS COUNTS
+PASS: 91
+PASS_WITH_PRIOR_SEG_AUDIT: 80
+
+COHORT SUMMARY
+          cohort  records  pass  review  errors  ct_pass  pancreas_mask_pass
+       CPTAC-PDA       42    42       0       0       42                  42
+             MSD       49    49       0       0       49                  49
+TCIA-Pancreas-CT       80    80       0       0       80                  80
+
+IMPORTANT INTERPRETATION
+1. NIfTI input type is detected from the actual file path, not ct_format.
+2. TCIA CT availability is checked through dicom_directory, not ct_path.
+3. TCIA SEG detailed geometry validation relies on prior Scripts 35-42.
+4. Tumour masks are recorded for inventory only and are not model inputs.
+5. No images or masks were modified; no patients were excluded; no slices were generated.

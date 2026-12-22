@@ -1,0 +1,37 @@
+SCRIPT 65 - METADATA AND PATIENT-ID PROVENANCE RECONCILIATION
+============================================================================
+
+Manifest records: 171
+Metadata records: 91
+Manifest unique IDs: 171
+Metadata unique IDs: 91
+Matched IDs: 91
+Manifest-only IDs: 80
+Metadata-only IDs: 0
+Manifest duplicate IDs: 0
+Metadata duplicate IDs: 0
+
+METADATA COLUMNS
+----------------------------------------------------------------------------
+Serial number
+Case
+Source
+Axial tumor diameter_cm
+T-stage
+Tumor location (Head/Uncinate process-1, 
+Body-2, Tail -3, extra-pancreatic-4)
+
+Main Pancreatic Duct Dilation (1=Yes, 0 = No)
+CBD Dilatation with Cutoff/Narrowing (1=Yes, 0=No)
+Pancreatic Parenchymal Atrophy (1=Yes, 0=No)
+
+PROVENANCE-RELATED COLUMNS
+----------------------------------------------------------------------------
+Source
+
+LIMITATIONS
+----------------------------------------------------------------------------
+1. Matching patient identifiers establish record correspondence, not original image provenance.
+2. Metadata fields must be interpreted according to their definitions and source documentation.
+3. No original DICOM-to-NIfTI pixel comparison is performed by this script.
+4. No images, masks, or metadata source files are modified.

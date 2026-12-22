@@ -1,0 +1,44 @@
+
+SCRIPT 66 - SOURCE PROVENANCE DOCUMENTATION
+===========================================
+
+Metadata records: 91
+Manifest records: 171
+Matched records: 91
+Unmatched records: 0
+
+SOURCE MAPPING
+--------------
+
+TCIA -> CPTAC-PDA
+Patients: 42
+Role: Primary positive cohort
+
+MSD -> MSD
+Patients: 49
+Role: External positive-only cohort
+
+DOCUMENTATION
+-------------
+
+Resource: Pancreas cancer segmentation on portal-venous phase CTs
+DOI: 10.5281/zenodo.5510649
+Publication: Suman et al., 2021
+
+The resource description identifies 42 selected cases from
+TCIA CPTAC-PDA and 49 selected cases from the MSD testing subset.
+
+IMPORTANT LIMITATIONS
+---------------------
+
+1. Dataset correspondence does not establish DICOM-to-NIfTI
+   conversion provenance.
+2. No original DICOM-to-NIfTI pixel comparison was performed.
+3. The 80 TCIA-Pancreas-CT controls are a separate collection.
+4. The primary cohort has collection-label confounding.
+
+Images modified: No
+Masks modified: No
+Patients excluded: No
+
+STATUS: PASS

@@ -1,0 +1,15 @@
+{
+  "metadata_path": "D:\\RESEARCH HONORS\\DATASETS\\PDAC_91\\Metadata.xlsx",
+  "exists": true,
+  "error": null,
+  "sheets": [
+    {
+      "sheet_name": "Sheet1",
+      "row_count": 91,
+      "column_count": 9,
+      "columns": "[\"Serial number\", \"Case\", \"Source\", \"Axial tumor diameter_cm\", \"T-stage\", \"Tumor location (Head/Uncinate process-1, \\nBody-2, Tail -3, extra-pancreatic-4)\\n\", \"Main Pancreatic Duct Dilation (1=Yes, 0 = No)\", \"CBD Dilatation with Cutoff/Narrowing (1=Yes, 0=No)\", \"Pancreatic Parenchymal Atrophy (1=Yes, 0=No)\"]",
+      "missing_cells": 0,
+      "duplicate_rows": 0
+    }
+  ]
+}

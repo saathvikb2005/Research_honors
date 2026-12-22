@@ -1,0 +1,9 @@
+check,status,detail
+Nine target patients processed,PASS,Processed patients=9
+All target patient IDs unique,PASS,Unique patients=9
+All expected patients present,PASS,Expected target patient IDs compared
+No patient-level processing errors,PASS,Patient PASS=9
+Frame extreme percentages valid,PASS,Frame percentages within 0-100
+Frame pancreas percentages valid,PASS,Pancreas percentages within 0-100
+No extreme pixels in pancreas ROI,PASS,Full-resolution overlap count
+No frame errors,PASS,Frame errors=0

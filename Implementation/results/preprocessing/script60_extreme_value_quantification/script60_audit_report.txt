@@ -1,0 +1,23 @@
+SCRIPT 60 - EXTREME VALUE QUANTIFICATION AUDIT
+=================================================================
+
+Manifest: D:\RESEARCH HONORS\Implementation\results\cohort_phase\script53_corrected\preprocessing_manifest.csv
+Cases in manifest: 171
+Cases processed: 91
+Processing errors: 80
+PASS cases: 91
+REVIEW cases: 0
+
+COHORT SUMMARY
+-----------------------------------------------------------------
+   cohort  case_count  total_finite_voxels  total_extreme_voxels  pooled_extreme_fraction  median_case_extreme_fraction  cases_with_extreme_values  cases_with_body_extreme_values  cases_with_pancreas_overlap  cases_with_tumour_overlap  review_cases
+CPTAC-PDA          42           2654470144             232604484                 0.087627                           0.0                         20                               0                            0                          0             0
+      MSD          49           1175715840               5178963                 0.004405                           0.0                          3                               0                            0                          0             0
+
+INTERPRETATION LIMITATIONS
+-----------------------------------------------------------------
+1. Values below -1024 are flagged for audit; they are not automatically classified as padding.
+2. The body heuristic (CT > -500) is not a validated body segmentation.
+3. Array-boundary contact does not prove padding.
+4. Connected components describe voxel connectivity, not acquisition provenance.
+5. No source CT volume or segmentation mask was modified.

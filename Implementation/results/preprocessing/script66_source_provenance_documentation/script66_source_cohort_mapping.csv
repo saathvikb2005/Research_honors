@@ -1,0 +1,3 @@
+Source,cohort,label,split_group,patient_count
+MSD,MSD,1,EXTERNAL_POSITIVE_ONLY,49
+TCIA,CPTAC-PDA,1,PRIMARY_5FOLD,42

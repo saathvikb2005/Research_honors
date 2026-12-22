@@ -1,0 +1,3 @@
+cohort,cases,geometry_pass,label_integrity_pass,anatomy_processing_pass,mean_tumor_containment,median_tumor_containment,cases_below_80_percent,cases_requiring_review,targeted_visual_reviews,priority_visual_reviews
+CPTAC-PDA,42,42,42,42,0.8999901010087737,0.9344577036733381,6,10,1,1
+MSD,49,49,49,49,0.8806071817082439,0.9294777220419004,5,8,4,4

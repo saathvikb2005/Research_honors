@@ -1,0 +1,85 @@
+{
+    "script": 71,
+    "generated_at": "2026-12-16T14:17:06",
+    "total_cases": 171,
+    "processing_errors": 80,
+    "cohort_summary": [
+        {
+            "cohort": "CPTAC-PDA",
+            "cases": 42,
+            "positive_cases": 42,
+            "negative_cases": 0,
+            "ct_available": 42,
+            "pancreas_masks_available": 42,
+            "tumor_masks_available": 42,
+            "ct_inspection_pass": 0,
+            "pancreas_mask_pass": 0,
+            "pancreas_mask_review": 0
+        },
+        {
+            "cohort": "MSD",
+            "cases": 49,
+            "positive_cases": 49,
+            "negative_cases": 0,
+            "ct_available": 49,
+            "pancreas_masks_available": 49,
+            "tumor_masks_available": 49,
+            "ct_inspection_pass": 0,
+            "pancreas_mask_pass": 0,
+            "pancreas_mask_review": 0
+        },
+        {
+            "cohort": "TCIA-Pancreas-CT",
+            "cases": 80,
+            "positive_cases": 0,
+            "negative_cases": 80,
+            "ct_available": 0,
+            "pancreas_masks_available": 80,
+            "tumor_masks_available": 0,
+            "ct_inspection_pass": 0,
+            "pancreas_mask_pass": 0,
+            "pancreas_mask_review": 0
+        }
+    ],
+    "audit_checks": [
+        {
+            "check": "171 manifest records",
+            "status": "PASS",
+            "detail": "Observed 171."
+        },
+        {
+            "check": "Unique patients",
+            "status": "PASS",
+            "detail": "Unique IDs: 171."
+        },
+        {
+            "check": "All CT paths available",
+            "status": "REVIEW",
+            "detail": "Available: 91/171."
+        },
+        {
+            "check": "All pancreas mask paths available",
+            "status": "PASS",
+            "detail": "Available: 171/171."
+        },
+        {
+            "check": "All NIfTI CTs inspected",
+            "status": "PASS",
+            "detail": "Checks NIfTI CT loading and header inspection."
+        },
+        {
+            "check": "No tumour mask used as model input",
+            "status": "PASS",
+            "detail": "Tumour masks are recorded for availability only."
+        }
+    ],
+    "methodology_safeguards": {
+        "pancreas_mask_policy": "May be used for consistent anatomical localization in both positive and negative cases, subject to geometry validation.",
+        "tumor_mask_policy": "Do not use tumour masks as model input, training slice selector, or inference-time localization.",
+        "patient_label_policy": "Labels belong to patients. Do not assume every pancreas-containing slice from a positive patient contains tumour.",
+        "slice_leakage_policy": "Split patients before generating slices. All slices from a patient must remain in the same fold.",
+        "external_msd_policy": "Keep MSD as positive-only external evaluation. Do not report external specificity or binary ROC-AUC.",
+        "model_input_policy": "Only CT image information and permitted pancreas localization may enter the prediction pipeline."
+    },
+    "important_limitation": "This is an input availability and geometry readiness audit. It does not validate tumour visibility, diagnostic labels, clinical correctness, or HU calibration."
+}

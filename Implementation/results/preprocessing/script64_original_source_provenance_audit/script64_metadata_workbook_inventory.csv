@@ -1,0 +1,2 @@
+sheet_name,row_count,column_count,columns,missing_cells,duplicate_rows
+Sheet1,91,9,"[""Serial number"", ""Case"", ""Source"", ""Axial tumor diameter_cm"", ""T-stage"", ""Tumor location (Head/Uncinate process-1, \nBody-2, Tail -3, extra-pancreatic-4)\n"", ""Main Pancreatic Duct Dilation (1=Yes, 0 = No)"", ""CBD Dilatation with Cutoff/Narrowing (1=Yes, 0=No)"", ""Pancreatic Parenchymal Atrophy (1=Yes, 0=No)""]",0,0

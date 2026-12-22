@@ -1,0 +1,5 @@
+cohort,orientation,cases,spacing_x_min,spacing_x_median,spacing_x_max,spacing_y_min,spacing_y_median,spacing_y_max,spacing_z_min,spacing_z_median,spacing_z_max
+CPTAC-PDA,LIP,1,0.85625,0.85625,0.85625,0.85625,0.85625,0.85625,3.0,3.0,3.0
+CPTAC-PDA,LPS,40,0.546875,0.7558595,0.947266,0.546875,0.7558595,0.947266,0.5,2.0,4.999995
+CPTAC-PDA,PRS,1,0.824219,0.824219,0.824219,0.824219,0.824219,0.824219,2.0,2.0,2.0
+MSD,RAS,49,0.541016,0.798828,0.976562,0.541016,0.798828,0.976562,2.5,2.5,5.0

@@ -1,0 +1,92 @@
+SCRIPT 70 - COHORT INDEPENDENCE & EVALUATION READINESS
+========================================================================
+Generated: 2026-12-16T14:13:33
+
+1. MANIFEST
+------------------------------------------------------------------------
+Rows: 171
+Unique patient IDs: 171
+Duplicate patient IDs: 0
+Missing IDs: 0
+Missing labels: 0
+
+2. COHORT COUNTS
+------------------------------------------------------------------------
+TCIA-Pancreas-CT: 80
+MSD: 49
+CPTAC-PDA: 42
+
+3. LABEL COUNTS
+------------------------------------------------------------------------
+0: 80
+1: 91
+
+4. PRIMARY AND EXTERNAL GROUPS
+------------------------------------------------------------------------
+Primary cohort cases: 122
+External cohort cases: 49
+
+5. SOURCE-LABEL CROSS-TABULATION
+------------------------------------------------------------------------
+_label_numeric     0   1
+cohort                  
+CPTAC-PDA          0  42
+MSD                0  49
+TCIA-Pancreas-CT  80   0
+
+6. CROSS-COHORT PATIENT OVERLAP
+------------------------------------------------------------------------
+CPTAC vs MSD: 0 overlapping IDs
+CPTAC vs TCIA_PANCREAS_CT: 0 overlapping IDs
+MSD vs TCIA_PANCREAS_CT: 0 overlapping IDs
+
+7. FOLD AUDIT
+------------------------------------------------------------------------
+{
+  "candidate_files": [
+    "primary_5fold_assignments_preserved.csv"
+  ],
+  "audited_file": "primary_5fold_assignments_preserved.csv",
+  "rows": 610,
+  "unique_patients": 122,
+  "fold_counts": {
+    "1": 122,
+    "2": 122,
+    "3": 122,
+    "4": 122,
+    "5": 122
+  },
+  "patient_fold_assignment_issues": 122,
+  "patients_tested_once": 122,
+  "status": "AUDITED",
+  "duplicate_patient_fold_rows": 0,
+  "test_rows": 122,
+  "patients_tested_more_than_once": 0
+}
+
+8. EVALUATION METRIC LIMITATIONS
+------------------------------------------------------------------------
+External MSD is positive-only.
+External specificity cannot be estimated.
+External binary ROC-AUC cannot be estimated.
+Positive-only external calibration must be interpreted cautiously.
+
+9. AUDIT CHECKS
+------------------------------------------------------------------------
+PASS: Expected total cohort size - Observed 171; expected 171.
+PASS: Unique patient IDs - Rows=171; unique IDs=171.
+PASS: No missing patient IDs - Missing/blank IDs: 0.
+PASS: No missing labels - Missing/non-numeric labels: 0.
+PASS: Primary cohort size - Observed 122; expected 122.
+PASS: External cohort size - Observed 49; expected 49.
+PASS: No cross-cohort patient overlap - Pairwise ID overlap checked across named cohorts.
+PASS: Fold assignment candidate identified - Candidate files: ['primary_5fold_assignments_preserved.csv']
+
+10. SCIENTIFIC LIMITATIONS
+------------------------------------------------------------------------
+The primary positive cohort is CPTAC-PDA.
+The primary negative cohort is TCIA-Pancreas-CT.
+Source and label are therefore confounded in the primary cohort.
+Patient-level splitting does not remove source-label confounding.
+MSD positive-only evaluation cannot establish external specificity.
+No patient was excluded or modified by this audit.

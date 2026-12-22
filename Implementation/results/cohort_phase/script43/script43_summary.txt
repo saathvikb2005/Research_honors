@@ -1,0 +1,15 @@
+SCRIPT 43: TCIA ANNOTATION INTEGRATION
+==================================================
+Original manifest records: 171
+Final manifest records: 171
+TCIA mappings passed: 80
+TCIA mappings failed: 0
+
+COHORT DISTRIBUTION:
+cohort            label
+CPTAC-PDA         1        42
+MSD               1        49
+TCIA-Pancreas-CT  0        80
+
+Updated manifest: D:\RESEARCH HONORS\Implementation\results\cohort_phase\script43\integrated_cohort_manifest_v2.csv
+Mapping audit: D:\RESEARCH HONORS\Implementation\results\cohort_phase\script43\tcia_annotation_mapping_audit.csv

@@ -1,0 +1,25 @@
+SCRIPT 61 - EXTREME-VALUE SPATIAL VISUAL VALIDATION
+========================================================================
+
+Manifest: D:\RESEARCH HONORS\Implementation\results\cohort_phase\script53_corrected\preprocessing_manifest.csv
+Output directory: D:\RESEARCH HONORS\Implementation\results\preprocessing\script61_extreme_value_spatial_visual_validation
+
+Requested cases: 6
+Cases found: 6
+Cases processed successfully: 6
+Processing errors: 0
+Cases missing from manifest: 0
+
+MISSING CASES
+------------------------------------------------------------------------
+
+METHOD AND LIMITATIONS
+------------------------------------------------------------------------
+1. Extreme values are defined as finite CT values below -1024.
+2. The body envelope is estimated independently per axial slice using CT > -700, largest connected component, morphological closing and hole filling.
+3. The body envelope is a heuristic, not a validated clinical segmentation.
+4. Mask contours are displayed only when shape and affine checks pass.
+5. Selected slices are visual QC samples, not a complete manual review of every voxel.
+6. No source CT volumes or masks were modified.
+7. No cases were automatically excluded.
+8. No clipping, normalization or intensity replacement was performed.

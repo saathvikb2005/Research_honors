@@ -1,0 +1,4 @@
+patient_id,cohort,label,ct_shape,mask_shape,pancreas_voxels,status
+C3L_00395,CPTAC-PDA,1,"(512, 512, 251)","(512, 512, 251)",186803,PASS
+pancreas_009,MSD,1,"(512, 512, 79)","(512, 512, 79)",62189,PASS
+PANCREAS_0001,TCIA-Pancreas-CT,0,"(240, 512, 512)","(240, 512, 512)",78329,PASS

@@ -1,0 +1,6 @@
+seg_file,frame_count,selected_frames,successful_overlays,frame_order_method,status,error
+PANCREAS_0016.dcm,73,10,10,physical_position,SUCCESS,
+PANCREAS_0018.dcm,89,7,7,physical_position,SUCCESS,
+PANCREAS_0066.dcm,68,7,7,physical_position,SUCCESS,
+PANCREAS_0069.dcm,85,11,11,physical_position,SUCCESS,
+PANCREAS_0074.dcm,80,6,6,physical_position,SUCCESS,

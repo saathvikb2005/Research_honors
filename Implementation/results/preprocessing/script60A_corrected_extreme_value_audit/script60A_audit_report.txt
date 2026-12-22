@@ -1,0 +1,31 @@
+SCRIPT 60A - CORRECTED EXTREME VALUE AUDIT
+======================================================================
+
+Manifest rows: 171
+NIfTI cases selected: 91
+Cases processed: 91
+Processing errors: 0
+Non-NIfTI cases skipped: 80
+PASS cases: 68
+REVIEW cases: 23
+
+COHORT SUMMARY
+----------------------------------------------------------------------
+   cohort  case_count  total_finite_voxels  total_extreme_voxels  pooled_extreme_fraction  median_case_extreme_fraction  cases_with_extreme_values  cases_with_body_envelope_overlap  cases_with_pancreas_overlap  cases_with_tumour_overlap  review_cases
+CPTAC-PDA          42           2654470144             232604484                 0.087627                           0.0                         20                                 2                            0                          0            20
+      MSD          49           1175715840               5178963                 0.004405                           0.0                          3                                 3                            0                          0             3
+
+METHOD AND LIMITATIONS
+----------------------------------------------------------------------
+1. Only NIfTI cases were analysed.
+2. Non-NIfTI cases were skipped, not counted as errors.
+3. Body envelope uses CT > -700, largest 2D component,
+   morphological closing and hole filling.
+4. The body envelope is an operational estimate, not a
+   validated clinical body segmentation.
+5. Body-envelope overlap requires visual review.
+6. Actual array-boundary voxels are distinguished from
+   all voxels in boundary-touching components.
+7. Cases containing any values below -1024 are marked REVIEW.
+8. REVIEW does not mean exclusion or data corruption.
+9. No source images or masks were modified.

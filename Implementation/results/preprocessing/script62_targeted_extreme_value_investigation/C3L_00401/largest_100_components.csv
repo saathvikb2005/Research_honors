@@ -1,0 +1,5 @@
+case_id,cohort,component_rank,component_id,voxel_count,fraction_of_extreme_voxels,body_overlap_voxels,pancreas_overlap_voxels,tumour_overlap_voxels,x_start,x_stop,y_start,y_stop,z_start,z_stop,bbox_voxels
+C3L_00401,CPTAC-PDA,1,4,3067460,0.25,0,0,0,279,512,272,512,0,220,3067460
+C3L_00401,CPTAC-PDA,2,3,3067460,0.25,0,0,0,279,512,0,240,0,220,3067460
+C3L_00401,CPTAC-PDA,3,2,3067460,0.25,0,0,0,0,233,272,512,0,220,3067460
+C3L_00401,CPTAC-PDA,4,1,3067460,0.25,0,0,0,0,233,0,240,0,220,3067460

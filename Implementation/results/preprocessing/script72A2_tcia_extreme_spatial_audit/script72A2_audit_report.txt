@@ -1,0 +1,44 @@
+SCRIPT 72A2 - TARGETED TCIA EXTREME-VALUE SPATIAL AUDIT
+========================================================================
+
+Target patients: 9
+Successful patients: 9
+Frame records: 813
+Frame errors: 0
+
+PATIENT SUMMARY
+------------------------------------------------------------------------
+   patient_id          seg_file  seg_frame_count  successful_frame_count  failed_frame_count  total_pixels  finite_pixels  extreme_pixel_count  extreme_pixel_pct  pancreas_pixel_count  body_envelope_pixel_count  extreme_in_pancreas_count  extreme_in_pancreas_pct  extreme_in_body_count  extreme_in_body_pct  extreme_in_background_count  body_envelope_overlap_pct  selected_visual_frames                                                                                                                                                visual_panel status
+PANCREAS_0009 PANCREAS_0009.dcm               80                      80                   0      20971520       20971520              4543593          21.665540                 81152                    5459185                          0                      0.0                      2             0.000037                      4543593                   0.000044                       4 D:\RESEARCH HONORS\Implementation\results\preprocessing\script72A2_tcia_extreme_spatial_audit\patient_visual_panels\PANCREAS_0009_extreme_spatial_panel.png   PASS
+PANCREAS_0020 PANCREAS_0020.dcm              100                     100                   0      26214400       26214400              5674514          21.646553                103581                    9251058                          0                      0.0                      5             0.000054                      5674514                   0.000088                       4 D:\RESEARCH HONORS\Implementation\results\preprocessing\script72A2_tcia_extreme_spatial_audit\patient_visual_panels\PANCREAS_0020_extreme_spatial_panel.png   PASS
+PANCREAS_0043 PANCREAS_0043.dcm               81                      81                   0      21233664       21233664              4576136          21.551325                123772                    9101001                          0                      0.0                     58             0.000637                      4576136                   0.001267                       4 D:\RESEARCH HONORS\Implementation\results\preprocessing\script72A2_tcia_extreme_spatial_audit\patient_visual_panels\PANCREAS_0043_extreme_spatial_panel.png   PASS
+PANCREAS_0008 PANCREAS_0008.dcm               95                      95                   0      24903680       24903680              5364859          21.542435                156716                   10537606                          0                      0.0                      1             0.000009                      5364859                   0.000019                       4 D:\RESEARCH HONORS\Implementation\results\preprocessing\script72A2_tcia_extreme_spatial_audit\patient_visual_panels\PANCREAS_0008_extreme_spatial_panel.png   PASS
+PANCREAS_0034 PANCREAS_0034.dcm               73                      73                   0      19136512       19136512              4120987          21.534682                118989                    8572723                          0                      0.0                     10             0.000117                      4120987                   0.000243                       4 D:\RESEARCH HONORS\Implementation\results\preprocessing\script72A2_tcia_extreme_spatial_audit\patient_visual_panels\PANCREAS_0034_extreme_spatial_panel.png   PASS
+PANCREAS_0005 PANCREAS_0005.dcm              107                     107                   0      28049408       28049408              6036755          21.521862                 79155                   12727794                          0                      0.0                    209             0.001642                      6036755                   0.003462                       4 D:\RESEARCH HONORS\Implementation\results\preprocessing\script72A2_tcia_extreme_spatial_audit\patient_visual_panels\PANCREAS_0005_extreme_spatial_panel.png   PASS
+PANCREAS_0072 PANCREAS_0072.dcm              113                     113                   0      29622272       29622272              6372826          21.513630                166992                   12960783                          0                      0.0                      0             0.000000                      6372826                   0.000000                       4 D:\RESEARCH HONORS\Implementation\results\preprocessing\script72A2_tcia_extreme_spatial_audit\patient_visual_panels\PANCREAS_0072_extreme_spatial_panel.png   PASS
+PANCREAS_0038 PANCREAS_0038.dcm               83                      83                   0      21757952       21757952              4679366          21.506463                116115                    9632738                          0                      0.0                     99             0.001028                      4679366                   0.002116                       4 D:\RESEARCH HONORS\Implementation\results\preprocessing\script72A2_tcia_extreme_spatial_audit\patient_visual_panels\PANCREAS_0038_extreme_spatial_panel.png   PASS
+PANCREAS_0046 PANCREAS_0046.dcm               81                      81                   0      21233664       21233664              4565537          21.501409                103062                    8723843                          0                      0.0                     42             0.000481                      4565537                   0.000920                       4 D:\RESEARCH HONORS\Implementation\results\preprocessing\script72A2_tcia_extreme_spatial_audit\patient_visual_panels\PANCREAS_0046_extreme_spatial_panel.png   PASS
+
+VALIDATION CHECKS
+------------------------------------------------------------------------
+                             check status                               detail
+    Nine target patients processed   PASS                 Processed patients=9
+     All target patient IDs unique   PASS                    Unique patients=9
+     All expected patients present   PASS Expected target patient IDs compared
+No patient-level processing errors   PASS                       Patient PASS=9
+   Frame extreme percentages valid   PASS       Frame percentages within 0-100
+  Frame pancreas percentages valid   PASS    Pancreas percentages within 0-100
+ No extreme pixels in pancreas ROI   PASS        Full-resolution overlap count
+                   No frame errors   PASS                       Frame errors=0
+
+METHODOLOGY
+1. Nine TCIA cases were selected using Script 72A1 results.
+2. SEG frames were matched to CT images using source SOP Instance UIDs.
+3. DICOM rescale slope and intercept were applied.
+4. Extreme pixels were defined as values below -1024.
+5. Extreme-value overlap with pancreas masks was calculated at full resolution.
+6. A heuristic body envelope was estimated independently on each CT frame.
+7. Four frames per patient with the highest extreme-value fraction were selected for visual review.
+8. Body-envelope estimates are not validated clinical segmentations.
+9. No source images or masks were modified.
+10. No patient was excluded.

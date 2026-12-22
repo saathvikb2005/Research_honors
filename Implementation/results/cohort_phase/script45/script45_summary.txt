@@ -1,0 +1,18 @@
+SCRIPT 45: NIFTI CT-MASK GEOMETRY & LABEL-INTEGRITY AUDIT
+Cases audited: 91
+PASS: 91
+REVIEW: 0
+FAIL: 0
+
+COHORT SUMMARY:
+   cohort  cases  pass  review  fail  pancreas_shape_mismatch  pancreas_affine_mismatch  tumor_shape_mismatch  tumor_affine_mismatch  empty_pancreas_masks  empty_tumor_masks
+CPTAC-PDA     42    42       0     0                        0                         0                     0                      0                     0                  0
+      MSD     49    49       0     0                        0                         0                     0                      0                     0                  0
+
+IMPORTANT INTERPRETATION:
+- PASS means header geometry matched within the configured tolerance and masks were nonempty.
+- REVIEW means a geometry/overlap condition needs inspection; no automatic resampling was performed.
+- FAIL means a required file could not be read or a hard integrity check failed.
+- Tumour-in-pancreas overlap is reported, not judged using an arbitrary percentage threshold.
+- This script does not certify clinical contour correctness.
+- TCIA DICOM/SEG was audited separately in Scripts 34-42.

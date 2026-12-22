@@ -1,0 +1,32 @@
+SCRIPT 63 - NIFTI HEADER AND ENCODING PROVENANCE AUDIT
+============================================================================
+
+Manifest: D:\RESEARCH HONORS\Implementation\results\cohort_phase\script53_corrected\preprocessing_manifest.csv
+Output: D:\RESEARCH HONORS\Implementation\results\preprocessing\script63_nifti_header_encoding_provenance_audit
+
+NIfTI cases selected: 91
+Cases processed: 91
+Cases with scaled extreme values: 23
+Processing errors: 0
+Scaling mismatches: 0
+
+PRIORITY CASES
+----------------------------------------------------------------------------
+C3L_00395: extreme_voxels=13,998,772, dtype=int32, slope=1.0, intercept=0.0, scaling_match=True
+C3L_04848: extreme_voxels=13,245,397, dtype=int32, slope=1.0, intercept=0.0, scaling_match=True
+C3N_01382: extreme_voxels=23,685,793, dtype=int16, slope=1.0, intercept=0.0, scaling_match=True
+C3L_03123: extreme_voxels=3,898,218, dtype=int16, slope=1.0, intercept=0.0, scaling_match=True
+pancreas_053: extreme_voxels=5,124,758, dtype=float32, slope=1.0, intercept=0.0, scaling_match=True
+pancreas_136: extreme_voxels=44,937, dtype=float32, slope=1.0, intercept=0.0, scaling_match=True
+
+METHOD AND LIMITATIONS
+----------------------------------------------------------------------------
+1. Raw values are obtained using the NIfTI image proxy get_unscaled() method.
+2. Scaled values are obtained through the NIfTI image proxy, which applies the effective NIfTI scaling.
+3. Header scaling fields and proxy scaling fields are reported separately because NiBabel may consume scaling metadata into the proxy.
+4. A numerical scaling match verifies consistency of the stored-to-scaled transformation; it does not prove that values are clinically calibrated HU.
+5. Spatial projections use array-axis indices, not patient anatomical coordinates.
+6. Boundary concentration does not independently prove that values are padding.
+7. NIfTI header metadata alone cannot establish the complete original DICOM conversion history.
+8. No source images or masks were modified.
+9. No clipping, normalization, replacement or patient exclusion was performed.

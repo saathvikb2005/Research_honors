@@ -1,0 +1,12 @@
+column,data_type,total_rows,non_missing,missing,unique_values,sample_values,potential_provenance_field
+Serial number,str,91,91,0,91,"[""1"", ""2"", ""3"", ""4"", ""5""]",False
+Case,str,91,91,0,91,"[""C3L_00395"", ""C3L_00401"", ""C3L_00599"", ""C3L_00622"", ""C3L_00625""]",False
+Source,str,91,91,0,2,"[""TCIA"", ""TCIA"", ""TCIA"", ""TCIA"", ""TCIA""]",True
+Axial tumor diameter_cm,str,91,91,0,90,"[""7.65625"", ""3.121091509"", ""3.984375"", ""3.8"", ""4.921875""]",False
+T-stage,str,91,91,0,4,"[""3"", ""2"", ""2"", ""2"", ""3""]",False
+"Tumor location (Head/Uncinate process-1, 
+Body-2, Tail -3, extra-pancreatic-4)
+",str,91,91,0,3,"[""3"", ""2"", ""2"", ""1"", ""1""]",False
+"Main Pancreatic Duct Dilation (1=Yes, 0 = No)",str,91,91,0,2,"[""0"", ""1"", ""1"", ""1"", ""1""]",False
+"CBD Dilatation with Cutoff/Narrowing (1=Yes, 0=No)",str,91,91,0,2,"[""0"", ""0"", ""1"", ""1"", ""1""]",False
+"Pancreatic Parenchymal Atrophy (1=Yes, 0=No)",str,91,91,0,2,"[""0"", ""1"", ""1"", ""0"", ""0""]",False

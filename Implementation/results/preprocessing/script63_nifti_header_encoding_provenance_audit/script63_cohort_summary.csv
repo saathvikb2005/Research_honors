@@ -1,0 +1,3 @@
+cohort,case_count,flagged_cases,total_scaled_extreme_voxels,cases_with_nonidentity_scaling,cases_with_raw_minus_3024,cases_with_raw_minus_2048,mean_extreme_fraction
+CPTAC-PDA,42,20,232604484,0,17,3,0.10279838379203673
+MSD,49,3,5178963,0,0,1,0.006121849127597379

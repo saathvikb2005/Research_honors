@@ -1,0 +1,3 @@
+case_id,cohort,value_type,intensity_value,voxel_count,fraction_of_scaled_extreme_voxels
+C3L_04848,CPTAC-PDA,raw_stored_value,-3024.0,13245397,1.0
+C3L_04848,CPTAC-PDA,scaled_value,-3024.0,13245397,1.0

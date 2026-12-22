@@ -1,0 +1,29 @@
+SCRIPT 72 - CT INTENSITY AND WINDOWING SENSITIVITY AUDIT
+========================================================================
+
+Manifest records: 171
+Audited records: 171
+Status counts: {'PASS': 171}
+
+CANDIDATE WINDOWS
+W1_-1000_400: (-1000.0, 400.0)
+W2_-200_300: (-200.0, 300.0)
+W3_-150_250: (-150.0, 250.0)
+W4_-125_225: (-125.0, 225.0)
+W5_-100_200: (-100.0, 200.0)
+
+COHORT SUMMARY
+          cohort  records  pass  errors  median_sample_min  median_sample_max  median_sample_mean  median_sample_std  median_p01  median_p05  median_p25  median_p50  median_p75  median_p95  median_p99  median_below_minus_1024_pct_exact  median_below_minus_1000_pct_exact  median_below_minus_500_pct_exact  median_W1_-1000_400_below_pct  median_W1_-1000_400_above_pct  median_W1_-1000_400_clipped_pct  median_W1_-1000_400_within_pct  median_W2_-200_300_below_pct  median_W2_-200_300_above_pct  median_W2_-200_300_clipped_pct  median_W2_-200_300_within_pct  median_W3_-150_250_below_pct  median_W3_-150_250_above_pct  median_W3_-150_250_clipped_pct  median_W3_-150_250_within_pct  median_W4_-125_225_below_pct  median_W4_-125_225_above_pct  median_W4_-125_225_clipped_pct  median_W4_-125_225_within_pct  median_W5_-100_200_below_pct  median_W5_-100_200_above_pct  median_W5_-100_200_clipped_pct  median_W5_-100_200_within_pct
+       CPTAC-PDA       42    42       0            -1024.0             1577.5         -611.456299         521.186127     -1024.0     -1024.0     -1005.0      -869.0       -22.5       121.0       365.0                                0.0                          27.813166                         53.772083                      27.949006                       0.842060                        28.725771                       71.274229                     54.892324                      1.343938                       56.190466                      43.809534                     55.182239                      1.755936                       57.143223                      42.856777                     55.975058                      2.090829                       58.612924                      41.387076                     61.723033                      2.447275                       63.733270                      36.266730
+             MSD       49    49       0            -1024.0             1382.0         -576.475098         486.107056     -1024.0     -1024.0     -1004.0      -907.0       -68.0       138.0       284.0                                0.0                          27.238491                         60.446183                      27.205404                       0.524658                        27.776791                       72.223209                     61.599731                      0.901983                       62.594604                      37.405396                     61.816915                      1.260653                       63.264974                      36.735026                     62.413025                      1.489258                       64.171855                      35.828145                     67.844214                      2.011266                       69.458611                      30.541389
+TCIA-Pancreas-CT       80    80       0            -1024.0             1292.5         -674.800629         474.721207     -1024.0     -1024.0     -1009.0      -979.0       -96.0       116.5       287.5                                NaN                                NaN                               NaN                      33.595810                       0.492821                        33.984718                       66.015282                     68.094902                      0.899277                       69.357910                      30.642090                     68.338509                      1.300812                       69.825249                      30.174751                     69.549904                      1.564598                       71.163101                      28.836899                     73.750076                      1.881523                       75.761948                      24.238052
+
+METHODOLOGY AND LIMITATIONS
+1. NIfTI volumes were scanned slice by slice. Exact extrema and counts below selected thresholds were calculated across all finite voxels.
+2. NIfTI percentile and window sensitivity estimates use every eighth in-plane pixel from every axial slice.
+3. TCIA DICOM analysis uses five evenly distributed non-localizer CT slices per case.
+4. DICOM RescaleSlope and RescaleIntercept are applied before intensity analysis.
+5. NIfTI values are not automatically assumed to be HU.
+6. Candidate windowing percentages are sample-based estimates, not evidence that a window is clinically optimal.
+7. No clipping, normalization, resampling, image modification, mask modification, or patient exclusion was performed.
+8. No final preprocessing window was selected.

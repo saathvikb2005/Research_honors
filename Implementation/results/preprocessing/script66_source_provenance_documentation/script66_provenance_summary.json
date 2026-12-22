@@ -1,0 +1,40 @@
+{
+    "audit": "Script 66 - Source Provenance Documentation",
+    "generated_at": "2026-12-16T08:40:18",
+    "metadata_records": 91,
+    "manifest_records": 171,
+    "matched_records": 91,
+    "unmatched_records": 0,
+    "source_mapping": [
+        {
+            "metadata_source": "TCIA",
+            "manifest_cohort": "CPTAC-PDA",
+            "patients": 42,
+            "role": "Primary positive cohort",
+            "label": 1
+        },
+        {
+            "metadata_source": "MSD",
+            "manifest_cohort": "MSD",
+            "patients": 49,
+            "role": "External positive-only cohort",
+            "label": 1
+        }
+    ],
+    "published_resource": {
+        "title": "Pancreas cancer segmentation on portal-venous phase CTs",
+        "doi": "10.5281/zenodo.5510649",
+        "resource_url": "https://zenodo.org/records/5510650",
+        "publication": "Suman et al., 2021",
+        "description": "42 selected cases from TCIA CPTAC-PDA and 49 selected cases from the MSD testing subset."
+    },
+    "limitations": [
+        "Source labels establish dataset-level correspondence, not original DICOM-to-NIfTI conversion provenance.",
+        "No pixel-level comparison with original DICOM images was performed.",
+        "The 80 TCIA-Pancreas-CT controls are separate from the 42 TCIA CPTAC-PDA positive cases.",
+        "The primary cohort has collection-label confounding."
+    ],
+    "images_modified": false,
+    "masks_modified": false,
+    "patients_excluded": false
+}

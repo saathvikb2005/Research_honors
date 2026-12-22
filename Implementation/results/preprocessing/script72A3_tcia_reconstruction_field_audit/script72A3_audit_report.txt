@@ -1,0 +1,131 @@
+SCRIPT 72A3 - TCIA RECONSTRUCTION-FIELD BACKGROUND CHARACTERIZATION
+========================================================================
+
+Patients processed: 80
+Flagged patients: 9
+Remaining patients: 71
+Slice records: 18942
+Errors: 0
+
+GROUP COMPARISON
+------------------------------------------------------------------------
+       group  patient_count  total_pixels  finite_pixels  extreme_pixels  mean_patient_extreme_pct  median_patient_extreme_pct  minimum_patient_extreme_pct  maximum_patient_extreme_pct  pooled_extreme_pixel_pct
+   FLAGGED_9              9     483393536      483393536       104207714                 21.557588                   21.529753                    21.502869                     21.72126                 21.557532
+REMAINING_71             71    4482138112     4482138112               0                  0.000000                    0.000000                     0.000000                      0.00000                  0.000000
+
+SPECIAL VALUE SUMMARY
+------------------------------------------------------------------------
+       group  pixel_value  pixel_count
+   FLAGGED_9      -4096.0            0
+   FLAGGED_9      -3072.0            0
+   FLAGGED_9      -3024.0            0
+   FLAGGED_9      -2048.0    103728688
+   FLAGGED_9      -1536.0            0
+   FLAGGED_9      -1024.0       132802
+REMAINING_71      -4096.0            0
+REMAINING_71      -3072.0            0
+REMAINING_71      -3024.0            0
+REMAINING_71      -2048.0            0
+REMAINING_71      -1536.0            0
+REMAINING_71      -1024.0    840552529
+
+PATIENT SUMMARY
+------------------------------------------------------------------------
+   patient_id        group  successful_slices  extreme_pixel_pct  minimum_value  maximum_value status
+PANCREAS_0001 REMAINING_71                240           0.000000        -1024.0         2421.0   PASS
+PANCREAS_0002 REMAINING_71                195           0.000000        -1024.0         1253.0   PASS
+PANCREAS_0003 REMAINING_71                216           0.000000        -1024.0         1410.0   PASS
+PANCREAS_0004 REMAINING_71                221           0.000000        -1024.0         1784.0   PASS
+PANCREAS_0005    FLAGGED_9                210          21.524251        -2048.0         1371.0   PASS
+PANCREAS_0006 REMAINING_71                223           0.000000        -1024.0         2892.0   PASS
+PANCREAS_0007 REMAINING_71                201           0.000000        -1024.0         1432.0   PASS
+PANCREAS_0008    FLAGGED_9                205          21.552660        -2048.0         1538.0   PASS
+PANCREAS_0009    FLAGGED_9                196          21.721260        -2048.0         1500.0   PASS
+PANCREAS_0010 REMAINING_71                206           0.000000        -1024.0         1421.0   PASS
+PANCREAS_0011 REMAINING_71                221           0.000000        -1024.0         1310.0   PASS
+PANCREAS_0012 REMAINING_71                214           0.000000        -1024.0         3071.0   PASS
+PANCREAS_0013 REMAINING_71                186           0.000000        -1024.0         1363.0   PASS
+PANCREAS_0014 REMAINING_71                231           0.000000        -1024.0         3070.0   PASS
+PANCREAS_0015 REMAINING_71                247           0.000000        -1024.0         3071.0   PASS
+PANCREAS_0016 REMAINING_71                310           0.000000        -1024.0         1956.0   PASS
+PANCREAS_0017 REMAINING_71                310           0.000000        -1024.0         3071.0   PASS
+PANCREAS_0018 REMAINING_71                223           0.000000        -1024.0         1364.0   PASS
+PANCREAS_0019 REMAINING_71                210           0.000000        -1024.0         1848.0   PASS
+PANCREAS_0020    FLAGGED_9                218          21.637801        -2048.0         1684.0   PASS
+PANCREAS_0021 REMAINING_71                223           0.000000        -1024.0         1236.0   PASS
+PANCREAS_0022 REMAINING_71                310           0.000000        -1024.0         1406.0   PASS
+PANCREAS_0023 REMAINING_71                310           0.000000        -1024.0         1354.0   PASS
+PANCREAS_0024 REMAINING_71                310           0.000000        -1024.0         1279.0   PASS
+PANCREAS_0026 REMAINING_71                310           0.000000        -1024.0         1215.0   PASS
+PANCREAS_0027 REMAINING_71                205           0.000000        -1024.0         1286.0   PASS
+PANCREAS_0028 REMAINING_71                206           0.000000        -1024.0         2858.0   PASS
+PANCREAS_0029 REMAINING_71                199           0.000000        -1024.0         1322.0   PASS
+PANCREAS_0030 REMAINING_71                310           0.000000        -1024.0         1230.0   PASS
+PANCREAS_0031 REMAINING_71                310           0.000000        -1024.0         1351.0   PASS
+PANCREAS_0032 REMAINING_71                233           0.000000        -1024.0         2715.0   PASS
+PANCREAS_0033 REMAINING_71                310           0.000000        -1024.0         1251.0   PASS
+PANCREAS_0034    FLAGGED_9                205          21.539035        -2048.0         1451.0   PASS
+PANCREAS_0035 REMAINING_71                227           0.000000        -1024.0         2670.0   PASS
+PANCREAS_0036 REMAINING_71                223           0.000000        -1024.0         2643.0   PASS
+PANCREAS_0037 REMAINING_71                198           0.000000        -1024.0         1270.0   PASS
+PANCREAS_0038    FLAGGED_9                205          21.506867        -2048.0         2118.0   PASS
+PANCREAS_0039 REMAINING_71                201           0.000000        -1024.0         1422.0   PASS
+PANCREAS_0040 REMAINING_71                251           0.000000        -1024.0         3071.0   PASS
+PANCREAS_0041 REMAINING_71                237           0.000000        -1024.0         1249.0   PASS
+PANCREAS_0042 REMAINING_71                310           0.000000        -1024.0         1310.0   PASS
+PANCREAS_0043    FLAGGED_9                203          21.529753        -2048.0         1564.0   PASS
+PANCREAS_0044 REMAINING_71                466           0.000000        -1024.0         1294.0   PASS
+PANCREAS_0045 REMAINING_71                216           0.000000        -1024.0         1828.0   PASS
+PANCREAS_0046    FLAGGED_9                198          21.502869        -2048.0         1491.0   PASS
+PANCREAS_0047 REMAINING_71                201           0.000000        -1024.0         2802.0   PASS
+PANCREAS_0048 REMAINING_71                206           0.000000        -1024.0         2689.0   PASS
+PANCREAS_0049 REMAINING_71                222           0.000000        -1024.0         1297.0   PASS
+PANCREAS_0050 REMAINING_71                310           0.000000        -1024.0         1495.0   PASS
+PANCREAS_0051 REMAINING_71                185           0.000000        -1024.0         1375.0   PASS
+PANCREAS_0052 REMAINING_71                209           0.000000        -1024.0         1317.0   PASS
+PANCREAS_0053 REMAINING_71                310           0.000000        -1024.0         1284.0   PASS
+PANCREAS_0054 REMAINING_71                218           0.000000        -1024.0         2837.0   PASS
+PANCREAS_0055 REMAINING_71                193           0.000000        -1024.0         1403.0   PASS
+PANCREAS_0056 REMAINING_71                215           0.000000        -1024.0         1155.0   PASS
+PANCREAS_0057 REMAINING_71                228           0.000000        -1024.0         3069.0   PASS
+PANCREAS_0058 REMAINING_71                310           0.000000        -1024.0         3071.0   PASS
+PANCREAS_0059 REMAINING_71                203           0.000000        -1024.0         1298.0   PASS
+PANCREAS_0060 REMAINING_71                310           0.000000        -1024.0         1307.0   PASS
+PANCREAS_0061 REMAINING_71                223           0.000000        -1024.0         1429.0   PASS
+PANCREAS_0062 REMAINING_71                211           0.000000        -1024.0         1348.0   PASS
+PANCREAS_0063 REMAINING_71                310           0.000000        -1024.0         1391.0   PASS
+PANCREAS_0064 REMAINING_71                213           0.000000        -1024.0         2731.0   PASS
+PANCREAS_0065 REMAINING_71                216           0.000000        -1024.0         1335.0   PASS
+PANCREAS_0066 REMAINING_71                201           0.000000        -1024.0         1560.0   PASS
+PANCREAS_0067 REMAINING_71                221           0.000000        -1024.0         1279.0   PASS
+PANCREAS_0068 REMAINING_71                206           0.000000        -1024.0         1415.0   PASS
+PANCREAS_0069 REMAINING_71                209           0.000000        -1024.0         1275.0   PASS
+PANCREAS_0071 REMAINING_71                194           0.000000        -1024.0         2177.0   PASS
+PANCREAS_0072    FLAGGED_9                204          21.503798        -2048.0         1310.0   PASS
+PANCREAS_0073 REMAINING_71                310           0.000000        -1024.0         1457.0   PASS
+PANCREAS_0074 REMAINING_71                201           0.000000        -1024.0         1405.0   PASS
+PANCREAS_0075 REMAINING_71                224           0.000000        -1024.0         3071.0   PASS
+PANCREAS_0076 REMAINING_71                210           0.000000        -1024.0         1373.0   PASS
+PANCREAS_0077 REMAINING_71                233           0.000000        -1024.0         2607.0   PASS
+PANCREAS_0078 REMAINING_71                310           0.000000        -1024.0         1271.0   PASS
+PANCREAS_0079 REMAINING_71                251           0.000000        -1024.0         1226.0   PASS
+PANCREAS_0080 REMAINING_71                181           0.000000        -1024.0         3071.0   PASS
+PANCREAS_0081 REMAINING_71                209           0.000000        -1024.0         1319.0   PASS
+PANCREAS_0082 REMAINING_71                226           0.000000        -1024.0         3071.0   PASS
+
+VALIDATION
+------------------------------------------------------------------------
+                            check status                            detail
+      All 80 patients represented   PASS                Unique patients=80
+Nine flagged patients represented   PASS    Expected nine flagged patients
+Remaining 71 patients represented   PASS    Expected 71 remaining patients
+   No duplicate patient summaries   PASS       One summary row per patient
+   No invalid extreme percentages   PASS Percentages lie between 0 and 100
+  All patient processing complete   PASS                           PASS=80
+             No processing errors   PASS                          Errors=0
+            Radial data available   PASS                  Radial rows=1600
+
+LIMITATIONS
+Radial position is measured relative to the image centre. This is descriptive and does not independently establish padding or invalid data.
+DICOM rescale slope and intercept are applied. No global clipping or replacement is performed.
+No source CT images or segmentation masks were modified.

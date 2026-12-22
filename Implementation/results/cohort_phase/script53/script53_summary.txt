@@ -1,0 +1,22 @@
+SCRIPT 53 — PREPROCESSING READINESS AUDIT
+============================================================
+
+script: 53_preprocessing_readiness_audit
+run_timestamp: 2026-12-08T12:38:15
+manifest_records: 171
+unique_patients: 171
+cohort_counts: {'CPTAC-PDA': 42, 'MSD': 49, 'TCIA-Pancreas-CT': 80}
+primary_cases: 122
+external_cases: 49
+ct_inputs_missing: 0
+pancreas_annotations_missing: 80
+nifti_tumor_masks_missing: -182
+failed_validation_checks: 1
+validation_checks: 25
+split_records: 610
+qc_register_available: True
+manual_review_shortlist_available: True
+
+FAILED CHECKS
+------------------------------------------------------------
+all_pancreas_annotations_exist | observed=80 | expected=0 missing pancreas annotations | details=

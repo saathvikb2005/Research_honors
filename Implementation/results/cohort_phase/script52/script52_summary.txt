@@ -1,0 +1,11 @@
+SCRIPT 52 — PENDING MANUAL REVIEW
+==================================================
+Target cases: 13
+Successfully generated: 13
+Cases with errors: 0
+Tumour-positive slice overlays: 237
+CPTAC-PDA targets: 9
+MSD targets: 4
+
+No source cases were modified or excluded.
+All flagged cases remain pending manual adjudication.

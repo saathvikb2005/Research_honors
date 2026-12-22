@@ -1,0 +1,4 @@
+cohort,cases,passed,errors,image_formats,unique_shapes,unique_spacing_patterns
+CPTAC-PDA,42,42,0,NIFTI,37,36
+MSD,49,49,0,NIFTI,30,39
+TCIA-Pancreas-CT,80,80,0,DICOM,37,21

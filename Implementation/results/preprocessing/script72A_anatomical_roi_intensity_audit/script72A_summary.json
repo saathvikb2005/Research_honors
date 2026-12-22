@@ -1,0 +1,47 @@
+{
+    "script": "72A",
+    "title": "Anatomical ROI Intensity Audit",
+    "manifest_records": 171,
+    "audited_records": 171,
+    "status_counts": {
+        "PASS": 171
+    },
+    "candidate_windows": {
+        "W1_-1000_400": {
+            "lower": -1000.0,
+            "upper": 400.0
+        },
+        "W2_-200_300": {
+            "lower": -200.0,
+            "upper": 300.0
+        },
+        "W3_-150_250": {
+            "lower": -150.0,
+            "upper": 250.0
+        },
+        "W4_-125_225": {
+            "lower": -125.0,
+            "upper": 225.0
+        },
+        "W5_-100_200": {
+            "lower": -100.0,
+            "upper": 200.0
+        }
+    },
+    "nifti_method": "All pancreas-mask voxels; background and whole-image sampled on all axial slices using every eighth in-plane pixel.",
+    "tcia_method": "Binary pancreas SEG frames matched to CT images by frame-level source SOP Instance UID. Every frame UID is cross-checked against the previous frame-reference CSV.",
+    "dicom_intensity_method": "CT pixel values transformed using RescaleSlope and RescaleIntercept.",
+    "nifti_hu_assumption": false,
+    "images_modified": false,
+    "masks_modified": false,
+    "patients_excluded": 0,
+    "preprocessing_applied": false,
+    "final_window_selected": false,
+    "limitations": [
+        "NIfTI numerical values are not automatically assumed to be HU.",
+        "Whole-image and background distributions are sampled.",
+        "Pancreas ROI uses all available positive mask pixels.",
+        "TCIA ROI analysis is restricted to CT slices referenced by SEG.",
+        "This is an intensity-distribution audit, not clinical validation."
+    ]
+}

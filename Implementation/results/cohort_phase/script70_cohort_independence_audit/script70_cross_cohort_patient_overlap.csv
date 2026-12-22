@@ -1,0 +1,4 @@
+cohort_a,cohort_b,overlap_count,overlapping_ids
+CPTAC,MSD,0,
+CPTAC,TCIA_PANCREAS_CT,0,
+MSD,TCIA_PANCREAS_CT,0,

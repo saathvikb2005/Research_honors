@@ -1,0 +1,40 @@
+SCRIPT 64 - ORIGINAL-SOURCE PROVENANCE AVAILABILITY AUDIT
+============================================================================
+
+Manifest: D:\RESEARCH HONORS\Implementation\results\cohort_phase\script53_corrected\preprocessing_manifest.csv
+Metadata workbook: D:\RESEARCH HONORS\DATASETS\PDAC_91\Metadata.xlsx
+Output directory: D:\RESEARCH HONORS\Implementation\results\preprocessing\script64_original_source_provenance_audit
+
+91-case records selected: 91
+NIfTI files available: 91
+DICOM directories recorded: 0
+DICOM directories existing: 0
+Cases with DICOM filename candidates: 0
+
+COHORT SUMMARY
+----------------------------------------------------------------------------
+   cohort  cases  nifti_available  dicom_directories_recorded  dicom_directories_existing  cases_with_dicom_candidates  total_dicom_candidates
+CPTAC-PDA     42               42                           0                           0                            0                       0
+      MSD     49               49                           0                           0                            0                       0
+
+METADATA WORKBOOK
+----------------------------------------------------------------------------
+Exists: True
+Error: None
+
+Sheet: Sheet1
+Rows: 91
+Columns: 9
+Missing cells: 0
+
+
+METHOD AND LIMITATIONS
+----------------------------------------------------------------------------
+1. DICOM availability is evaluated using paths explicitly recorded in the manifest.
+2. DICOM candidate counts are filename-based and do not validate DICOM contents.
+3. A missing DICOM path in the manifest does not prove that original DICOM data do not exist elsewhere.
+4. Metadata workbook inspection establishes workbook structure, not clinical image provenance.
+5. This script does not compare original DICOM pixel values with NIfTI values.
+6. This script does not establish that NIfTI intensities are calibrated HU.
+7. No images or masks were modified.
+8. No patients were excluded.

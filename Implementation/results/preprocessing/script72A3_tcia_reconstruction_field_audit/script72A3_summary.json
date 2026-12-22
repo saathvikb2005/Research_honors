@@ -1,0 +1,32 @@
+{
+    "script": "72A3",
+    "title": "TCIA Reconstruction-Field Background Characterization",
+    "patients_processed": 80,
+    "flagged_patient_count": 9,
+    "remaining_patient_count": 71,
+    "slice_records": 18942,
+    "radial_bins_per_patient": 20,
+    "extreme_threshold": -1024.0,
+    "special_values": [
+        -4096,
+        -3072,
+        -3024,
+        -2048,
+        -1536,
+        -1024
+    ],
+    "validation_passed": 8,
+    "validation_failed": 0,
+    "errors": 0,
+    "source_images_modified": false,
+    "source_masks_modified": false,
+    "patients_excluded": 0,
+    "interpretation_limitations": [
+        "Radial distribution is relative to the image centre.",
+        "Radial patterns do not independently prove padding.",
+        "Values below -1024 are not automatically classified as invalid.",
+        "DICOM rescale slope and intercept are applied.",
+        "The audit does not establish pathology or HU provenance.",
+        "The analysis is descriptive and does not select the final preprocessing window."
+    ]
+}

@@ -1,0 +1,3 @@
+cohort,cases,mean_tumor_containment,median_tumor_containment,min_tumor_containment,max_tumor_containment,cases_below_80_percent,mean_dice,mean_iou,mean_outside_distance_mm,cases_with_tumor_slices_without_pancreas,cases_with_multiple_pancreas_components
+CPTAC-PDA,42,0.8999901010087737,0.9344577036733381,0.650527477304265,1.0,6,0.35397304592893325,0.22787490574752997,1.8148305610642086,7,6
+MSD,49,0.8806071817082439,0.9294777220419003,0.1936638819572529,0.9989994997498749,5,0.2874726888058867,0.17775006648690678,2.0844566072432724,6,6
