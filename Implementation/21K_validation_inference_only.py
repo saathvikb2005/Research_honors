@@ -776,22 +776,35 @@ def main():
         index=False
     )
 
-    # Confirm no patient was duplicated within model validation data.
-    if ecd_df["patient_id"].duplicated().any():
+    # ========================================================
+    # CORRECTED INTEGRITY CHECKS
+    # ========================================================
+
+    # A patient may legitimately appear in validation in more
+    # than one outer fold. Check uniqueness using both columns.
+
+    if ecd_df.duplicated(
+        subset=["fold", "patient_id"]
+    ).any():
         raise RuntimeError(
-            "Duplicate ECD validation predictions."
+            "Duplicate ECD validation prediction within the same fold."
         )
 
-    if aam_df["patient_id"].duplicated().any():
+    if aam_df.duplicated(
+        subset=["fold", "patient_id"]
+    ).any():
         raise RuntimeError(
-            "Duplicate AAM validation predictions."
+            "Duplicate AAM validation prediction within the same fold."
         )
 
-    # Verify labels agree across models for common patients.
+    # Match only the same patient in the same fold.
+    # Matching on patient_id alone would create cross-fold matches.
+
     common = ecd_df.merge(
         aam_df,
-        on="patient_id",
-        suffixes=("_ecd", "_aam")
+        on=["fold", "patient_id"],
+        suffixes=("_ecd", "_aam"),
+        validate="one_to_one"
     )
 
     if not (
@@ -800,6 +813,17 @@ def main():
         raise RuntimeError(
             "Label mismatch between model validation predictions."
         )
+
+    print("\nValidation integrity checks:")
+    print(f"ECD validation records: {len(ecd_df)}")
+    print(f"AAM validation records: {len(aam_df)}")
+    print(f"Common fold-patient records: {len(common)}")
+    print("No duplicate patient-fold records: PASS")
+    print("Common-patient label agreement: PASS")
+
+    # ========================================================
+    # FINAL SUMMARY
+    # ========================================================
 
     summary = {
 
